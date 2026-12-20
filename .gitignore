@@ -1,0 +1,21 @@
+# 키와 개인 설정
+.env
+.env.*
+!.env.example
+.publiccheck.local
+
+# API 원자료 (공개 여부는 대회 규칙을 본 뒤 정한다)
+data/raw/
+site/data/
+dist/
+.venv/
+.coverage
+
+# 파이썬
+__pycache__/
+*.pyc
+
+# 편집기
+.vscode/
+.idea/
+.DS_Store

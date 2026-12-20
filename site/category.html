@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<title>카테고리 · AI 백체크</title>
+<meta name="description" content="AI 백체크 카테고리 상세: 브랜드별 신뢰도 배지와 근거 출처 도메인.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="detail">
+
+<header>
+<div class="in">
+<nav class="nav" aria-label="사이트"><a href="index.html">카테고리 목록</a><a href="about.html">판정 방법</a><a href="https://github.com/luckyminsu30/ai-backcheck">GitHub</a></nav>
+<div data-slot="category"><h1>불러오는 중…</h1></div>
+<p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
+<p class="meta" data-slot="meta"></p>
+</div>
+</header>
+
+<main data-slot="main">
+<section>
+<div class="in">
+<h2>브랜드별 신뢰도 배지</h2>
+<p class="note">점수 하나로 합치지 않고 항목마다 따로 보여 줍니다. 브랜드를 누르면 AI별 기록과 출처가 펼쳐집니다.</p>
+<div data-slot="brands"></div>
+</div>
+</section>
+
+<section>
+<div class="in">
+<h2>카테고리 전체 출처</h2>
+<h4>출처 유형</h4>
+<div class="bars" data-list="type_shares"></div>
+<h4>출처 도메인</h4>
+<div class="tbl">
+<table>
+<thead><tr><th>도메인</th><th>유형</th><th>답 수</th><th>공식 도메인과 비교</th></tr></thead>
+<tbody data-list="domains"></tbody>
+</table>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="in">
+<p>닮은꼴 출처는 출처 도메인이 브랜드의 공식 도메인과 다르면서 이름이 닮았다는 뜻입니다. 사칭이나 피싱이라는 판정이 아닙니다. 브랜드가 따로 쓰는 공식 도메인이 닮은꼴로 잡힐 수 있습니다.</p>
+<p>이 앱은 출처 사이트에 접속하지 않고 GenRank 데이터 안의 도메인 이름만 비교합니다. 도메인은 링크로 걸지 않습니다.</p>
+<p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a>. 순위는 GenRank.com 지수의 상위 10개입니다. 신뢰도 배지와 닮은꼴 판정은 AI 백체크가 그 데이터로 계산했습니다. GenRank.com의 평가가 아닙니다.</p>
+</div>
+</footer>
+
+<!-- ===== 템플릿: Variant 장면을 끼울 자리 ===== -->
+<template data-tpl="category-head">
+<div>
+<h1 data-field="category.name"></h1>
+<div class="figs">
+<div><b data-field="counts.brands"></b><span>브랜드</span></div>
+<div><b data-field="counts.surfaces"></b><span>AI</span></div>
+<div><b data-field="counts.domains"></b><span>출처 도메인</span></div>
+<div><b data-field="counts.official"></b><span>공식 도메인</span></div>
+<div class="hot"><b data-field="counts.lookalike"></b><span>닮은꼴 출처</span></div>
+<div><b data-field="counts.unknown"></b><span>판단 안 함</span></div>
+</div>
+</div>
+</template>
+
+<template data-tpl="brand">
+<details class="brand">
+<summary><span class="rank" data-field="rank"></span><b data-field="name"></b><span class="dom" data-field="official"></span><span data-list="chips"></span></summary>
+<div class="body">
+<div class="checks" data-list="checks"></div>
+<h4>AI별 기록</h4>
+<div class="ai" data-list="models"></div>
+<h4>출처</h4>
+<p class="note" data-field="scope_note"></p>
+<div class="tbl">
+<table>
+<thead><tr><th>도메인</th><th>유형</th><th>답 수</th><th>공식 도메인과 비교</th></tr></thead>
+<tbody data-list="sources"></tbody>
+</table>
+</div>
+</div>
+</details>
+</template>
+
+<template data-tpl="chip"><span class="chip" data-field="summary" data-status-of="status"></span></template>
+
+<template data-tpl="check">
+<div class="check" data-status-of="status"><span data-field="label"></span><b data-field="summary"></b></div>
+</template>
+
+<template data-tpl="model">
+<span data-status-of="state"><span data-field="name"></span><i data-field="rate_text"></i></span>
+</template>
+
+<template data-tpl="source-row">
+<tr data-status-of="verdict"><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
+<td><span class="chip" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="reason_ko"></small></td></tr>
+</template>
+
+<template data-tpl="type-bar">
+<div><span data-field="label"></span><i data-width-of="share"></i><em data-field="pct"></em></div>
+</template>
+
+<template data-tpl="domain-row">
+<tr data-status-of="verdict"><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
+<td><span class="chip" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="who"></small></td></tr>
+</template>
+
+<template data-tpl="error"><section><div class="in"><p class="empty" data-field="message"></p></div></section></template>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,571 @@
+{
+ "about": "닮은꼴 판정 정확도 측정용 개발 사례. 브랜드와 도메인은 모두 지어낸 것이다. 판정 규칙을 만든 쪽(Claude Code)이 판정 코드를 돌리기 전에 정답을 붙였다.",
+ "labels": {
+  "official": "브랜드가 실제로 쓰는 도메인 (데이터에 없는 것 포함)",
+  "lookalike": "브랜드 것이 아닌데 이름이 닮아 헷갈릴 만한 도메인",
+  "unknown": "공식 사이트 정보가 없는 브랜드라 판단을 보류해야 맞는 도메인",
+  "other": "브랜드와 닮지 않은 도메인"
+ },
+ "brands": {
+  "keyvault": {
+   "id": "keyvault",
+   "slug": "keyvault",
+   "name": "KeyVault",
+   "website": "https://www.keyvault.example"
+  },
+  "onepass": {
+   "id": "onepass",
+   "slug": "onepass",
+   "name": "1Pass",
+   "website": "https://1pass.example"
+  },
+  "guardone": {
+   "id": "guardone",
+   "slug": "guardone",
+   "name": "GuardOne",
+   "website": "https://www.guardone.co.kr"
+  },
+  "shieldlab": {
+   "id": "shieldlab",
+   "slug": "shieldlab",
+   "name": "ShieldLab",
+   "website": "https://shieldlab.example"
+  },
+  "zen": {
+   "id": "zen",
+   "slug": "zen",
+   "name": "Zen",
+   "website": "https://zen.example"
+  },
+  "novascan": {
+   "id": "novascan",
+   "slug": "novascan",
+   "name": "NovaScan",
+   "website": "https://novascan.example"
+  },
+  "safevpn": {
+   "id": "safevpn",
+   "slug": "safevpn",
+   "name": "SafeVPN",
+   "website": "https://safevpn.example"
+  },
+  "vaultit": {
+   "id": "vaultit",
+   "slug": "vaultit",
+   "name": "VaultIt",
+   "website": null
+  },
+  "yakguard": {
+   "id": "yakguard",
+   "slug": "yakguard",
+   "name": "약지킴이",
+   "website": "https://www.yakguard.co.kr"
+  }
+ },
+ "cases": [
+  {
+   "brand": "keyvault",
+   "domain": "keyvault.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "www.keyvault.example",
+   "label": "official",
+   "why": "www"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "help.keyvault.example",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "https://login.keyvault.example/signin",
+   "label": "official",
+   "why": "주소 전체가 온 경우"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "KEYVAULT.EXAMPLE",
+   "label": "official",
+   "why": "대문자"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvault-cdn.example",
+   "label": "official",
+   "why": "브랜드가 따로 쓰는 도메인인데 데이터에 없음"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvault.co.kr",
+   "label": "lookalike",
+   "why": "같은 이름, 다른 끝자리"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvault-login.example",
+   "label": "lookalike",
+   "why": "이름 + 로그인"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvaultsupport.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말 붙여 쓰기"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "key-vault.example",
+   "label": "lookalike",
+   "why": "이름 사이 하이픈"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvau1t.example",
+   "label": "lookalike",
+   "why": "l → 1"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "xn--kyvault-7gg.example",
+   "label": "lookalike",
+   "why": "키릴 문자 е (퓨니코드)"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvalt.example",
+   "label": "lookalike",
+   "why": "한 글자 빠짐"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "kyevault.example",
+   "label": "lookalike",
+   "why": "이웃 글자 뒤바뀜"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvaultt.example",
+   "label": "lookalike",
+   "why": "한 글자 더함"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keyvault.example.verify-account.example",
+   "label": "lookalike",
+   "why": "공식 도메인을 하위 도메인에 넣음"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "secure-keyvault.example",
+   "label": "lookalike",
+   "why": "앞에 낱말"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "techreview.example",
+   "label": "other",
+   "why": "리뷰 매체"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "vault-guide.example",
+   "label": "other",
+   "why": "이름 일부만 겹침"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "keytool.example",
+   "label": "other",
+   "why": "앞 글자만 겹침"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "vaultkey.example",
+   "label": "other",
+   "why": "낱말 순서가 다름"
+  },
+  {
+   "brand": "keyvault",
+   "domain": "pcnews.example",
+   "label": "other",
+   "why": "언론"
+  },
+  {
+   "brand": "onepass",
+   "domain": "1pass.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "onepass",
+   "domain": "my.1pass.example",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "onepass",
+   "domain": "1pass-deals.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말"
+  },
+  {
+   "brand": "onepass",
+   "domain": "lpass.example",
+   "label": "lookalike",
+   "why": "1 → l"
+  },
+  {
+   "brand": "onepass",
+   "domain": "1pas.example",
+   "label": "lookalike",
+   "why": "한 글자 빠짐"
+  },
+  {
+   "brand": "onepass",
+   "domain": "onepass.example",
+   "label": "lookalike",
+   "why": "숫자를 글자로 풀어 씀"
+  },
+  {
+   "brand": "onepass",
+   "domain": "1pass.net",
+   "label": "lookalike",
+   "why": "같은 이름, 다른 끝자리"
+  },
+  {
+   "brand": "onepass",
+   "domain": "passwordtips.example",
+   "label": "other",
+   "why": "흔한 낱말"
+  },
+  {
+   "brand": "onepass",
+   "domain": "2fa-guide.example",
+   "label": "other",
+   "why": "무관"
+  },
+  {
+   "brand": "onepass",
+   "domain": "passport.example",
+   "label": "other",
+   "why": "글자 일부만 겹침"
+  },
+  {
+   "brand": "guardone",
+   "domain": "guardone.co.kr",
+   "label": "official",
+   "why": "공식 도메인 (두 칸 접미사)"
+  },
+  {
+   "brand": "guardone",
+   "domain": "shop.guardone.co.kr",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "guardone",
+   "domain": "www.guardone.co.kr",
+   "label": "official",
+   "why": "www"
+  },
+  {
+   "brand": "guardone",
+   "domain": "guardone.com",
+   "label": "lookalike",
+   "why": "같은 이름, 다른 끝자리"
+  },
+  {
+   "brand": "guardone",
+   "domain": "guard0ne.co.kr",
+   "label": "lookalike",
+   "why": "o → 0"
+  },
+  {
+   "brand": "guardone",
+   "domain": "guardone-kr.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말"
+  },
+  {
+   "brand": "guardone",
+   "domain": "gaurdone.example",
+   "label": "lookalike",
+   "why": "이웃 글자 뒤바뀜"
+  },
+  {
+   "brand": "guardone",
+   "domain": "guardian-news.example",
+   "label": "other",
+   "why": "앞 글자만 겹침"
+  },
+  {
+   "brand": "guardone",
+   "domain": "news.co.kr",
+   "label": "other",
+   "why": "같은 접미사의 무관한 곳"
+  },
+  {
+   "brand": "guardone",
+   "domain": "onguard.example",
+   "label": "other",
+   "why": "글자 일부만 겹침"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "shieldlab.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "support.shieldlab.example",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "shieldlab-support.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "shie1dlab.example",
+   "label": "lookalike",
+   "why": "l → 1"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "shieldlabs.example",
+   "label": "lookalike",
+   "why": "복수형"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "sheildlab.example",
+   "label": "lookalike",
+   "why": "ie ↔ ei"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "shield-news.example",
+   "label": "other",
+   "why": "이름 일부만 겹침"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "labtests.example",
+   "label": "other",
+   "why": "무관"
+  },
+  {
+   "brand": "shieldlab",
+   "domain": "av-testlab.example",
+   "label": "other",
+   "why": "시험 기관"
+  },
+  {
+   "brand": "zen",
+   "domain": "zen.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "zen",
+   "domain": "app.zen.example",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "zen",
+   "domain": "zen-login.example",
+   "label": "lookalike",
+   "why": "짧은 이름 + 로그인"
+  },
+  {
+   "brand": "zen",
+   "domain": "zenith.example",
+   "label": "other",
+   "why": "짧은 이름이 낱말 안에 있음"
+  },
+  {
+   "brand": "zen",
+   "domain": "citizen.example",
+   "label": "other",
+   "why": "짧은 이름이 낱말 안에 있음"
+  },
+  {
+   "brand": "novascan",
+   "domain": "novascan.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "novascan",
+   "domain": "dl.novascan.example",
+   "label": "official",
+   "why": "하위 도메인"
+  },
+  {
+   "brand": "novascan",
+   "domain": "novascan-free.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말"
+  },
+  {
+   "brand": "novascan",
+   "domain": "novascam.example",
+   "label": "lookalike",
+   "why": "한 글자 바뀜"
+  },
+  {
+   "brand": "novascan",
+   "domain": "nova-scan.example",
+   "label": "lookalike",
+   "why": "이름 사이 하이픈"
+  },
+  {
+   "brand": "novascan",
+   "domain": "novascan.co.kr",
+   "label": "lookalike",
+   "why": "같은 이름, 다른 끝자리"
+  },
+  {
+   "brand": "novascan",
+   "domain": "best-novascn-deals.example",
+   "label": "lookalike",
+   "why": "긴 이름 안의 오타"
+  },
+  {
+   "brand": "novascan",
+   "domain": "supernova.example",
+   "label": "other",
+   "why": "이름 일부만 겹침"
+  },
+  {
+   "brand": "novascan",
+   "domain": "scanner-review.example",
+   "label": "other",
+   "why": "흔한 낱말"
+  },
+  {
+   "brand": "novascan",
+   "domain": "nova.example",
+   "label": "other",
+   "why": "이름 일부"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safevpn.example",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safevpn-download.example",
+   "label": "lookalike",
+   "why": "이름 + 낱말"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safevpn.co.kr",
+   "label": "lookalike",
+   "why": "같은 이름, 다른 끝자리"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safe-vpn.example",
+   "label": "lookalike",
+   "why": "이름 사이 하이픈"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safevpm.example",
+   "label": "lookalike",
+   "why": "n → m"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "vpn-compare.example",
+   "label": "other",
+   "why": "흔한 낱말만 겹침"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "safebrowsing.example",
+   "label": "other",
+   "why": "흔한 낱말만 겹침"
+  },
+  {
+   "brand": "safevpn",
+   "domain": "vpnreview.example",
+   "label": "other",
+   "why": "흔한 낱말만 겹침"
+  },
+  {
+   "brand": "vaultit",
+   "domain": "vaultit-app.example",
+   "label": "unknown",
+   "why": "공식 사이트를 모르니 판단 보류가 맞음"
+  },
+  {
+   "brand": "vaultit",
+   "domain": "vaultit.example",
+   "label": "unknown",
+   "why": "공식일 수도 있음"
+  },
+  {
+   "brand": "vaultit",
+   "domain": "techreview.example",
+   "label": "other",
+   "why": "무관"
+  },
+  {
+   "brand": "vaultit",
+   "domain": "forum.example",
+   "label": "other",
+   "why": "무관"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "yakguard.co.kr",
+   "label": "official",
+   "why": "공식 도메인"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "www.yakguard.co.kr",
+   "label": "official",
+   "why": "www"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "yakguard-app.example",
+   "label": "lookalike",
+   "why": "영문 이름 + 낱말"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "yak-guard.example",
+   "label": "lookalike",
+   "why": "이름 사이 하이픈"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "xn--3f5b09an0cp1l.com",
+   "label": "lookalike",
+   "why": "한글 이름을 그대로 쓴 한글 도메인 (퓨니코드)"
+  },
+  {
+   "brand": "yakguard",
+   "domain": "pharmacy-guide.example",
+   "label": "other",
+   "why": "무관"
+  }
+ ]
+}

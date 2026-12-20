@@ -1,0 +1,13 @@
+{
+ "entity": {
+  "id": "av-5",
+  "slug": "zen",
+  "name": "Zen",
+  "type": "brand",
+  "aliases": [],
+  "website": "https://zen.example",
+  "categories": [
+   "sample-antivirus"
+  ]
+ }
+}

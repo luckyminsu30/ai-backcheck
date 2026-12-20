@@ -1,0 +1,8 @@
+{
+ "category": {
+  "key": "sample-antivirus",
+  "name_ko": "백신 (샘플)",
+  "parent_key": "sample-security"
+ },
+ "ancestors": []
+}

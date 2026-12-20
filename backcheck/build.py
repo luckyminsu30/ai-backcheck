@@ -1,0 +1,246 @@
+"""원자료 폴더를 화면용 JSON 으로 바꾼다.
+
+    raw 폴더 (RawStore)  →  out/index.json      카테고리 목록 화면
+                          →  out/c/<id>.json     카테고리 상세 화면
+
+화면은 이 JSON 만 읽는다. API 키는 여기까지 오지 않는다.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from collections import defaultdict
+from datetime import datetime
+from pathlib import Path
+
+from . import config
+from .badge import BrandContext, run_checks, type_label
+from .lookalike import LOOKALIKE, OFFICIAL, REASON_KO, UNKNOWN, judge, judge_against, make_profile
+from .shapes import (
+    brand_id,
+    category_list,
+    category_name,
+    citation_domains,
+    entity_of,
+    graph_sources,
+    history_points,
+    matrix_cells,
+    matrix_surfaces,
+    ranking_items,
+    week_of,
+)
+from .store import RawStore, item_name
+
+VERDICT_KO = {OFFICIAL: "공식", LOOKALIKE: "닮은꼴", UNKNOWN: "판단 안 함", "other": "기타"}
+
+
+def page_id(key: str, used: set[str]) -> str:
+    """화면 주소에 쓰는 id. 영문 소문자 · 숫자 · 하이픈만."""
+    base = re.sub(r"[^a-z0-9-]+", "-", key.lower()).strip("-") or "category"
+    pid, n = base, 2
+    while pid in used:
+        pid, n = f"{base}-{n}", n + 1
+    used.add(pid)
+    return pid
+
+
+def _with_website(st: RawStore, b: dict) -> dict:
+    """순위 응답에 공식 사이트가 없으면 브랜드 상세에서 채운다."""
+    if b.get("website"):
+        return b
+    ent = entity_of(st.load(item_name("entity", brand_id(b))))
+    if not ent:
+        return b
+    return {
+        **b,
+        "website": ent.get("website") or b.get("website"),
+        "aliases": ent.get("aliases") or b.get("aliases") or [],
+    }
+
+
+def _type_shares(sources: list[dict]) -> list[dict]:
+    total = sum(s["count"] for s in sources) or 0
+    by: dict[str, int] = defaultdict(int)
+    for s in sources:
+        by[s["type"] or ""] += s["count"]
+    rows = [{"type": t, "label": type_label(t), "share": round(c / total, 3) if total else 0} for t, c in by.items()]
+    return sorted(rows, key=lambda x: -x["share"])
+
+
+def _other_brand_note(domain: str, others: list) -> str:
+    r = judge_against(domain, others)
+    names = ", ".join(h["name"] for h in r["brands"])
+    if r["verdict"] == OFFICIAL:
+        return f"{names}: 공식 도메인"
+    if r["verdict"] == LOOKALIKE:
+        return f"{names}: 이름이 닮음"
+    return ""
+
+
+def build_category(st: RawStore, key: str, listed: dict | None, top_n: int = config.TOP_N) -> dict | None:
+    rankings = st.load(item_name("rankings", key))
+    brands = [_with_website(st, b) for b in ranking_items(rankings)[:top_n]]
+    if not brands:
+        return None
+    matrix = st.load(item_name("matrix", key))
+    citations = st.load(item_name("citations", key))
+    surfaces = matrix_surfaces(matrix)
+    cells = matrix_cells(matrix)
+    cat_sources = citation_domains(citations)
+    profiles = [make_profile(b) for b in brands]
+
+    out_brands = []
+    for rank_pos, (b, p) in enumerate(zip(brands, profiles, strict=True), 1):
+        bid = brand_id(b)
+        bsrc = graph_sources(st.load(item_name("entity_graph", bid)))
+        if bsrc:
+            sources, scope = bsrc, "brand"
+        elif cat_sources:
+            sources, scope = cat_sources, "category"
+        else:
+            sources, scope = [], "none"
+        ctx = BrandContext(
+            brand=b,
+            profile=p,
+            surfaces=surfaces,
+            cells=cells.get(bid) or cells.get(str(b.get("slug"))) or {},
+            sources=sources,
+            source_scope=scope,
+            history=history_points(st.load(item_name("entity_history", bid)), key),
+        )
+        rows = []
+        for s in sorted(sources, key=lambda x: -x["count"]):
+            verdict, reason = judge(s["domain"], p)
+            note = REASON_KO.get(reason, "") if reason else ""
+            if verdict == "other":  # 이 브랜드와는 무관해도 다른 브랜드와 관계가 있으면 적어 둔다
+                note = _other_brand_note(s["domain"], [q for q in profiles if q is not p])
+            rows.append(
+                {
+                    "domain": s["domain"],
+                    "type": s["type"],
+                    "type_label": type_label(s["type"]),
+                    "count": s["count"],
+                    "verdict": verdict,
+                    "verdict_ko": VERDICT_KO[verdict],
+                    "reason_ko": note,
+                }
+            )
+        out_brands.append(
+            {
+                "id": bid,
+                "slug": b.get("slug"),
+                "name": b.get("name") or bid,
+                "rank": b.get("rank") or rank_pos,
+                "website": b.get("website"),
+                "official_domains": sorted(p.official_domains),
+                "checks": run_checks(ctx),
+                "source_scope": scope,
+                "sources": rows,
+            }
+        )
+
+    domains = []
+    for s in sorted(cat_sources, key=lambda x: -x["count"]):
+        r = judge_against(s["domain"], profiles)
+        domains.append(
+            {
+                "domain": s["domain"],
+                "type": s["type"],
+                "type_label": type_label(s["type"]),
+                "count": s["count"],
+                "verdict": r["verdict"],
+                "verdict_ko": VERDICT_KO[r["verdict"]],
+                "brands": [{"name": h["name"], "reason_ko": REASON_KO.get(h["reason"], "")} for h in r["brands"]],
+            }
+        )
+
+    count = lambda v: sum(1 for d in domains if d["verdict"] == v)  # noqa: E731
+    return {
+        "category": {
+            "key": key,
+            "name": category_name(listed) or category_name(st.load(item_name("category", key))) or key,
+            "week_start": week_of(rankings, citations),
+            "methodology_version": (rankings or {}).get("methodology_version") if isinstance(rankings, dict) else None,
+        },
+        "surfaces": surfaces,
+        "brands": out_brands,
+        "domains": domains,
+        "type_shares": _type_shares(cat_sources),
+        "counts": {
+            "brands": len(out_brands),
+            "surfaces": len(surfaces),
+            "domains": len(domains),
+            "official": count(OFFICIAL),
+            "lookalike": count(LOOKALIKE),
+            "unknown": count(UNKNOWN),
+            "website_missing": sum(1 for p in profiles if not p.official_domains),
+        },
+    }
+
+
+def _summary(pid: str, d: dict) -> dict:
+    def check(b, cid):
+        return next((c for c in b["checks"] if c["id"] == cid), {})
+
+    top = []
+    for b in d["brands"][:5]:
+        cons, look = check(b, "consensus"), check(b, "lookalike")
+        top.append(
+            {
+                "name": b["name"],
+                "rank": b["rank"],
+                "consensus": {
+                    "status": cons.get("status"),
+                    "summary": cons.get("summary"),
+                    "k": cons.get("detail", {}).get("k"),
+                    "n": cons.get("detail", {}).get("n"),
+                },
+                "lookalike": {
+                    "status": look.get("status"),
+                    "summary": look.get("summary"),
+                    "count": len(look.get("detail", {}).get("items") or []),
+                },
+            }
+        )
+    return {"id": pid, **d["category"], "counts": d["counts"], "top": top}
+
+
+def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, top_n: int = config.TOP_N) -> dict:
+    st = RawStore(raw_dir)
+    out = Path(out_dir)
+    manifest = st.load("manifest") or {}
+    is_sample = bool(manifest.get("sample")) if sample is None else sample
+    listed = {c["key"]: c for c in category_list(st.load("categories"))}
+    keys = (st.load("selection") or {}).get("categories") or st.names("rankings")
+
+    (out / "c").mkdir(parents=True, exist_ok=True)
+    for old in (out / "c").glob("*.json"):
+        old.unlink()
+
+    used: set[str] = set()
+    items = []
+    weeks = []
+    for key in keys:
+        d = build_category(st, key, listed.get(key), top_n)
+        if d is None:
+            continue
+        pid = page_id(key, used)
+        d["meta"] = {"is_sample": is_sample}
+        (out / "c" / f"{pid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        items.append(_summary(pid, d))
+        if d["category"]["week_start"]:
+            weeks.append(d["category"]["week_start"])
+
+    index = {
+        "meta": {
+            "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+            "source": "sample" if is_sample else "genrank",
+            "is_sample": is_sample,
+            "language": config.LANGUAGE,
+            "week_start": max(weeks) if weeks else None,
+        },
+        "categories": items,
+    }
+    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    return index

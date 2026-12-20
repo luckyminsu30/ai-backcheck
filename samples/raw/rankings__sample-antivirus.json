@@ -1,0 +1,47 @@
+{
+ "week_start": "2026-12-14",
+ "methodology_version": "2.1",
+ "total": 5,
+ "rankings": [
+  {
+   "id": "av-1",
+   "slug": "guardone",
+   "name": "GuardOne",
+   "rank": 1,
+   "score": 0.87,
+   "previous_rank": 1
+  },
+  {
+   "id": "av-2",
+   "slug": "shieldlab",
+   "name": "ShieldLab",
+   "rank": 2,
+   "score": 0.74,
+   "previous_rank": 2
+  },
+  {
+   "id": "av-3",
+   "slug": "novascan",
+   "name": "NovaScan",
+   "rank": 3,
+   "score": 0.61,
+   "previous_rank": 3
+  },
+  {
+   "id": "av-4",
+   "slug": "cleanpc",
+   "name": "CleanPC",
+   "rank": 4,
+   "score": 0.48,
+   "previous_rank": 4
+  },
+  {
+   "id": "av-5",
+   "slug": "zen",
+   "name": "Zen",
+   "rank": 5,
+   "score": 0.35,
+   "previous_rank": 5
+  }
+ ]
+}

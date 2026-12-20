@@ -1,0 +1,13 @@
+{
+ "entity": {
+  "id": "av-1",
+  "slug": "guardone",
+  "name": "GuardOne",
+  "type": "brand",
+  "aliases": [],
+  "website": "https://guardone.example",
+  "categories": [
+   "sample-antivirus"
+  ]
+ }
+}

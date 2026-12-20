@@ -1,0 +1,13 @@
+{
+ "entity": {
+  "id": "av-2",
+  "slug": "shieldlab",
+  "name": "ShieldLab",
+  "type": "brand",
+  "aliases": [],
+  "website": "https://shieldlab.example",
+  "categories": [
+   "sample-antivirus"
+  ]
+ }
+}

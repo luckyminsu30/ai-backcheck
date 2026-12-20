@@ -1,0 +1,37 @@
+[project]
+name = "ai-backcheck"
+version = "0.1.0"
+description = "AI가 추천한 보안 제품의 근거 출처를 브랜드 공식 도메인과 비교하는 도구 (GenRank API v2)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # 실행에는 표준 라이브러리만 쓴다
+
+[project.optional-dependencies]
+dev = ["ruff==0.17.8", "mypy==2.5.0", "coverage==7.18.0"]  # 검사 도구. CI 와 개발할 때만
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["samples", "site", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # 한국어 문장 속 글자(·, ↔ 등)를 헷갈리는 글자로 보지 않는다
+
+[tool.ruff.lint.isort]
+known-first-party = ["backcheck"]
+
+[tool.mypy]
+python_version = "3.10"
+files = ["backcheck"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+check_untyped_defs = true
+
+[tool.coverage.run]
+source = ["backcheck"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false

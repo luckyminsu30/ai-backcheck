@@ -1,0 +1,23 @@
+{
+ "total": 3,
+ "categories": [
+  {
+   "key": "sample-password-manager",
+   "name_ko": "비밀번호 관리자 (샘플)",
+   "name_en": "Password managers (sample)",
+   "parent_key": "sample-security"
+  },
+  {
+   "key": "sample-antivirus",
+   "name_ko": "백신 (샘플)",
+   "name_en": "Antivirus (sample)",
+   "parent_key": "sample-security"
+  },
+  {
+   "key": "sample-coffee",
+   "name_ko": "커피 원두 (샘플)",
+   "name_en": "Coffee beans (sample)",
+   "parent_key": null
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+# push 와 PR 마다 돈다. 하나라도 실패하면 빨간불.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: 테스트 (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: 단위 · 통합 테스트 (바깥 패키지 없이)
+        run: python -m unittest discover -s tests -v
+
+  quality:
+    name: 품질 · 정확도 · 공개 검사 · 미리 그리기
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 검사 도구 설치
+        run: pip install "ruff==0.17.8" "mypy==2.5.0" "coverage==7.18.0"
+      - name: 린트
+        run: ruff check .
+      - name: 포맷
+        run: ruff format --check .
+      - name: 타입 검사
+        run: mypy
+      - name: 커버리지 (90% 이상)
+        run: |
+          coverage run -m unittest discover -s tests
+          coverage report --fail-under=90
+      - name: 닮은꼴 판정 정확도 기준
+        run: python scripts/evaluate.py --check --no-write
+      - name: 공개 전 검사
+        run: python scripts/check_public.py
+      - name: 가짜 데이터로 빌드하고 미리 그리기
+        run: |
+          python scripts/build.py --sample
+          python scripts/prerender.py --require
+          test -s dist/index.html && test -s dist/about.html && test -s dist/llms.txt

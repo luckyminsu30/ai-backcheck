@@ -1,0 +1,45 @@
+{
+ "categories": [
+  {
+   "category": "sample-password-manager",
+   "points": [
+    {
+     "week_start": "2026-11-09",
+     "methodology_version": "2.1",
+     "rank": null,
+     "total": 5
+    },
+    {
+     "week_start": "2026-11-16",
+     "methodology_version": "2.1",
+     "rank": null,
+     "total": 5
+    },
+    {
+     "week_start": "2026-11-23",
+     "methodology_version": "2.1",
+     "rank": 4,
+     "total": 5
+    },
+    {
+     "week_start": "2026-11-30",
+     "methodology_version": "2.1",
+     "rank": 3,
+     "total": 5
+    },
+    {
+     "week_start": "2026-12-07",
+     "methodology_version": "2.1",
+     "rank": null,
+     "total": 5
+    },
+    {
+     "week_start": "2026-12-14",
+     "methodology_version": "2.1",
+     "rank": 3,
+     "total": 5
+    }
+   ]
+  }
+ ]
+}

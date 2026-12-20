@@ -1,0 +1,171 @@
+// AI 백체크 화면 스크립트. site/data/*.json 만 읽는다. API 키는 여기에 없다.
+//
+// Variant 장면을 끼우는 법 (자세한 목록은 docs/ui-slots.md)
+//   - <template data-tpl="이름"> 안의 마크업을 장면 HTML로 바꾼다.
+//   - 값이 들어갈 요소에 data-field="경로" 를 붙인다. 예: data-field="counts.lookalike"
+//   - 상태 색이 필요한 요소에 data-status-of="경로" 를 붙이면 data-status 속성이 생긴다.
+//   - 목록이 들어갈 자리에 data-list="이름" 을 붙인다.
+{
+  const get = (o, path) => path.split(".").reduce((v, k) => (v == null ? v : v[k]), o);
+
+  // 템플릿 하나를 복제해 값을 채운다. 값은 모두 textContent 로 넣는다.
+  function fill(name, data) {
+    const t = document.querySelector(`template[data-tpl="${name}"]`);
+    if (!t) return document.createComment(`template ${name} 없음`);
+    const el = t.content.firstElementChild.cloneNode(true);
+    const all = [el, ...el.querySelectorAll("*")];
+    for (const n of all) {
+      const d = n.dataset;
+      if (d.field) {
+        const v = get(data, d.field);
+        n.textContent = v == null || v === "" ? (d.empty ?? "") : String(v);
+      }
+      if (d.statusOf) n.dataset.status = get(data, d.statusOf) ?? "none";
+      if (d.widthOf) n.style.width = `${Math.round((get(data, d.widthOf) || 0) * 100)}%`;
+      if (d.hrefOf) n.href = get(data, d.hrefOf) ?? "#";
+    }
+    return el;
+  }
+
+  function list(root, name, items, tplName) {
+    for (const box of root.querySelectorAll(`[data-list="${name}"]`)) {
+      box.replaceChildren(...(items || []).map((x) => fill(tplName, x)));
+    }
+  }
+
+  function slot(name) {
+    return document.querySelector(`[data-slot="${name}"]`);
+  }
+
+  async function load(path) {
+    const res = await fetch(path, { cache: "no-store" });
+    if (!res.ok) throw new Error(`${path} ${res.status}`);
+    return res.json();
+  }
+
+  function showMeta(meta) {
+    const s = slot("sample");
+    if (s && meta.is_sample) s.hidden = false;
+    else if (s) s.remove(); // 숨기기만 하면 미리 그린 HTML의 글자로 남는다
+    const m = slot("meta");
+    if (m) {
+      const made = meta.generated_at ? meta.generated_at.slice(0, 16).replace("T", " ") : "";
+      m.textContent = [meta.week_start && `기준 주 ${meta.week_start}`, made && `만든 시각 ${made}`]
+        .filter(Boolean).join(" · ");
+    }
+  }
+
+  function fail(err) {
+    console.error(err);
+    if (document.body.dataset.rendered === "1") return; // 미리 그린 내용이 있으면 그대로 둔다
+    const box = slot("main");
+    const local = location.protocol === "file:";
+    if (box) {
+      box.replaceChildren(fill("error", {
+        message: local
+          ? "파일을 바로 열면 데이터를 읽지 못합니다. 저장소 폴더에서 python3 -m http.server -d site 를 실행한 뒤 http://localhost:8000 으로 여세요."
+          : `데이터를 불러오지 못했습니다. (${err.message})`,
+      }));
+    }
+  }
+
+  const pct = (x) => `${Math.round((x || 0) * 100)}%`;
+  const SCOPE = { brand: "이 브랜드가 나온 답의 출처", category: "카테고리 전체 출처 (브랜드별 출처가 없을 때)", none: "출처 정보 없음" };
+
+  // ---- 화면 1: 카테고리 목록 ----
+  async function renderIndex() {
+    const data = await load("data/index.json");
+    showMeta(data.meta);
+    const box = slot("categories");
+    const cards = data.categories.map((c) => {
+      // 미리 그린 배포본에는 카테고리마다 HTML 파일(c.page)이 있다
+      const el = fill("category", { ...c, href: c.page || `category.html#${c.id}` });
+      list(el, "top", c.top, "top-brand");
+      return el;
+    });
+    box.replaceChildren(...(cards.length ? cards : [fill("empty", {})]));
+    document.body.dataset.rendered = "1";
+  }
+
+  // ---- 화면 2: 카테고리 상세 ----
+  async function renderDetail() {
+    // 주소의 #id, 없으면 미리 그린 페이지에 적어 둔 id
+    const id = location.hash.slice(1) || document.body.dataset.category || "";
+    if (!/^[a-z0-9-]+$/.test(id)) {
+      location.href = "index.html";
+      return;
+    }
+    const [index, d] = await Promise.all([load("data/index.json"), load(`data/c/${id}.json`)]);
+    showMeta(index.meta);
+    document.title = `${d.category.name} · AI 백체크`;
+    document.body.dataset.category = id;
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) {
+      const n = d.counts;
+      desc.content = `${d.category.name}: 브랜드 ${n.brands}개, 출처 도메인 ${n.domains}곳 중 공식 ${n.official}곳, 닮은꼴 ${n.lookalike}곳.`;
+    }
+
+    const head = slot("category");
+    head.replaceChildren(fill("category-head", d));
+
+    const brands = d.brands.map((b, i) => {
+      const consensus = b.checks.find((c) => c.id === "consensus") || {};
+      const models = (consensus.detail?.models || []).map((m) => ({
+        ...m, state: m.mentioned ? "good" : "none", rate_text: m.rate == null ? "기록 없음" : `${pct(m.rate)} 언급`,
+      }));
+      const el = fill("brand", {
+        ...b,
+        official: b.official_domains.length ? b.official_domains.join(", ") : "공식 사이트 정보 없음",
+        scope_note: SCOPE[b.source_scope] || "",
+      });
+      list(el, "chips", b.checks.filter((c) => c.status !== "info"), "chip");
+      list(el, "checks", b.checks, "check");
+      list(el, "models", models, "model");
+      list(el, "sources", b.sources, "source-row");
+      if (i === 0) el.open = true; // 첫 브랜드는 펼쳐 둔다
+      return el;
+    });
+    slot("brands").replaceChildren(...brands);
+
+    const shares = d.type_shares.map((t) => ({ ...t, pct: pct(t.share) }));
+    list(document, "type_shares", shares, "type-bar");
+    const rows = d.domains.map((x) => ({
+      ...x,
+      who: x.brands.map((h) => `${h.name}: ${h.reason_ko}`).join(" · "),
+    }));
+    list(document, "domains", rows, "domain-row");
+    document.body.dataset.rendered = "1";
+  }
+
+  // ---- 판정 방법: 정확도 측정 결과 ----
+  async function renderAbout() {
+    const box = slot("eval");
+    try {
+      const res = await load("data/eval.json");
+      const KO = { official: "공식", lookalike: "닮은꼴", unknown: "판단 보류", other: "무관" };
+      const sets = res.sets.map((r) => {
+        const m = r.metrics;
+        const el = fill("eval-set", {
+          title: `${r.title}: ${r.note}`,
+          p: pct(m.lookalike_precision),
+          r: pct(m.lookalike_recall),
+          f1: m.lookalike_f1.toFixed(3),
+          cases: m.cases,
+          note: `전체 정확도 ${pct(m.accuracy)} · 알려진 공식 도메인을 공식으로 본 비율 ${pct(m.known_official_kept)} · ` +
+            `판단 보류가 맞는 사례에서 보류 ${pct(m.abstain_recall)} · 틀린 사례 ${r.misses.length}건 (${res.date} 측정)`,
+        });
+        list(el, "misses", r.misses.map((x) => ({ ...x, label_ko: KO[x.label], pred_ko: KO[x.pred] })), "miss");
+        return el;
+      });
+      if (sets.length) box.replaceChildren(...sets);
+    } catch (err) {
+      console.warn(err); // 측정 결과가 없으면 안내 글을 그대로 둔다
+    }
+    document.body.dataset.rendered = "1";
+  }
+
+  const page = document.body.dataset.page;
+  const run = page === "detail" ? renderDetail : page === "about" ? renderAbout : renderIndex;
+  run().catch(fail);
+  if (page === "detail") addEventListener("hashchange", () => renderDetail().catch(fail));
+}

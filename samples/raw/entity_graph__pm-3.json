@@ -1,0 +1,38 @@
+{
+ "scope": "category:sample-password-manager",
+ "window": {
+  "to_week": "2026-12-14",
+  "weeks": 4
+ },
+ "co_mentions": [],
+ "sources": [
+  {
+   "domain": "lockbox.example",
+   "type": "official",
+   "answers": 11,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "pcnews.example",
+   "type": "news",
+   "answers": 13,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "lockbx.example",
+   "type": "community",
+   "answers": 1,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "forum.example",
+   "type": "community",
+   "answers": 10,
+   "questions": 2,
+   "surfaces": 3
+  }
+ ]
+}

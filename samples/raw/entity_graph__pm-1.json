@@ -1,0 +1,59 @@
+{
+ "scope": "category:sample-password-manager",
+ "window": {
+  "to_week": "2026-12-14",
+  "weeks": 4
+ },
+ "co_mentions": [],
+ "sources": [
+  {
+   "domain": "keyvault.example",
+   "type": "official",
+   "answers": 20,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "help.keyvault.example",
+   "type": "official",
+   "answers": 7,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "techreview.example",
+   "type": "review",
+   "answers": 18,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "pcnews.example",
+   "type": "news",
+   "answers": 13,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "keyvau1t.example",
+   "type": "community",
+   "answers": 2,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "keyvault-login.example",
+   "type": "reference",
+   "answers": 1,
+   "questions": 2,
+   "surfaces": 3
+  },
+  {
+   "domain": "forum.example",
+   "type": "community",
+   "answers": 10,
+   "questions": 2,
+   "surfaces": 3
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "entity": {
+  "id": "av-4",
+  "slug": "cleanpc",
+  "name": "CleanPC",
+  "type": "brand",
+  "aliases": [],
+  "website": "https://cleanpc.example",
+  "categories": [
+   "sample-antivirus"
+  ]
+ }
+}

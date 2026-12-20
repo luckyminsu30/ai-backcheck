@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-21",
+ "sets": [
+  {
+   "name": "dev",
+   "title": "개발용 사례",
+   "note": "판정 규칙을 만든 쪽이 쓴 사례",
+   "file": "lookalike_cases.json",
+   "thresholds": {
+    "known_official_kept": 1.0,
+    "no_lookalike_without_website": 1.0,
+    "lookalike_precision": 0.9,
+    "lookalike_recall": 0.85,
+    "abstain_recall": 1.0
+   },
+   "date": "2026-12-21",
+   "metrics": {
+    "cases": 84,
+    "accuracy": 0.976,
+    "lookalike_precision": 0.973,
+    "lookalike_recall": 0.973,
+    "lookalike_f1": 0.973,
+    "known_official_kept": 1.0,
+    "abstain_recall": 1.0,
+    "no_lookalike_without_website": 1.0
+   },
+   "confusion": {
+    "official": {
+     "official": 19,
+     "lookalike": 1
+    },
+    "lookalike": {
+     "lookalike": 36,
+     "other": 1
+    },
+    "unknown": {
+     "unknown": 2
+    },
+    "other": {
+     "other": 25
+    }
+   },
+   "misses": [
+    {
+     "brand": "keyvault",
+     "domain": "keyvault-cdn.example",
+     "label": "official",
+     "pred": "lookalike",
+     "why": "브랜드가 따로 쓰는 도메인인데 데이터에 없음"
+    },
+    {
+     "brand": "novascan",
+     "domain": "best-novascn-deals.example",
+     "label": "lookalike",
+     "pred": "other",
+     "why": "긴 이름 안의 오타"
+    }
+   ]
+  },
+  {
+   "name": "heldout1",
+   "title": "독립 사례 1차",
+   "note": "판정 코드를 보지 않은 쪽이 썼다. 결과를 본 뒤 규칙을 고쳤으므로 지금은 회귀 검사용",
+   "file": "lookalike_cases_heldout1.json",
+   "thresholds": {
+    "known_official_kept": 1.0,
+    "no_lookalike_without_website": 1.0,
+    "lookalike_precision": 0.95,
+    "lookalike_recall": 0.9,
+    "abstain_recall": 0.8
+   },
+   "date": "2026-12-21",
+   "metrics": {
+    "cases": 70,
+    "accuracy": 0.971,
+    "lookalike_precision": 1.0,
+    "lookalike_recall": 0.967,
+    "lookalike_f1": 0.983,
+    "known_official_kept": 1.0,
+    "abstain_recall": 0.833,
+    "no_lookalike_without_website": 1.0
+   },
+   "confusion": {
+    "official": {
+     "official": 15
+    },
+    "lookalike": {
+     "lookalike": 29,
+     "other": 1
+    },
+    "unknown": {
+     "unknown": 5,
+     "other": 1
+    },
+    "other": {
+     "other": 19
+    }
+   },
+   "misses": [
+    {
+     "brand": "vyq",
+     "domain": "vyg.example",
+     "label": "lookalike",
+     "pred": "other",
+     "why": "q·g 모양 비슷한 치환"
+    },
+    {
+     "brand": "haneulsup",
+     "domain": "haneulsoop.co.kr",
+     "label": "unknown",
+     "pred": "other",
+     "why": "다른 로마자 표기(숲=soop), 보류"
+    }
+   ]
+  },
+  {
+   "name": "heldout2",
+   "title": "독립 사례 2차",
+   "note": "판정 코드도 1차 사례도 보지 않은 쪽이 썼다. 규칙을 고친 뒤 처음 잰 값",
+   "file": "lookalike_cases_heldout2.json",
+   "thresholds": {
+    "known_official_kept": 1.0,
+    "no_lookalike_without_website": 1.0,
+    "lookalike_precision": 0.85,
+    "lookalike_recall": 0.7,
+    "abstain_recall": 0.5
+   },
+   "date": "2026-12-21",
+   "metrics": {
+    "cases": 76,
+    "accuracy": 0.974,
+    "lookalike_precision": 1.0,
+    "lookalike_recall": 0.933,
+    "lookalike_f1": 0.965,
+    "known_official_kept": 1.0,
+    "abstain_recall": 1.0,
+    "no_lookalike_without_website": 1.0
+   },
+   "confusion": {
+    "official": {
+     "official": 16
+    },
+    "lookalike": {
+     "lookalike": 28,
+     "other": 2
+    },
+    "unknown": {
+     "unknown": 7
+    },
+    "other": {
+     "other": 23
+    }
+   },
+   "misses": [
+    {
+     "brand": "nuriauth",
+     "domain": "nooriauth.example",
+     "label": "lookalike",
+     "pred": "other",
+     "why": "발음 같은 철자 변형"
+    },
+    {
+     "brand": "lumenvpn",
+     "domain": "lumen.example",
+     "label": "lookalike",
+     "pred": "other",
+     "why": "VPN 뗀 핵심 이름만"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 백체크 개발 계획</title>
+<meta name="claude:search" content="앱 'AI 백체크'의 개발 계획과 진행 상황을 보여 주는 페이지. 키 받기 전 할 일과 키 받은 뒤 4시간 반 일정을 단계별 상태와 시간 막대로 보여 주고, 코드가 받기 · 계산 · 보여 주기로 나뉘는 구조도를 손그림 같은 선으로 그렸다. 짙은 바다색 바탕의 개발 로드맵이자 진행표.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0d2d4d;--ink:#fff;--dim:rgba(255,255,255,.68);--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(255,255,255,.18);--card:rgba(255,255,255,.06)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+code{font:inherit;color:var(--sky);overflow-wrap:anywhere}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-top:1px solid var(--line)}
+.band:nth-of-type(even){background:var(--bg2)}
+.in{max-width:1240px;margin:0 auto}
+header.band{border-top:0}
+h1{font-weight:300;font-size:clamp(38px,5.5vw,60px);line-height:1.05;margin:0 0 10px}
+h2{font-weight:400;font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 14px}
+h3{font-weight:500;font-size:17px;margin:0 0 8px}
+p{max-width:68ch;margin:0 0 12px}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--dim);margin-bottom:22px}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px;margin-bottom:24px}
+.scroll a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;min-height:40px;display:flex;align-items:center}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--sky);outline:none}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}
+.count{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
+.count b{font-weight:300;font-size:clamp(56px,8vw,88px);line-height:1;color:var(--sky)}
+.count span{color:var(--dim)}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.steps li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:start;padding:11px 14px;background:var(--card);border-radius:10px}
+.steps li::before{content:"";width:14px;height:14px;margin-top:5px;border-radius:50%;border:2px solid var(--line)}
+.steps li[data-s=done]::before{background:var(--sky);border-color:var(--sky)}
+.steps li[data-s=doing]::before{border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,92,138,.18)}
+.steps li[data-s=wait]::before{border-style:dashed}
+.steps b{font-weight:500;display:block}
+.steps small{display:block;color:var(--dim);font-size:14px;line-height:1.5}
+.steps em{font-style:normal;font-size:13px;color:var(--dim);white-space:nowrap;padding-top:3px}
+.steps li[data-s=done] em{color:var(--sky)}
+.steps li[data-s=doing] em{color:var(--pink)}
+.time{display:flex;height:46px;border-radius:10px;overflow:hidden;margin:4px 0 8px;gap:2px}
+.time div{display:flex;align-items:center;justify-content:center;font-size:13px;background:rgba(143,211,255,.22);color:var(--ink);padding:0 4px;text-align:center;line-height:1.2}
+.time div:nth-child(3){background:rgba(255,92,138,.30)}
+.time div:last-child{background:var(--card);color:var(--dim)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-bottom:16px}
+.fig{overflow-x:auto;margin:18px 0 0}
+.fig svg{display:block;width:100%;min-width:820px;height:auto}
+figcaption{color:var(--dim);font-size:14px;margin-top:10px;max-width:80ch}
+.chk{display:grid;gap:8px;margin-top:10px}
+.chk div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;padding:12px 14px;background:var(--card);border-radius:10px}
+.chk b{font-weight:500}
+.chk span{color:var(--dim);font-size:15px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+.hot{color:var(--pink)}
+footer.band p{font-size:14px;color:var(--dim)}
+@media(max-width:600px){.chk div{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="in">
+<h1>AI 백체크 개발 계획</h1>
+<p class="lead">GenRank 키가 없어도 할 수 있는 일은 키 받기 전에 끝낸다. 키를 받은 날은 확인부터 배포까지 4시간 반 안에 맞춘다.</p>
+<nav class="scroll" aria-label="섹션">
+<a href="#steps">진행 상황</a><a href="#map">코드 구조</a><a href="#probe">키 확인</a><a href="#decide">정할 것</a><a href="#rules">지킬 선</a>
+</nav>
+
+<div class="two" id="steps">
+<div>
+<div class="count"><b id="done">16</b><span>/ 16 · 키 받기 전 할 일 중 끝난 것</span></div>
+<p class="lead" style="font-size:16px">테스트 76개 통과 · 공개 전 검사 통과 · 가짜 서버로 make live 한 바퀴 통과</p>
+<ol class="steps">
+<li data-s="done"><div><b>개발 계획 도식</b><small>이 페이지</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>저장소 뼈대</b><small>폴더, .gitignore, .env.example, git init. 커밋 전 훅이 noreply 주소가 아니면 커밋을 막는다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>닮은꼴 판정</b><small>같은 이름 다른 끝자리, 이름 포함, 비슷한 글자(0↔o, 키릴 문자), 철자 차이, 한글 도메인, 숫자 든 이름. 2~3글자 이름은 온전한 토막일 때만, 흔한 낱말은 빼고 본다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>신뢰도 배지</b><small>AI 합의 · 출처 유형 · 닮은꼴 출처 · 꾸준함. 항목 하나가 실패해도 나머지는 돈다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>가짜 데이터</b><small>카테고리 둘(출처 도메인 15곳 · 11곳), 브랜드 열. 가상 브랜드와 .example 도메인만 쓴다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>API 받기 스크립트</b><small>가짜 GenRank 서버로 확인함: 인증 헤더, language=ko, 같은 날 다시 요청 안 함, 상한, 429 재시도, 401 · 하루 한도에서 멈춤, 파일에 키가 남지 않음</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>빌드</b><small>원자료를 화면용 JSON으로 바꾼다. 응답 모양을 읽는 곳은 shapes.py 한 파일</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>기본 화면 두 개</b><small>목록과 상세. 끼울 자리 목록은 docs/ui-slots.md</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>공개 전 검사와 배포 준비</b><small>check_public.py, GitHub Pages 워크플로, README와 AI 도구 사용 내역</small></div><em>끝남</em></li>
+</ol>
+<h3 style="margin-top:22px">AI 채점 대비</h3>
+<p class="small" style="color:var(--dim);font-size:14px">심사 AI가 데모 주소와 저장소를 읽는다고 본다. 그래서 읽히는 화면과 근거 있는 엔지니어링을 더한다.</p>
+<ol class="steps">
+<li data-s="done"><div><b>코드 품질 검사</b><small>ruff 린트 · 포맷, mypy 타입 검사, 커버리지 측정</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>미리 그린 HTML</b><small>빌드 때 헤드리스 크롬으로 목록 · 상세 · 방법 쪽을 그려 dist/에 둔다. 자바스크립트를 돌리지 않는 AI도 내용을 읽는다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>방법 페이지와 AI용 요약</b><small>about.html에 API 사용표 · 배지 기준 · 판정 순서 · 측정값 · 한계. llms.txt, 모든 쪽에 CSP</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>닮은꼴 판정 정확도 측정</b><small>사례 세 모음 230건. 코드를 안 본 에이전트가 쓴 2차 76건에서 정밀도 100% · 재현율 93.3%. 기준 아래면 CI가 막는다</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>CI</b><small>push마다 파이썬 3.10 · 3.12 · 3.13에서 테스트 76개 · 린트 · 타입 · 커버리지 90% 이상 · 측정 · 공개 검사. README에 배지</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>설계 문서</b><small>docs/ARCHITECTURE.md: 결정과 버린 대안, 위협 표, 실패할 때 동작, 테스트 층</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>README 다듬기</b><small>데모 링크 · 화면 사진 · API 사용표 · 측정 결과 · 품질 표 · AI 도구 사용 내역</small></div><em>끝남</em></li>
+</ol>
+</div>
+
+<div>
+<h3>키 받은 날 4시간 반</h3>
+<div class="time" role="img" aria-label="make live 15분, 멈춘 곳 고치기 60분, push와 자동 배포 30분, Variant 화면 90분, 여유 75분">
+<div style="flex:15">live</div><div style="flex:60">고치기</div><div style="flex:30">push</div><div style="flex:90">Variant 화면</div><div style="flex:75">여유</div>
+</div>
+<div class="ticks"><span>0:00</span><span>1:30</span><span>3:00</span><span>4:30</span></div>
+<ol class="steps">
+<li data-s="done"><div><b>make live</b><small>12-21 새벽에 실제 키로 돌림. 카테고리 셋(디지털 신원 · 비밀번호 관리자 · VPN), 브랜드 30, 출처 도메인 144. 오늘 쓴 요청 약 130 / 1000</small></div><em>끝남</em></li>
+<li data-s="done"><div><b>실제 데이터로 고친 것</b><small>공식 API 문서와 대조: 인용 출처 최대 50, 이력 응답의 category는 객체. website가 모두 비어 별칭의 도메인만 공식으로 봄. 별칭은 이름 비교에서 뺌. 철자 거리 계산 버그, 상위 카테고리 제외, 분당 한도 헤더 따르기, 실제 데이터에 붙던 가짜 데이터 안내 제거, GenRank.com 출처 표기</small></div><em>끝남</em></li>
+<li data-s="wait"><div><b>push → 자동 배포</b><small>noreply 주소 설정, Pages 소스를 GitHub Actions로. 여기서 실제 데이터 데모가 뜨고 출품할 수 있는 상태가 된다</small></div><em>1:15–1:45</em></li>
+<li data-s="wait"><div><b>Variant 화면 끼우기</b><small>배포가 된 다음에 한다. 장면 HTML에 data-field만 붙이면 데이터가 들어간다. README 도구 표에 Variant 추가</small></div><em>1:45–3:15</em></li>
+<li data-s="wait"><div><b>여유</b><small>추정이 빗나간 만큼 여기서 쓴다</small></div><em>3:15–4:30</em></li>
+</ol>
+</div>
+</div>
+</div>
+</header>
+
+<section class="band" id="map">
+<div class="in">
+<h2>코드는 받기 · 계산 · 보여 주기 세 단계로 나뉜다</h2>
+<p>키가 필요한 곳은 받기 단계 하나다. 계산과 화면은 저장된 JSON만 읽기 때문에 오늘 가짜 데이터로 끝까지 만들어 둘 수 있다.</p>
+<figure class="fig">
+<svg viewBox="0 0 1000 340" role="img" aria-label="GenRank API에서 fetch 스크립트가 원자료를 날짜별 폴더에 받고, build 스크립트가 도메인 정리, 닮은꼴 판정, 신뢰도 배지를 계산해 화면용 JSON을 만들고, 목록 화면과 상세 화면이 그 JSON을 읽는다. 가짜 데이터도 같은 build로 들어간다. 테스트와 공개 전 검사가 아래에 있다">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8fd3ff"/></marker></defs>
+<g fill="none" stroke-width="1.6" stroke-linejoin="round">
+<rect x="20" y="118" width="150" height="74" rx="12" stroke="#8fd3ff"/>
+<rect x="215" y="92" width="190" height="126" rx="12" stroke="rgba(255,255,255,.45)"/>
+<rect x="445" y="118" width="122" height="74" rx="12" stroke="rgba(255,255,255,.45)"/>
+<rect x="445" y="232" width="122" height="62" rx="12" stroke="rgba(255,255,255,.45)" stroke-dasharray="5 5"/>
+<rect x="607" y="56" width="200" height="196" rx="12" stroke="#ff5c8a"/>
+<rect x="845" y="70" width="140" height="168" rx="12" stroke="rgba(255,255,255,.45)"/>
+<rect x="607" y="272" width="200" height="50" rx="10" stroke="rgba(255,255,255,.25)"/>
+<rect x="845" y="272" width="140" height="50" rx="10" stroke="rgba(255,255,255,.25)"/>
+<g stroke="#8fd3ff" marker-end="url(#ar)"><path d="M170 155h41"/><path d="M405 155h36"/><path d="M567 155h36"/><path d="M807 155h34"/><path d="M567 262c20 0 22-40 36-48" stroke-dasharray="4 4"/></g>
+</g>
+<g fill="#fff" font-family="Hanken Grotesk, Noto Sans KR, sans-serif" font-size="15">
+<text x="95" y="150" text-anchor="middle" font-weight="600">GenRank API</text>
+<text x="95" y="172" text-anchor="middle" font-size="13" fill="rgba(255,255,255,.68)">api/v2 · 읽기 전용</text>
+<text x="230" y="118" font-weight="600">받기</text>
+<text x="230" y="144" fill="#8fd3ff">scripts/fetch.py</text>
+<text x="230" y="166" fill="#8fd3ff">scripts/probe.py</text>
+<text x="230" y="192" font-size="13" fill="rgba(255,255,255,.68)">키는 환경 변수 · 요청 수 상한</text>
+<text x="506" y="150" text-anchor="middle">data/raw/날짜</text>
+<text x="506" y="172" text-anchor="middle" font-size="13" fill="rgba(255,255,255,.68)">원자료 · 커밋 안 함</text>
+<text x="506" y="259" text-anchor="middle">samples/raw</text>
+<text x="506" y="279" text-anchor="middle" font-size="13" fill="rgba(255,255,255,.68)">가짜 데이터</text>
+<text x="622" y="82" font-weight="600">계산</text>
+<text x="622" y="108" fill="#8fd3ff">scripts/build.py</text>
+<text x="622" y="138" font-size="14">domains.py 도메인 정리</text>
+<text x="622" y="162" font-size="14" fill="#ff5c8a">lookalike.py 닮은꼴 판정</text>
+<text x="622" y="186" font-size="14">badge.py 신뢰도 배지</text>
+<text x="622" y="210" font-size="14">config.py 기준값</text>
+<text x="622" y="234" font-size="13" fill="rgba(255,255,255,.68)">backcheck/ 패키지</text>
+<text x="860" y="96" font-weight="600">보여 주기</text>
+<text x="860" y="124" fill="#8fd3ff">site/data</text>
+<text x="860" y="160" font-size="14">index.html</text>
+<text x="860" y="178" font-size="13" fill="rgba(255,255,255,.68)">카테고리 목록</text>
+<text x="860" y="206" font-size="14">category.html</text>
+<text x="860" y="224" font-size="13" fill="rgba(255,255,255,.68)">상세</text>
+<text x="707" y="302" text-anchor="middle" font-size="14">tests/ 판정 · 배지 · 빌드</text>
+<text x="915" y="294" text-anchor="middle" font-size="14">check_public.py</text>
+<text x="915" y="312" text-anchor="middle" font-size="13" fill="rgba(255,255,255,.68)">push 전 검사</text>
+</g>
+</svg>
+<figcaption>분홍 테두리가 이 앱만의 부분이다. 나머지는 받아서 옮기는 일이라, 키를 받은 뒤 응답 모양이 달라도 받기와 빌드의 읽는 부분만 고치면 된다.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band" id="probe">
+<div class="in">
+<h2>키를 받으면 probe 한 번으로 다섯 가지를 확인한다</h2>
+<p><code>make live</code>의 첫 단계인 <code>scripts/probe.py</code>는 요청을 열두 번 안쪽으로만 쓴다. 아래 질문의 답과 실제 응답 모양을 한 화면에 찍는다. 답에 따라 바로 정할 것도 함께 적었다.</p>
+<div class="chk">
+<div><b>하루 요청 한도</b><span>응답 헤더에 한도가 나오면 받기 스크립트의 요청 수 상한을 거기에 맞춘다</span></div>
+<div><b>한국어 보안 카테고리 수와 크기</b><span>너무 작으면 카테고리 고르는 낱말을 넓힌다. 목록은 API에서 읽으니 코드는 그대로다</span></div>
+<div><b>출처 유형(type) 값</b><span>값의 종류를 보고 화면에 쓸 한국어 이름만 config에 적는다</span></div>
+<div><b>순위 응답에 공식 사이트(website)가 오는지, 빈 비율</b><span>안 오면 브랜드 상세를 따로 받는다. 빈 칸이 많으면 '판단 안 함'이 많아질 뿐 앱은 돈다</span></div>
+<div><b>브랜드 출처와 이력 경로가 열리는지</b><span>열리면 브랜드별 출처로 판정하고 '꾸준함' 항목을 켠다. 안 열리면 카테고리 출처로 판정한다</span></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="decide">
+<div class="in">
+<h2>정할 것</h2>
+<div class="two">
+<ul>
+<li><b>대회 규칙 원문</b>: 데모 주소가 필요한지, GenRank 데이터를 공개해도 되는지, 저작권이 누구에게 가는지. 키 받기 전에 확인</li>
+<li><b>데이터 공개 방식</b>: 키를 GitHub Secrets에 넣고 배포 때 받을지, 받은 결과를 커밋할지. 규칙을 본 뒤</li>
+<li><b>GitHub noreply 주소</b>: 첫 커밋 전에 저장소에만 설정한다</li>
+</ul>
+<ul>
+<li><b>docs/IDEA.md</b>: 지울지, 남겨 두고 다듬을지</li>
+<li><b>배지 이름</b>: 신뢰도로 갈지</li>
+<li><b>Variant 장면</b>: 목록과 상세 두 장면이면 충분하다</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" id="rules">
+<div class="in">
+<h2>지킬 선</h2>
+<ul>
+<li>API 키는 환경 변수에만 둔다. 저장소와 브라우저 코드에는 넣지 않는다</li>
+<li>출처 사이트에는 접속하지 않는다. GenRank 데이터 안의 도메인 이름만 비교한다</li>
+<li class="hot">사칭이나 피싱이라고 단정하지 않는다. '공식 도메인과 다름 · 이름이 닮음'까지만 쓴다</li>
+<li>push 전에 공개 전 검사를 돌린다</li>
+</ul>
+</div>
+</section>
+
+<footer class="band">
+<div class="in">
+<p>아이디어 도식은 docs/idea.html에 있다. 일정은 키 받는 날 기준이다. 응답 모양은 키를 받기 전에 추정했다.</p>
+</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 백체크 아이디어 도식</title>
+<meta name="claude:search" content="AI가 추천한 보안 제품의 근거 출처를 브랜드 공식 사이트와 비교하는 앱 'AI 백체크'의 아이디어 도식. 짙은 바다색 바탕에 손으로 그린 흐름도 세 장과 두 화면의 와이어프레임이 있다. 데이터 흐름, 닮은꼴 출처 판정, 신뢰도 배지, 화면 구조를 한 페이지에 보여 주는 기획서이자 시스템 다이어그램.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0d2d4d;--ink:#fff;--dim:rgba(255,255,255,.68);--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(255,255,255,.18);--card:rgba(255,255,255,.06)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-top:1px solid var(--line)}
+.band:nth-of-type(even){background:var(--bg2)}
+.in{max-width:1240px;margin:0 auto}
+header.band{border-top:0;padding-bottom:clamp(20px,3vw,40px)}
+h1{font-weight:300;font-size:clamp(38px,5.5vw,60px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-weight:400;font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 14px}
+h3{font-weight:500;font-size:17px;margin:0 0 8px}
+p{max-width:68ch;margin:0 0 12px}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--dim);margin-bottom:22px}
+.scroll{display:flex;gap:6px;overflow-x:auto;padding:4px 0 2px}
+.scroll a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;min-height:40px;display:flex;align-items:center}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--sky);outline:none}
+.fig{overflow-x:auto;margin:18px 0 0}
+.fig svg{display:block;width:100%;min-width:820px;height:auto;color:var(--ink)}
+figure{margin:0}
+figcaption{color:var(--dim);font-size:14px;margin-top:10px;max-width:80ch}
+.small{font-size:13px;color:var(--dim)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:12px}
+.big{font-family:"Hanken Grotesk",sans-serif;font-weight:300;font-size:clamp(56px,8vw,96px);line-height:1;color:var(--pink)}
+.big.sky{color:var(--sky)}
+.rows{display:grid;gap:8px;margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);align-items:center;gap:10px;padding:12px 14px;background:var(--card);border-radius:10px}
+.row b{font-weight:500}
+.row .ar{color:var(--sky);text-align:center}
+.mat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:12px}
+.mat div{background:var(--card);border-radius:10px;padding:14px 16px}
+.mat .k{font-size:13px;color:var(--dim)}
+.mat .hot{outline:1px solid var(--pink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+ul{margin:0;padding-left:20px}
+li{margin:6px 0}
+.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:16px}
+.scr{background:#0f3357;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.scr .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line)}
+.scr .bar b{font-weight:600}
+.scr .body{padding:14px 16px;display:grid;gap:12px}
+.tag{font-size:13px;color:var(--dim)}
+.chip{display:inline-block;font-size:13px;line-height:1.3;padding:4px 9px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.chip.p{border-color:var(--pink);color:var(--pink)}
+.chip.s{border-color:var(--sky);color:var(--sky)}
+.cat{background:var(--card);border-radius:10px;padding:12px 14px}
+.cat h3{font-size:15px}
+.prod{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:8px 0;border-top:1px solid var(--line)}
+.prod .n{width:22px;color:var(--dim)}
+.prod .nm{font-weight:500;margin-right:6px}
+.blk h3{font-size:14px;color:var(--dim);font-weight:400}
+.ai{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:6px}
+.ai span{background:var(--card);border-radius:8px;padding:8px 10px;font-size:14px}
+.ai span i{font-style:normal;color:var(--dim);display:block;font-size:13px}
+.bars{display:grid;gap:6px}
+.bars div{display:grid;grid-template-columns:4.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px}
+.bars span{height:10px;border-radius:5px;background:var(--sky)}
+.bars em{font-style:normal;text-align:end;color:var(--dim)}
+.look{border:1px solid var(--pink);border-radius:10px;padding:10px 12px;font-size:14px}
+.look code{color:var(--pink);font:14px "Hanken Grotesk",monospace}
+.foot{font-size:13px;color:var(--dim);border-top:1px solid var(--line);padding-top:10px}
+footer.band p{font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+
+<header class="band">
+<div class="in">
+<h1>AI 백체크</h1>
+<p class="lead">AI가 추천한 것, 믿어도 될까? GenRank가 매주 모으는 AI 추천 데이터로, 추천의 근거가 공식 사이트인지 이름만 닮은 다른 곳인지 보여 주는 앱.</p>
+<nav class="scroll" aria-label="섹션">
+<a href="#why">왜</a><a href="#flow">데이터 흐름</a><a href="#judge">닮은꼴 판정</a><a href="#badge">신뢰도 배지</a><a href="#screens">화면 구조</a><a href="#grow">확장</a><a href="#rules">지킬 선</a>
+</nav>
+
+<figure class="fig">
+<svg viewBox="0 0 960 400" role="img" aria-label="사람이 AI에 보안 제품을 묻고, AI가 추천과 근거 출처를 주면, AI 백체크가 GenRank의 공식 사이트 정보와 출처를 비교해 공식, 다른 유형, 닮은꼴로 나눠 보여 준다">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="a1p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5c8a"/></marker>
+<marker id="a1s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8fd3ff"/></marker>
+</defs>
+<text x="20" y="40" font-size="13" fill="#8fd3ff">사람이 AI에 묻는다</text>
+<rect x="20" y="60" width="250" height="80" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.5"/>
+<path d="M60,140 L52,162 L84,140" fill="#ffffff" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.5"/>
+<text x="145" y="108" font-size="20" text-anchor="middle" fill="currentColor">백신 뭐 깔지?</text>
+<circle cx="60" cy="214" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M22,292 Q60,236 98,292" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="272" y1="100" x2="334" y2="100" stroke="currentColor" marker-end="url(#a1)"/>
+<text x="303" y="88" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.7">묻는다</text>
+
+<text x="340" y="40" font-size="13" fill="#8fd3ff">AI의 답</text>
+<rect x="340" y="60" width="270" height="250" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5"/>
+<text x="360" y="92" font-size="13" fill="currentColor" fill-opacity="0.7">추천</text>
+<text x="360" y="122" font-size="22" font-weight="500" fill="currentColor">1위 제품 A</text>
+<text x="360" y="162" font-size="13" fill="currentColor" fill-opacity="0.7">근거로 든 출처</text>
+<rect x="356" y="175" width="238" height="30" rx="6" fill="#ffffff" fill-opacity="0.07"/>
+<text x="368" y="195" font-size="13" fill="currentColor">producta.example</text>
+<rect x="356" y="213" width="238" height="30" rx="6" fill="#ffffff" fill-opacity="0.07"/>
+<text x="368" y="233" font-size="13" fill="currentColor">testlab.example</text>
+<rect x="356" y="251" width="238" height="30" rx="6" fill="#ffffff" fill-opacity="0.07"/>
+<text x="368" y="271" font-size="13" fill="currentColor">producta-login.example</text>
+
+<line x1="614" y1="190" x2="676" y2="190" stroke="#8fd3ff" marker-end="url(#a1s)"/>
+<line x1="614" y1="228" x2="676" y2="228" stroke="currentColor" marker-end="url(#a1)"/>
+<line x1="614" y1="266" x2="676" y2="266" stroke="#ff5c8a" marker-end="url(#a1p)"/>
+
+<text x="680" y="40" font-size="13" fill="#8fd3ff">AI 백체크의 비교</text>
+<rect x="680" y="60" width="270" height="250" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.5"/>
+<text x="700" y="92" font-size="13" fill="currentColor" fill-opacity="0.7">신뢰도 항목</text>
+<rect x="700" y="102" width="110" height="28" rx="14" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+<text x="755" y="121" font-size="12" text-anchor="middle" fill="currentColor">AI 절반 이상</text>
+<rect x="818" y="102" width="112" height="28" rx="14" fill="none" stroke="currentColor" stroke-opacity="0.5"/>
+<text x="874" y="121" font-size="12" text-anchor="middle" fill="currentColor">3주 연속</text>
+<text x="700" y="162" font-size="13" fill="currentColor" fill-opacity="0.7">출처 판정</text>
+<rect x="696" y="175" width="238" height="30" rx="6" fill="none" stroke="#8fd3ff"/>
+<text x="708" y="195" font-size="13" fill="#8fd3ff">공식 도메인</text>
+<rect x="696" y="213" width="238" height="30" rx="6" fill="#ffffff" fill-opacity="0.07"/>
+<text x="708" y="233" font-size="13" fill="currentColor">시험소 유형</text>
+<rect x="696" y="251" width="238" height="30" rx="6" fill="none" stroke="#ff5c8a"/>
+<text x="708" y="271" font-size="13" fill="#ff5c8a">닮은꼴 · 공식 도메인과 다름</text>
+
+<rect x="680" y="342" width="270" height="40" rx="8" fill="none" stroke="#8fd3ff" stroke-dasharray="4 4"/>
+<text x="815" y="367" font-size="13" text-anchor="middle" fill="#8fd3ff">GenRank: 공식 사이트 · 인용 출처</text>
+<line x1="815" y1="342" x2="815" y2="314" stroke="#8fd3ff" marker-end="url(#a1s)"/>
+</svg>
+<figcaption>AI가 근거로 든 출처 도메인을 GenRank의 브랜드 공식 사이트와 비교해 공식인지 이름만 닮은 다른 곳인지 보여 준다. 그림의 제품과 도메인은 샘플이다. .example은 실제로 쓰이지 않도록 예약된 이름이다.</figcaption>
+</figure>
+</div>
+</header>
+
+<section class="band" id="why">
+<div class="in">
+<h2>AI가 알려 준 로그인 주소는 셋 중 하나꼴로 브랜드 것이 아니었다</h2>
+<p>사람들은 "백신 뭐 깔지?", "비밀번호 관리자 뭐 쓰지?"를 AI에 묻는다. 보안 담당자가 없는 작은 회사 사람과 일반인이 특히 그렇다. 그런데 AI가 내놓은 주소와 근거가 추천한 제품 회사의 것이 아닐 수 있다.</p>
+<div class="figs">
+<div>
+<div class="big">34%</div>
+<p>AI에 50개 브랜드의 로그인 주소를 특별한 요령 없이 물었을 때 나온 호스트 131개 가운데 그 브랜드 소유가 아닌 비율. 그중 하나는 실제로 운영 중인 피싱 사이트였다.</p>
+<p class="small"><a href="https://www.netcraft.com/blog/large-language-models-are-falling-for-phishing-scams">Netcraft, 2025</a> · GPT-4.1 계열 모델</p>
+</div>
+<div>
+<div class="big sky">21.7%</div>
+<p>오픈소스 모델이 생성한 코드가 가리킨 패키지 가운데 세상에 없는 이름의 평균 비율. 상용 모델은 5.2% 이상. 공격자는 그 이름을 먼저 등록해 둔다.</p>
+<p class="small"><a href="https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen">Spracklen 외, USENIX Security 2025</a></p>
+</div>
+</div>
+<p>GenRank는 추천된 브랜드의 공식 사이트와 AI가 근거로 든 출처 도메인을 함께 준다. 이 둘을 비교하면 AI 추천의 근거가 믿을 만한지 따져 볼 수 있다.</p>
+</div>
+</section>
+
+<section class="band" id="flow">
+<div class="in">
+<h2>GenRank 데이터를 항목별로 검사해 두 화면에 보여 준다</h2>
+<figure class="fig">
+<svg viewBox="0 0 1010 400" role="img" aria-label="GenRank API의 여섯 가지 데이터를 네 가지 항목으로 검사해 신뢰도 배지를 만들고 배지와 순위를 화면 1과 화면 2에 보여 준다. 닮은꼴 출처 검사는 인용 출처와 공식 사이트 두 데이터를 비교한다">
+<defs>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="a2p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff5c8a"/></marker>
+</defs>
+<text x="120" y="18" font-size="13" text-anchor="middle" fill="#8fd3ff">GenRank API · 읽기 전용</text>
+<g fill="#ffffff" fill-opacity="0.07" stroke="currentColor" stroke-opacity="0.45">
+<rect x="20" y="30" width="200" height="44" rx="8"/>
+<rect x="20" y="90" width="200" height="44" rx="8"/>
+<rect x="20" y="150" width="200" height="44" rx="8"/>
+<rect x="20" y="210" width="200" height="44" rx="8"/>
+<rect x="20" y="270" width="200" height="44" rx="8"/>
+<rect x="20" y="330" width="200" height="44" rx="8"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<text x="120" y="57">카테고리 목록</text>
+<text x="120" y="117">순위</text>
+<text x="120" y="177">AI별 표</text>
+<text x="120" y="237">인용 출처 도메인</text>
+<text x="120" y="297">브랜드 공식 사이트</text>
+<text x="120" y="357">이력</text>
+</g>
+
+<polyline points="220,52 960,52 960,136" fill="none" stroke="currentColor" stroke-opacity="0.6" marker-end="url(#a2)"/>
+<text x="560" y="44" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.75">카테고리 · 보안부터, 전체 N개 중 k개</text>
+<polyline points="220,112 890,112 890,136" fill="none" stroke="currentColor" stroke-opacity="0.6" marker-end="url(#a2)"/>
+<text x="560" y="104" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.75">순위</text>
+
+<text x="430" y="140" font-size="13" text-anchor="middle" fill="#8fd3ff">검사 · 항목별로 추가</text>
+<g fill="#ffffff" fill-opacity="0.07" stroke="currentColor" stroke-opacity="0.45">
+<rect x="330" y="150" width="200" height="44" rx="8"/>
+<rect x="330" y="210" width="200" height="44" rx="8"/>
+<rect x="330" y="330" width="200" height="44" rx="8"/>
+</g>
+<rect x="330" y="270" width="200" height="44" rx="8" fill="#ff5c8a" fill-opacity="0.12" stroke="#ff5c8a"/>
+<g font-size="13" text-anchor="middle" fill="currentColor">
+<text x="430" y="177">AI 합의 비율</text>
+<text x="430" y="237">출처 유형</text>
+<text x="430" y="297" fill="#ff5c8a">닮은꼴 출처</text>
+<text x="430" y="357">꾸준함 · 몇 주 연속</text>
+</g>
+
+<line x1="220" y1="172" x2="327" y2="172" stroke="currentColor" stroke-opacity="0.7" marker-end="url(#a2)"/>
+<line x1="220" y1="232" x2="327" y2="232" stroke="currentColor" stroke-opacity="0.7" marker-end="url(#a2)"/>
+<line x1="220" y1="236" x2="327" y2="282" stroke="#ff5c8a" marker-end="url(#a2p)"/>
+<text x="290" y="262" font-size="11" fill="#ff5c8a">출처</text>
+<line x1="220" y1="300" x2="327" y2="300" stroke="#ff5c8a" marker-end="url(#a2p)"/>
+<text x="246" y="322" font-size="11" fill="#ff5c8a">공식 도메인</text>
+<line x1="220" y1="352" x2="327" y2="352" stroke="currentColor" stroke-opacity="0.7" marker-end="url(#a2)"/>
+
+<g stroke="currentColor" stroke-opacity="0.6">
+<line x1="530" y1="172" x2="617" y2="250" marker-end="url(#a2)"/>
+<line x1="530" y1="232" x2="617" y2="258" marker-end="url(#a2)"/>
+<line x1="530" y1="292" x2="617" y2="266" marker-end="url(#a2)"/>
+<line x1="530" y1="352" x2="617" y2="274" marker-end="url(#a2)"/>
+</g>
+<rect x="620" y="205" width="170" height="114" rx="12" fill="#ffffff" fill-opacity="0.1" stroke="currentColor"/>
+<text x="705" y="256" font-size="16" font-weight="500" text-anchor="middle" fill="currentColor">신뢰도 배지</text>
+<text x="705" y="280" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.75">항목을 그대로 보여 줌</text>
+
+<line x1="790" y1="240" x2="843" y2="186" stroke="currentColor" marker-end="url(#a2)"/>
+<line x1="790" y1="284" x2="843" y2="338" stroke="currentColor" marker-end="url(#a2)"/>
+<rect x="845" y="140" width="150" height="64" rx="10" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff"/>
+<text x="920" y="167" font-size="14" font-weight="500" text-anchor="middle" fill="currentColor">화면 1</text>
+<text x="920" y="188" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.8">카테고리별 추천</text>
+<rect x="845" y="320" width="150" height="64" rx="10" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff"/>
+<text x="920" y="347" font-size="14" font-weight="500" text-anchor="middle" fill="currentColor">화면 2</text>
+<text x="920" y="368" font-size="12" text-anchor="middle" fill="currentColor" fill-opacity="0.8">AI별 · 출처 · 닮은꼴</text>
+<line x1="920" y1="206" x2="920" y2="316" stroke="currentColor" marker-end="url(#a2)"/>
+<text x="928" y="266" font-size="11" fill="currentColor" fill-opacity="0.75">누르면</text>
+</svg>
+<figcaption>닮은꼴 출처 검사(분홍)는 AI가 근거로 든 출처 도메인과 GenRank에 등록된 브랜드 공식 사이트, 두 데이터를 비교한다. 나머지 검사는 데이터를 하나씩 쓴다. 검사 항목을 따로 떼어 만들기 때문에 GenRank가 새 데이터를 제공하면 항목 하나를 추가하면 된다.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band" id="judge">
+<div class="in">
+<h2>닮은꼴은 도메인 이름만 비교해 판정한다</h2>
+<figure class="fig">
+<svg viewBox="0 0 1000 310" role="img" aria-label="출처 도메인을 등록 도메인으로 자른 뒤, 공식 사이트 칸이 비어 있으면 판정하지 않고, 공식 도메인과 같으면 공식, 브랜드 이름이 들어 있거나 철자가 조금 다르면 닮은꼴, 아니면 GenRank 출처 유형대로 둔다">
+<defs>
+<marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+</defs>
+<g fill="#ffffff" fill-opacity="0.07" stroke="currentColor" stroke-opacity="0.45">
+<rect x="10" y="125" width="170" height="60" rx="8"/>
+<rect x="210" y="125" width="170" height="60" rx="8"/>
+<rect x="410" y="125" width="160" height="60" rx="30"/>
+<rect x="600" y="125" width="160" height="60" rx="30"/>
+<rect x="790" y="125" width="200" height="60" rx="30"/>
+<rect x="410" y="235" width="160" height="56" rx="8"/>
+<rect x="790" y="20" width="200" height="56" rx="8"/>
+</g>
+<rect x="600" y="20" width="160" height="56" rx="8" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff"/>
+<rect x="765" y="235" width="230" height="56" rx="8" fill="#ff5c8a" fill-opacity="0.12" stroke="#ff5c8a"/>
+<g font-size="12" text-anchor="middle" fill="currentColor">
+<text x="95" y="149" fill-opacity="0.7">출처 도메인</text>
+<text x="95" y="170">login.producta.example</text>
+<text x="295" y="149" fill-opacity="0.7">등록 도메인으로 자름</text>
+<text x="295" y="170">producta.example</text>
+<text x="490" y="150">공식 사이트 칸이</text>
+<text x="490" y="168">채워져 있나?</text>
+<text x="680" y="150">공식 도메인과 같나?</text>
+<text x="680" y="168">하위 도메인 포함</text>
+<text x="890" y="150">브랜드 이름이 들어 있거나</text>
+<text x="890" y="168">철자가 조금 다른가?</text>
+<text x="490" y="259" font-size="13">판정 안 함</text>
+<text x="490" y="279" fill-opacity="0.7">공식 도메인 정보 없음</text>
+<text x="680" y="53" font-size="15" fill="#8fd3ff">공식</text>
+<text x="890" y="45" font-size="13">GenRank 출처 유형대로</text>
+<text x="890" y="64" fill-opacity="0.7">언론 · 리뷰 등</text>
+<text x="880" y="259" font-size="13" fill="#ff5c8a">닮은꼴</text>
+<text x="880" y="279">공식 도메인과 다름 · 이름이 닮음</text>
+</g>
+<g stroke="currentColor" stroke-opacity="0.75">
+<line x1="180" y1="155" x2="207" y2="155" marker-end="url(#a3)"/>
+<line x1="380" y1="155" x2="407" y2="155" marker-end="url(#a3)"/>
+<line x1="490" y1="185" x2="490" y2="232" marker-end="url(#a3)"/>
+<line x1="570" y1="155" x2="597" y2="155" marker-end="url(#a3)"/>
+<line x1="680" y1="125" x2="680" y2="79" marker-end="url(#a3)"/>
+<line x1="760" y1="155" x2="787" y2="155" marker-end="url(#a3)"/>
+<line x1="890" y1="185" x2="890" y2="232" marker-end="url(#a3)"/>
+<line x1="890" y1="125" x2="890" y2="79" marker-end="url(#a3)"/>
+</g>
+<g font-size="11" fill="currentColor" fill-opacity="0.75">
+<text x="498" y="213">아니오</text>
+<text x="583" y="146" text-anchor="middle">예</text>
+<text x="688" y="106">예</text>
+<text x="774" y="143" text-anchor="middle">아니오</text>
+<text x="898" y="213">예</text>
+<text x="898" y="106">아니오</text>
+</g>
+</svg>
+<figcaption>공식 사이트 칸이 채워진 브랜드만 판정한다. 이름이 닮아도 화면에 적는 말은 "공식 도메인과 다름 · 이름이 닮음"까지다.</figcaption>
+</figure>
+<div class="mat">
+<div><h3>브랜드의 다른 도메인</h3><p class="small">한 브랜드가 도메인을 여럿 가질 수 있는데 공식 사이트 칸에는 하나뿐이다. 브랜드가 직접 쓰는 다른 도메인도 닮은꼴로 잡힐 수 있다.</p></div>
+<div><h3>짧은 이름</h3><p class="small">이름이 짧으면 철자 한두 자 차이가 우연히 많이 걸린다. 허용하는 차이를 이름 길이에 비례해 정한다.</p></div>
+<div><h3>공식 사이트 칸이 빈 경우</h3><p class="small">공식 사이트 칸이 비어 있다고 공식 사이트가 없다는 뜻은 아니다. 그 경우에는 판정하지 않는다.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="badge">
+<div class="in">
+<h2>신뢰도 배지는 점수 대신 네 가지 항목을 보여 준다</h2>
+<p>항목을 그대로 보여 주고 판단은 보는 사람이 한다.</p>
+<div class="mat">
+<div><span class="k">AI별 표에서</span><h3>AI 합의</h3><p class="small">이 제품을 꼽은 AI의 비율. 전체 AI 수에 대한 비율이라 AI가 늘어도 기준을 고칠 필요가 없다.</p></div>
+<div><span class="k">이력에서</span><h3>꾸준함</h3><p class="small">몇 주 연속으로 꼽혔나.</p></div>
+<div><span class="k">출처 유형(type)에서</span><h3>출처 유형</h3><p class="small">공식, 언론, 리뷰 등 근거가 어디서 왔나. 유형 이름은 GenRank 값을 그대로 쓴다.</p></div>
+<div class="hot"><span class="k">닮은꼴 판정에서</span><h3>닮은꼴</h3><p class="small">출처 몇 개를 검사했고 닮은꼴이 몇 건인가. 0건도 결과로 보여 준다.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="screens">
+<div class="in">
+<h2>카테고리 목록 화면과 상세 화면</h2>
+<p>구조만 잡았다. 디자인은 마지막에 따로 정한다.</p>
+<div class="screens">
+<div class="scr" aria-label="화면 1 카테고리 목록 와이어프레임">
+<div class="bar"><b>AI 백체크</b><span class="chip s">보안 · 전체 N개 중 k개</span></div>
+<div class="body">
+<div class="cat">
+<h3>백신 및 엔드포인트 보안</h3>
+<div class="prod"><span class="n">1</span><span class="nm">제품 A</span><span class="chip">AI 절반 이상</span><span class="chip">3주 연속</span><span class="chip p">닮은꼴 1</span></div>
+<div class="prod"><span class="n">2</span><span class="nm">제품 B</span><span class="chip">AI 절반 이상</span><span class="chip">5주 연속</span><span class="chip">닮은꼴 0</span></div>
+<div class="prod"><span class="n">3</span><span class="nm">제품 C</span><span class="chip">AI 절반 미만</span><span class="chip">1주</span><span class="chip">닮은꼴 0</span></div>
+</div>
+<div class="cat">
+<h3>비밀번호 관리자</h3>
+<div class="prod"><span class="n">1</span><span class="nm">제품 D</span><span class="chip">AI 절반 이상</span><span class="chip">8주 연속</span><span class="chip">닮은꼴 0</span></div>
+<div class="prod"><span class="n">2</span><span class="nm">제품 E</span><span class="chip">AI 절반 이상</span><span class="chip">2주 연속</span><span class="chip">공식 정보 없음</span></div>
+</div>
+<div class="foot">이번 주 출처 N개 검사 · 닮은꼴 1건</div>
+</div>
+</div>
+
+<div class="scr" aria-label="화면 2 상세 와이어프레임">
+<div class="bar"><b>제품 A</b><span class="tag">백신 및 엔드포인트 보안</span></div>
+<div class="body">
+<div class="blk"><h3>AI별 추천</h3>
+<div class="ai"><span>AI 1<i>1위</i></span><span>AI 2<i>1위</i></span><span>AI 3<i>3위</i></span><span>AI 4<i>안 꼽음</i></span></div>
+</div>
+<div class="blk"><h3>출처 유형</h3>
+<div class="bars">
+<div>공식<span style="width:38%"></span><em>38%</em></div>
+<div>언론<span style="width:27%"></span><em>27%</em></div>
+<div>리뷰<span style="width:21%"></span><em>21%</em></div>
+<div>기타<span style="width:14%"></span><em>14%</em></div>
+</div>
+</div>
+<div class="blk"><h3>닮은꼴</h3>
+<div class="look"><code>producta-login.example</code><br>공식 도메인과 다름 · 이름이 닮음 · AI 2곳이 인용</div>
+</div>
+<div class="foot">출처 24개 검사 · 닮은꼴 1건</div>
+</div>
+</div>
+</div>
+<p class="small" style="margin-top:12px">두 화면의 제품, AI 이름, 숫자, 도메인은 모두 샘플이다.</p>
+</div>
+</section>
+
+<section class="band" id="grow">
+<div class="in">
+<h2>GenRank 데이터가 늘면 앱도 따라 넓어지게 짠다</h2>
+<div class="rows">
+<div class="row"><span>카테고리가 늘면</span><span class="ar">→</span><b>코드를 고치지 않아도 목록이 늘어난다</b></div>
+<div class="row"><span>측정하는 AI가 늘면</span><span class="ar">→</span><b>합의 비율을 더 잘게 나눠 본다</b></div>
+<div class="row"><span>답변마다 인용한 URL을 받게 되면</span><span class="ar">→</span><b>닮은꼴을 도메인보다 자세한 URL 단위로 본다</b></div>
+<div class="row"><span>주별 데이터가 쌓이면</span><span class="ar">→</span><b>몇 주 연속 꼽혔는지, 어떤 출처가 갑자기 나타났는지 보인다</b></div>
+<div class="row"><span>새 데이터 칸이 생기면</span><span class="ar">→</span><b>검사 항목을 하나 추가한다</b></div>
+</div>
+<p style="margin-top:16px">그러려면 카테고리, AI 목록, 출처 유형을 코드에 박지 않고 API에서 읽는다. 기준은 "6곳 중 3곳" 같은 숫자가 아니라 "절반 이상" 같은 비율로 둔다. 닮은꼴이 지금 0건이어도 새 주 데이터가 들어오면 다시 검사하므로 한 건이라도 나오면 화면에 바로 뜬다.</p>
+</div>
+</section>
+
+<section class="band" id="rules">
+<div class="in two">
+<div>
+<h2>지킬 선</h2>
+<ul>
+<li><b>남의 사이트에 접속하지 않는다.</b> GenRank 데이터 안의 이름만 맞댄다.</li>
+<li><b>"사칭"이나 "피싱"이라고 단정하지 않는다.</b> "공식 도메인과 다름 · 이름이 닮음"이라는 사실만 표시한다.</li>
+<li><b>API 키는 서버에만 둔다.</b> 저장소와 브라우저 코드에는 넣지 않는다.</li>
+</ul>
+</div>
+<div>
+<h2>키를 받은 뒤 확인할 것</h2>
+<ul>
+<li>하루 요청 한도</li>
+<li>한국어 지수에 있는 보안 카테고리 수</li>
+<li>출처 유형(type) 값의 종류, 답변마다 인용한 URL을 받을 수 있는지</li>
+<li>브랜드 공식 사이트 칸이 비어 있는 비율</li>
+<li>실제 닮은꼴 건수. 0건이면 앱의 중심은 신뢰도 배지가 된다</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<div class="in">
+<p>GenRank API로 만드는 공모전 출품작의 아이디어 단계 도식. 출처: <a href="https://www.netcraft.com/blog/large-language-models-are-falling-for-phishing-scams">Netcraft, Large Language Models (LLMs) Are Falling for Phishing Scams (2025)</a> · <a href="https://www.usenix.org/conference/usenixsecurity25/presentation/spracklen">Spracklen 외, We Have a Package for You! (USENIX Security 2025)</a></p>
+</div>
+</footer>
+
+</body>
+</html>

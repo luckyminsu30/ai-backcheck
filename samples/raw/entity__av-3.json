@@ -1,0 +1,13 @@
+{
+ "entity": {
+  "id": "av-3",
+  "slug": "novascan",
+  "name": "NovaScan",
+  "type": "brand",
+  "aliases": [],
+  "website": "https://www.novascan.example",
+  "categories": [
+   "sample-antivirus"
+  ]
+ }
+}

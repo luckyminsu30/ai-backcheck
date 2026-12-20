@@ -1,0 +1,147 @@
+{
+ "week_start": "2026-12-14",
+ "answers": [
+  {
+   "model_id": "ai-1",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  },
+  {
+   "model_id": "ai-2",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  },
+  {
+   "model_id": "ai-3",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  },
+  {
+   "model_id": "ai-4",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  },
+  {
+   "model_id": "ai-5",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  },
+  {
+   "model_id": "ai-6",
+   "asked": 40,
+   "answers": 40,
+   "cited_answers": 31
+  }
+ ],
+ "types": [
+  {
+   "type": "official",
+   "responses": 110,
+   "share": 0.458
+  },
+  {
+   "type": "review",
+   "responses": 45,
+   "share": 0.188
+  },
+  {
+   "type": "news",
+   "responses": 47,
+   "share": 0.196
+  },
+  {
+   "type": "community",
+   "responses": 35,
+   "share": 0.146
+  },
+  {
+   "type": "reference",
+   "responses": 3,
+   "share": 0.013
+  }
+ ],
+ "domains": [
+  {
+   "domain": "guardone.example",
+   "type": "official",
+   "responses": 50,
+   "questions": 8,
+   "models": 3
+  },
+  {
+   "domain": "shieldlab.example",
+   "type": "official",
+   "responses": 30,
+   "questions": 5,
+   "models": 1
+  },
+  {
+   "domain": "novascan.example",
+   "type": "official",
+   "responses": 20,
+   "questions": 3,
+   "models": 3
+  },
+  {
+   "domain": "cleanpc.example",
+   "type": "official",
+   "responses": 10,
+   "questions": 1,
+   "models": 5
+  },
+  {
+   "domain": "av-testlab.example",
+   "type": "review",
+   "responses": 45,
+   "questions": 7,
+   "models": 4
+  },
+  {
+   "domain": "pcnews.example",
+   "type": "news",
+   "responses": 33,
+   "questions": 5,
+   "models": 4
+  },
+  {
+   "domain": "zenith-news.example",
+   "type": "news",
+   "responses": 14,
+   "questions": 2,
+   "models": 3
+  },
+  {
+   "domain": "forum.example",
+   "type": "community",
+   "responses": 22,
+   "questions": 3,
+   "models": 5
+  },
+  {
+   "domain": "guard0ne.example",
+   "type": "community",
+   "responses": 5,
+   "questions": 1,
+   "models": 6
+  },
+  {
+   "domain": "shieldlab-support.example",
+   "type": "community",
+   "responses": 8,
+   "questions": 1,
+   "models": 3
+  },
+  {
+   "domain": "cleanpc.test",
+   "type": "reference",
+   "responses": 3,
+   "questions": 1,
+   "models": 4
+  }
+ ]
+}
