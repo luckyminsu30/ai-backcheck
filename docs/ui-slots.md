@@ -83,7 +83,9 @@ python3 -m http.server -d site 8000
 |---|---|---|
 | `data-id-of` | 속성 | 요소의 `id` 를 값으로 채운다 (목록 카드 `c-<id>`) |
 | `data-slot="side"` + `data-tpl="side-link"` | 목록 | 왼쪽 카테고리 바로 가기: `name` · `anchor` · `counts.brands` |
-| `data-slot="finding"` + `data-tpl="finding"` | 목록 | 이번 주 발견: `meta.totals`의 `website_given` · `brands_with_official` · `lookalike` · `domains` · `brands` |
+| `data-slot="week"` + `data-tpl="week"` | 목록 | 이번 주 점검 결과: `meta.totals`의 `domains` · `lookalike` · `brands_with_official` · `brands` · `website_given`, 화면이 정하는 `verdict` · `verdict_tone`(`good` 이상 없음 · `warn` 닮은꼴 있음), 그리고 `data-list="watch"` |
+| `data-tpl="watch-item"` | 목록 | 이번 주 눈여겨볼 것 한 줄: `index.json` 의 `watch[]` (`label` · `tone` · `brand` · `category` · `text`), 화면이 붙이는 `href`(`카테고리 쪽?b=순위` 상대 주소) |
+| `data-slot="find"` · `data-slot="brand-list"` · `data-slot="find-msg"` | 목록 | 브랜드 찾기 폼, 후보 `datalist`(`이름 · 카테고리`, `data-href`), 못 찾았을 때 안내 |
 | 카테고리 카드의 `known` | 목록 | 공식 도메인을 아는 브랜드 수 (`counts.brands - counts.website_missing`). 판단하지 않은 닮은꼴 칩은 목록에서 빼고 이 숫자로 한 번만 보인다 |
 | `data-slot="tiles"` + `data-tpl="tiles"` | 상세 | 숫자 타일 여섯: `counts.*` |
 | `data-list="type_legend"` + `data-tpl="type-legend"` | 상세 | 출처 유형 막대의 범례: `type`(색) · `label` · `pct` |

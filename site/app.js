@@ -81,14 +81,14 @@
     showMeta(data.meta);
     const box = slot("categories");
     // 미리 그린 배포본에는 카테고리마다 HTML 파일(c.page)이 있다
-    const finding = slot("finding");
-    if (finding && data.meta.totals) finding.replaceChildren(fill("finding", data.meta.totals));
     // 공식 사이트를 몰라 판단하지 않은 칸은 목록에서 빼고 카테고리 머리에 한 번만 센다
     const cats = data.categories.map((c) => ({
       ...c, href: c.page || `category.html#${c.id}`, anchor_id: `c-${c.id}`, anchor: `#c-${c.id}`,
       known: c.counts.brands - (c.counts.website_missing ?? 0),
       top: c.top.map((t) => (t.lookalike?.status === "none" ? { ...t, lookalike: {} } : t)),
     }));
+    const week = slot("week");
+    if (week && data.meta.totals) week.replaceChildren(weekCards(data, cats));
     const side = slot("side");
     if (side) side.replaceChildren(...cats.map((c) => fill("side-link", c)));
     findBrands(cats);
@@ -101,16 +101,40 @@
     document.body.dataset.rendered = "1";
   }
 
+  // 카테고리 상세에서 그 브랜드를 펼치는 주소. 미리 그릴 때 주소가 박히지 않게 상대 주소로 만든다
+  function brandHref(catHref, rank) {
+    const [path, hash] = catHref.split("#");
+    return `${path}?b=${rank}${hash ? `#${hash}` : ""}`;
+  }
+
+  // 이번 주 점검 결과 + 이번 주 눈여겨볼 것
+  function weekCards(data, cats) {
+    const byId = Object.fromEntries(cats.map((c) => [c.id, c]));
+    const watch = (data.watch || []).filter((w) => byId[w.category_id])
+      .map((w) => ({ ...w, href: brandHref(byId[w.category_id].href, w.rank) }));
+    // 닮은꼴 0곳은 실패가 아니라 이번 주 점검 결과다. 다만 검사한 범위 안에서만 그렇다고 말한다
+    const t = data.meta.totals;
+    const verdict = t.lookalike
+      ? { verdict: `닮은꼴 출처 ${t.lookalike}곳: 카테고리에서 확인하세요`, verdict_tone: "warn" }
+      : { verdict: "검사한 범위에서는 이상 없음", verdict_tone: "good" };
+    const el = fill("week", { ...t, ...verdict });
+    list(el, "watch", watch, "watch-item");
+    if (!watch.length) {
+      const none = Object.assign(document.createElement("li"), { className: "empty", textContent: "이번 주에는 눈여겨볼 변화가 없습니다." });
+      el.querySelector('[data-list="watch"]').append(none);
+    }
+    return el;
+  }
+
   // 브랜드 이름으로 찾아 그 카테고리 상세의 그 브랜드로 간다 (?b=순위).
   // 후보는 datalist 에 둔다. 미리 그린 HTML 에도 들어 있어서 데이터를 받기 전에 찾아도 된다.
   function findBrands(cats) {
     const dl = slot("brand-list");
     if (!dl) return;
     dl.replaceChildren(...cats.flatMap((c) => (c.names || c.top).map((b) => {
-      const [path, hash] = c.href.split("#"); // 미리 그릴 때 주소가 박히지 않게 상대 주소로
       const o = Object.assign(document.createElement("option"), { value: `${b.name} · ${c.name}` });
       o.dataset.name = b.name.toLowerCase();
-      o.dataset.href = `${path}?b=${b.rank}${hash ? `#${hash}` : ""}`;
+      o.dataset.href = brandHref(c.href, b.rank);
       return o;
     })));
   }
@@ -166,7 +190,9 @@
     const brands = d.brands.map((b, i) => {
       const consensus = b.checks.find((c) => c.id === "consensus") || {};
       const models = (consensus.detail?.models || []).map((m) => ({
-        ...m, state: m.mentioned ? "good" : "none", rate_text: m.rate == null ? "기록 없음" : `${pct(m.rate)} 언급`,
+        // 언급률로 색을 고른다: 절반 이상 초록, 그보다 적으면 노랑, 없으면 회색. AI마다 차이가 한눈에 보이게
+        ...m, state: !m.rate ? "none" : m.rate >= 0.5 ? "good" : "mid",
+        rate_text: m.rate == null ? "기록 없음" : `${pct(m.rate)} 언급`,
       }));
       const el = fill("brand", {
         ...b,

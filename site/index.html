@@ -35,7 +35,7 @@
 </div>
 </div>
 
-<div class="wrap" data-slot="finding"></div>
+<div class="wrap" data-slot="week"></div>
 <main class="wrap layout" data-slot="main">
 <aside class="side" aria-label="카테고리 바로 가기">
 <h2>카테고리 목록</h2>
@@ -68,16 +68,27 @@
 </article>
 </template>
 
-<template data-tpl="finding">
+<template data-tpl="week">
+<div class="week">
 <section class="finding card" aria-labelledby="finding-h">
-<h2 id="finding-h">이번 주 데이터에서 본 것</h2>
+<h2 id="finding-h">이번 주 점검 결과</h2>
+<p class="verdict" data-field="verdict" data-status-of="verdict_tone"></p>
 <div class="facts">
-<p class="fact"><b><span data-field="website_given"></span><small>/<span data-field="brands"></span></small></b><span>GenRank 브랜드 정보에 공식 사이트(website)가 적힌 브랜드</span></p>
-<p class="fact"><b><span data-field="brands_with_official"></span><small>/<span data-field="brands"></span></small></b><span>별칭의 도메인까지 더해 공식 도메인을 아는 브랜드. 닮은꼴 검사는 이 브랜드에만 합니다</span></p>
-<p class="fact"><b><span data-field="lookalike"></span><small>/<span data-field="domains"></span></small></b><span>닮은꼴 출처 (출처 도메인, 카테고리별 합계)</span></p>
+<p class="fact"><b><span data-field="domains"></span><small>곳</small></b><span>점검한 근거 출처 (카테고리별 합계)</span></p>
+<p class="fact"><b><span data-field="lookalike"></span><small>곳</small></b><span>공식 도메인과 다르고 이름이 닮은 출처</span></p>
+<p class="fact"><b><span data-field="brands_with_official"></span><small>/<span data-field="brands"></span></small></b><span>공식 도메인을 아는 브랜드. 닮은꼴 검사는 이 브랜드에만 합니다</span></p>
 </div>
-<p class="note">공식 사이트를 모르는 브랜드는 이름이 닮은 출처가 있어도 판단하지 않습니다. GenRank 데이터에 공식 사이트가 채워지면 같은 코드로 검사하는 브랜드가 늘어납니다. <a href="about.html#findings">자세히 보기</a></p>
+<p class="note">검사 범위는 카테고리마다 AI 답에 많이 인용된 출처 상위 50곳과 브랜드마다 GenRank가 주는 상위 30곳입니다. 그보다 드물게 인용된 출처는 이 데이터에 없습니다. GenRank 브랜드 정보에 공식 사이트(website)가 적힌 브랜드는 <span data-field="website_given"></span>/<span data-field="brands"></span>입니다. 별칭 가운데 도메인 모양인 것(예: bitwarden.com)도 공식 도메인으로 봅니다. <a href="about.html#findings">자세히 보기</a></p>
 </section>
+<section class="watch card" aria-labelledby="watch-h">
+<h2 id="watch-h">이번 주 눈여겨볼 것</h2>
+<ul class="watch-list" data-list="watch"></ul>
+<p class="note">닮은 출처가 나온 브랜드, AI마다 언급률이 크게 다른 브랜드, 순위가 두 칸 이상 움직인 브랜드, 꼽은 AI가 적은 브랜드를 모읍니다. 누르면 그 브랜드로 갑니다. <a href="about.html#watch">기준 보기</a></p>
+</section>
+</div>
+</template>
+<template data-tpl="watch-item">
+<li><a class="watch-item" data-href-of="href"><span class="wtag" data-field="label" data-status-of="tone"></span><span class="wbody"><span class="whead"><b data-field="brand"></b><span class="wcat" data-field="category"></span></span><span class="wtext" data-field="text"></span></span></a></li>
 </template>
 <template data-tpl="top-brand">
 <li>
