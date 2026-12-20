@@ -131,6 +131,16 @@ def week_of(*datas) -> str | None:
     return None
 
 
+def latest_completed_week(data) -> str | None:
+    """/runs 응답에서 끝난 회차 가운데 가장 최근 주. 문서: 회차가 completed 면 그 주 숫자가 확정이다."""
+    weeks = [
+        r.get("week_start")
+        for r in _first_list(data, "runs", "items", "data")
+        if isinstance(r, dict) and r.get("status") == "completed"
+    ]
+    return max((w for w in weeks if isinstance(w, str)), default=None)
+
+
 def describe(data, depth: int = 0) -> str:
     """응답 모양을 한 줄로. probe 가 실제 모양을 보여 줄 때 쓴다."""
     if isinstance(data, dict):

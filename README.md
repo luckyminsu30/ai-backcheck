@@ -119,6 +119,17 @@ make live                         # 확인 → 받기 → 빌드 → 미리 그�
 
 `make fetch ARGS="--dry-run"`은 요청 수만 어림합니다.
 
+### 주간 갱신
+
+GenRank 한국어 지수는 매주 일요일 새벽(KST)에 새 주 측정을 끝냅니다. `make weekly`는 `/runs`를 한 번 물어 새 주가 끝났는지 봅니다. 새 주면 `make live`와 `make publish`를 돌린 뒤 `data/published/`만 커밋해서 push합니다. 그러면 GitHub Pages가 다시 배포합니다.
+
+- 새 주가 없으면 요청 1회로 끝납니다.
+- 일요일에는 쉽니다. 해커톤 키도 일요일은 하루 100회라 받기(약 210회)가 끝나지 않습니다. 그래서 새 주는 월요일에 반영됩니다.
+- 검사가 하나라도 실패하면 push하지 않습니다. 배포 화면은 지난주 데이터로 남습니다.
+- 해커톤 한도가 끝나는 2027-01-19 뒤에는 멈춥니다.
+
+`make weekly-install`은 이 일을 매일 09:00(KST)에 돌리는 systemd 사용자 타이머를 답니다. 컴퓨터가 꺼져 있던 날은 다음에 켜고 로그인할 때 돌립니다. 기록은 `data/raw/weekly.log`에 남습니다.
+
 ## 품질
 
 `make dev`로 검사 도구를 설치한 뒤 `make all`을 실행하면 CI와 같은 검사가 돕니다.
@@ -170,4 +181,4 @@ Source: [GenRank.com](https://www.genrank.com/ko-kr) API v2. 화면에 나오는
 
 GenRank.com 이용 규칙(이용약관 3조)을 따릅니다. 화면마다 출처를 밝히고 GenRank.com으로 링크합니다. 카테고리마다 상위 10개만 보여 줍니다. 받은 원자료(`data/raw/`)는 저장소에 올리지 않습니다. 지수를 통째로 다시 내놓는 일은 따로 허락이 필요하기 때문입니다.
 
-배포 화면은 `data/published/`로 만듭니다. 키를 가진 컴퓨터에서 `make live`와 `make publish`로 만든 화면용 결과(카테고리마다 상위 10개와 판정)입니다. 키는 GitHub에 두지 않습니다.
+배포 화면은 `data/published/`로 만듭니다. 키를 가진 컴퓨터에서 `make live`와 `make publish`로 만든 화면용 결과(카테고리마다 상위 10개와 판정)입니다. 매주 `make weekly`가 새로 만들어 커밋합니다. 키는 GitHub에 두지 않습니다.

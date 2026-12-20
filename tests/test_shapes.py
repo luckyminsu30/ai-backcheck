@@ -132,5 +132,19 @@ class DocumentedShapeTest(unittest.TestCase):
         self.assertIsNone(shapes.history_points(data, "missing"))
 
 
+class RunsTest(unittest.TestCase):
+    def test_latest_completed_week_skips_running(self):
+        data = {
+            "runs": [
+                {"week_start": "2026-12-27", "status": "running"},
+                {"week_start": "2026-12-20", "status": "completed"},
+                {"week_start": "2026-12-13", "status": "completed"},
+            ]
+        }
+        self.assertEqual(shapes.latest_completed_week(data), "2026-12-20")
+        self.assertIsNone(shapes.latest_completed_week({"runs": [{"week_start": "2026-12-27", "status": "running"}]}))
+        self.assertIsNone(shapes.latest_completed_week({}))
+
+
 if __name__ == "__main__":
     unittest.main()

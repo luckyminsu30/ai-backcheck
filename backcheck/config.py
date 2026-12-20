@@ -18,7 +18,12 @@ ENDPOINTS = {
     "entity": "/entities/{id}",
     "entity_graph": "/entities/{id}/graph",
     "entity_history": "/entities/{id}/history",
+    "runs": "/runs",
 }
+
+# 해커톤 키의 넓은 한도(분당 30 · 하루 1000)가 끝나는 날 (KST). 이 날이 지나면 기본 한도
+# (하루 100)라 make fetch(약 210회)가 하루에 끝나지 않으므로 주간 자동 갱신을 멈춘다.
+HACKATHON_LIMITS_UNTIL = "2027-01-19"
 
 # 카테고리 고르기: 이름이나 키에 아래 낱말이 들어간 카테고리만 받는다.
 # 비우면 전부 받는다.

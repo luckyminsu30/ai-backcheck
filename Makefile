@@ -2,7 +2,7 @@
 PY ?= python3
 VENV := .venv/bin
 
-.PHONY: dev test lint cov eval check sample serve prerender all fetch live publish clean
+.PHONY: dev test lint cov eval check sample serve prerender all fetch live publish weekly weekly-install weekly-uninstall clean
 
 dev:            ## 검사 도구 설치 (.venv)
 	$(PY) -m venv .venv && $(VENV)/pip install -q "ruff==0.17.8" "mypy==2.5.0" "coverage==7.18.0"
@@ -46,6 +46,15 @@ live:           ## 키 받은 날 한 번에: 확인 → 받기 → 빌드 → �
 publish:        ## 배포용 화면 데이터 (data/published/, 커밋한다). 가장 최근에 받은 원자료로 만든다
 	$(PY) scripts/build.py --out data/published
 	$(PY) scripts/check_public.py
+
+weekly:         ## 주간 갱신 한 번: GenRank 새 주가 끝났으면 live → publish → data/published 커밋 · push
+	$(PY) scripts/weekly.py $(ARGS)
+
+weekly-install: ## 이 컴퓨터에 하루 한 번(09:00 KST) weekly 를 돌리는 systemd 사용자 타이머를 단다
+	$(PY) scripts/weekly.py --install
+
+weekly-uninstall:
+	$(PY) scripts/weekly.py --uninstall
 
 clean:
 	rm -rf dist site/data .coverage

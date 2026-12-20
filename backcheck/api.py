@@ -166,6 +166,10 @@ class Client:
         self.store.save(name, data)
         return data
 
+    def get_fresh(self, endpoint: str, params: dict | None = None):
+        """저장된 것을 쓰지도 남기지도 않는 요청. 매번 새로 봐야 하는 /runs 에 쓴다."""
+        return self._request(config.ENDPOINTS[endpoint], params or {})
+
     def try_get(self, endpoint: str, name: str, params: dict | None = None, **path_args):
         """실패해도 None 을 돌려주는 get. 한도 초과는 그대로 올린다."""
         try:
