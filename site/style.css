@@ -42,7 +42,8 @@ code {
 .nav a[aria-current="page"] { color: var(--teal); font-weight: 700; border-bottom-color: var(--teal); }
 .sub { background: #fff; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
 .sub .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
-.lead { margin: 0; max-width: 760px; font-size: 15px; font-weight: 500; color: var(--ink3); }
+.lead { margin: 0; max-width: 820px; font-size: 15px; font-weight: 500; color: var(--ink3); }
+.lead b { color: var(--ink); font-weight: 700; }
 .pill { margin: 0; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); font-size: 12px; font-weight: 500; color: var(--dim); }
 .pill:empty, .when:empty { display: none; }
 .sample { margin: 8px 0 0; padding: 6px 12px; width: fit-content; border: 1px solid var(--mid-line); border-radius: 8px; background: var(--mid-bg); font-size: 13px; font-weight: 600; color: var(--mid); }

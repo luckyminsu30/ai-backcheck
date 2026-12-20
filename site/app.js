@@ -51,8 +51,10 @@
     const m = slot("meta");
     if (m) {
       const made = meta.generated_at ? meta.generated_at.slice(0, 16).replace("T", " ") : "";
-      m.textContent = [meta.week_start && `기준 주 ${meta.week_start}`, made && `만든 시각 ${made}`]
+      // 다시 열 이유: GenRank 는 일요일 새벽에 새 주를 끝내고 이 화면은 월요일에 따라간다
+      m.textContent = [meta.week_start && `기준 주 ${meta.week_start}`, !meta.is_sample && "매주 월요일 갱신"]
         .filter(Boolean).join(" · ");
+      if (made) m.title = `만든 시각 ${made}`;
     }
   }
 

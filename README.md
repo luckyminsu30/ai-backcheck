@@ -2,7 +2,11 @@
 
 [![ci](https://github.com/luckyminsu30/ai-backcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/luckyminsu30/ai-backcheck/actions/workflows/ci.yml)
 
-AI가 추천한 보안 제품의 근거 출처를 브랜드 공식 도메인과 비교해 보여 주는 웹 앱입니다. GenRank API v2의 한국어 데이터를 씁니다. GenRank 개발·영상 공모전 2027 개발 부문 출품작입니다.
+보안 제품 회사의 브랜드 담당자가 매주 월요일 GenRank 새 주 순위가 나오면 AI가 우리 제품을 추천하며 인용한 출처에 공식 도메인과 이름만 닮은 도메인이 섞였는지 확인하는 웹 앱입니다.
+
+지금은 GenRank에서 우리 브랜드를 찾은 뒤 AI 답이 인용한 출처 수십 곳을 공식 도메인과 하나씩 눈으로 대조해야 합니다. AI 백체크는 이 대조를 매주 미리 해 둡니다. 그리고 AI 몇 곳이 꼽았는지, 지난주보다 순위가 어떻게 바뀌었는지, 근거 출처가 어디인지를 브랜드마다 한곳에 모아 보여 줍니다. 대조하는 일이 줄어듭니다. 공식이 아닌 주소가 AI 답에 섞이기 시작하면 그 주에 알 수 있습니다.
+
+GenRank API v2의 한국어 데이터를 씁니다. GenRank 개발·영상 공모전 2027 개발 부문 출품작입니다.
 
 - 데모: https://luckyminsu30.github.io/ai-backcheck/
 - 판정 방법과 GenRank API 사용: 데모의 [판정 방법](https://luckyminsu30.github.io/ai-backcheck/about.html) 쪽
