@@ -32,7 +32,7 @@ from .shapes import (
 )
 from .store import RawStore, item_name
 
-VERDICT_KO = {OFFICIAL: "공식", LOOKALIKE: "닮은꼴", UNKNOWN: "판단 안 함", "other": "기타"}
+VERDICT_KO = {OFFICIAL: "공식", LOOKALIKE: "닮은꼴", UNKNOWN: "판단 안 함", "other": "닮지 않음"}  # 유형 칸의 "기타"와 겹치지 않게
 
 
 def page_id(key: str, used: set[str]) -> str:
@@ -223,7 +223,8 @@ def _summary(pid: str, d: dict) -> dict:
                 },
             }
         )
-    return {"id": pid, **d["category"], "counts": d["counts"], "top": top}
+    names = [{"rank": b["rank"], "name": b["name"]} for b in d["brands"]]  # 목록의 브랜드 찾기
+    return {"id": pid, **d["category"], "counts": d["counts"], "top": top, "names": names}
 
 
 def _totals(items: list[dict]) -> dict:

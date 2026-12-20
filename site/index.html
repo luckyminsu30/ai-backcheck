@@ -20,9 +20,18 @@
 </header>
 <div class="sub">
 <div class="bar">
+<div class="intro">
 <p class="lead"><b>보안 제품 브랜드 담당자의 월요일 점검표입니다.</b> GenRank 새 주가 나오면 AI 몇 곳이 우리 제품을 추천했는지, 순위가 어떻게 바뀌었는지, 근거로 인용한 출처에 공식 도메인과 이름만 닮은 도메인이 섞였는지 확인합니다.</p>
+<ol class="steps" aria-label="쓰는 순서"><li>브랜드를 찾거나 카테고리를 고릅니다</li><li>브랜드를 눌러 펼칩니다</li><li>AI별 기록과 인용 출처를 봅니다</li></ol>
 <p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
 <p class="pill" data-slot="meta"></p>
+</div>
+<form class="find" data-slot="find" role="search">
+<label for="q">브랜드 찾기</label>
+<div class="find-row"><input id="q" name="q" type="search" list="brand-list" placeholder="예: Bitwarden" autocomplete="off"><button type="submit">찾기</button></div>
+<datalist id="brand-list" data-slot="brand-list"></datalist>
+<p class="find-msg" data-slot="find-msg" role="status"></p>
+</form>
 </div>
 </div>
 

@@ -91,6 +91,7 @@
     }));
     const side = slot("side");
     if (side) side.replaceChildren(...cats.map((c) => fill("side-link", c)));
+    findBrands(cats);
     const cards = cats.map((c) => {
       const el = fill("category", c);
       list(el, "top", c.top, "top-brand");
@@ -98,6 +99,29 @@
     });
     box.replaceChildren(...(cards.length ? cards : [fill("empty", {})]));
     document.body.dataset.rendered = "1";
+  }
+
+  // 브랜드 이름으로 찾아 그 카테고리 상세의 그 브랜드로 간다 (?b=순위)
+  function findBrands(cats) {
+    const opts = cats.flatMap((c) => (c.names || c.top).map((b) => {
+      const u = new URL(c.href, location.href);
+      u.searchParams.set("b", b.rank);
+      return { label: `${b.name} · ${c.name}`, name: b.name.toLowerCase(), href: u.href };
+    }));
+    const dl = slot("brand-list");
+    if (dl) dl.replaceChildren(...opts.map((o) => Object.assign(document.createElement("option"), { value: o.label })));
+    const form = slot("find");
+    if (!form) return;
+    form.onsubmit = (ev) => {
+      ev.preventDefault();
+      const raw = form.q.value.trim();
+      const q = raw.toLowerCase();
+      if (!q) return;
+      const hit = opts.find((o) => o.label.toLowerCase() === q) || opts.find((o) => o.name === q)
+        || opts.find((o) => o.name.includes(q));
+      if (hit) location.href = hit.href;
+      else slot("find-msg").textContent = `"${raw}": 이번 주 카테고리별 상위 10개에 없습니다.`;
+    };
   }
 
   // ---- 화면 2: 카테고리 상세 ----
@@ -123,6 +147,7 @@
     const tiles = slot("tiles");
     if (tiles) tiles.replaceChildren(fill("tiles", d));
 
+    const want = Number(new URLSearchParams(location.search).get("b")) || 0; // 목록에서 찾은 브랜드
     const brands = d.brands.map((b, i) => {
       const consensus = b.checks.find((c) => c.id === "consensus") || {};
       const models = (consensus.detail?.models || []).map((m) => ({
@@ -137,10 +162,12 @@
       list(el, "checks", b.checks, "check");
       list(el, "models", models, "model");
       list(el, "sources", b.sources, "source-row");
-      if (i === 0) el.open = true; // 첫 브랜드는 펼쳐 둔다
+      el.id = `b-${b.rank}`;
+      if (want ? b.rank === want : i === 0) el.open = true; // 찾은 브랜드, 없으면 첫 브랜드를 펼쳐 둔다
       return el;
     });
     slot("brands").replaceChildren(...brands);
+    if (want) document.getElementById(`b-${want}`)?.scrollIntoView({ block: "start" });
 
     const shares = d.type_shares.map((t) => ({ ...t, pct: pct(t.share) }));
     list(document, "type_shares", shares, "type-bar");
@@ -169,7 +196,7 @@
     const box = slot("eval");
     try {
       const res = await load("data/eval.json");
-      const KO = { official: "공식", lookalike: "닮은꼴", unknown: "판단 보류", other: "무관" };
+      const KO = { official: "공식", lookalike: "닮은꼴", unknown: "판단 보류", other: "닮지 않음" };
       const sets = res.sets.map((r) => {
         const m = r.metrics;
         const el = fill("eval-set", {
