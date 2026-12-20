@@ -23,7 +23,7 @@ from .domains import (
 
 OFFICIAL = "official"  # 공식 도메인 (하위 도메인 포함)
 LOOKALIKE = "lookalike"  # 공식 도메인과 다르고 이름이 닮음
-UNKNOWN = "unknown"  # 브랜드 이름이 들어 있지만 공식 사이트 정보가 없어 판단 안 함
+UNKNOWN = "unknown"  # 브랜드 이름이 들어 있지만 공식 사이트 정보가 없어 판단 보류
 OTHER = "other"  # 브랜드와 닮지 않은 출처 (GenRank 유형대로 둔다)
 
 # 판정 이유
@@ -40,7 +40,7 @@ REASON_KO = {
     NAME_IN_DOMAIN: "브랜드 이름이 들어 있음",
     SIMILAR_CHARS: "비슷하게 보이는 글자로 바꾼 이름",
     TYPO: "철자가 조금 다름",
-    NO_WEBSITE: "공식 사이트 정보가 없어 판단 안 함",
+    NO_WEBSITE: "공식 사이트 정보가 없어 판단 보류",
 }
 
 # 브랜드 이름에 들어 있어도 비교에 쓰지 않는 흔한 낱말
@@ -217,7 +217,7 @@ _ORDER = {OFFICIAL: 0, LOOKALIKE: 1, UNKNOWN: 2, OTHER: 3}
 def judge_against(domain: str, profiles: Sequence[BrandProfile]) -> dict:
     """출처 도메인 하나를 여러 브랜드와 비교한다.
 
-    한 브랜드의 공식 도메인이면 공식이 먼저다. 그다음 닮은꼴, 판단 안 함 순.
+    한 브랜드의 공식 도메인이면 공식이 먼저다. 그다음 닮은꼴, 판단 보류 순.
     """
     best = OTHER
     hits: list[dict] = []

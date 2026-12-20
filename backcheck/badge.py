@@ -8,7 +8,7 @@
 status 값
     good  기준을 넘음        mid   중간
     low   기준에 못 미침      warn  살펴볼 것이 있음
-    info  판정 없이 보여만 줌  none  데이터가 없어 판단 안 함
+    info  판정 없이 보여만 줌  none  데이터가 없어 판단 보류
 """
 
 from __future__ import annotations
@@ -108,7 +108,7 @@ def check_lookalike(ctx: BrandContext) -> dict:
         return {
             **base,
             "status": "none",
-            "summary": "공식 사이트 정보가 없어 판단 안 함",
+            "summary": "공식 사이트 정보가 없어 판단 보류",
             "detail": {"name_matches": found, "note": _scope_note(ctx)},
         }
     looks, official_count, total = [], 0, 0

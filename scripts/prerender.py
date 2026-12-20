@@ -76,7 +76,7 @@ def _totals_line(t: dict | None) -> list[str]:
     return [
         f"- 합계: 카테고리 {t['categories']} · 브랜드 {t['brands']} (공식 사이트가 적힌 브랜드 {t['website_given']},"
         f" 공식 도메인을 아는 브랜드 {t['brands_with_official']}) · 출처 도메인 {t['domains']}"
-        f" (공식 {t['official']} · 닮은꼴 {t['lookalike']} · 판단 안 함 {t['unknown']})"
+        f" (공식 {t['official']} · 닮은꼴 {t['lookalike']} · 판단 보류 {t['unknown']})"
     ]
 
 
@@ -104,7 +104,7 @@ def llms_txt(index: dict, base: str) -> str:
         lines.append(
             f"- [{c['name']}]({base}{c['page']}): 브랜드 {n['brands']} · AI {n['surfaces']}"
             f" · 출처 도메인 {n['domains']} (공식 {n['official']} · 닮은꼴 {n['lookalike']}"
-            f" · 판단 안 함 {n['unknown']})"
+            f" · 판단 보류 {n['unknown']})"
         )
     lines += [
         "",

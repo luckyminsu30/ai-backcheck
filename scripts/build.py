@@ -38,7 +38,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{raw} → {a.out}  ({'가짜 데이터' if m['is_sample'] else 'GenRank 데이터'}, 기준 주 {m['week_start']})")
     for c in index["categories"]:
         n = c["counts"]
-        counts = f"브랜드 {n['brands']} · 출처 {n['domains']} · 닮은꼴 {n['lookalike']} · 판단 안 함 {n['unknown']}"
+        counts = f"브랜드 {n['brands']} · 출처 {n['domains']} · 닮은꼴 {n['lookalike']} · 판단 보류 {n['unknown']}"
         print(f"  {c['name']}: {counts}")
     if not index["categories"]:
         print("  만들어진 카테고리가 없다. 원자료에 rankings 파일이 있는지 본다.")
