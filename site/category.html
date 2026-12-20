@@ -3,43 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; style-src-attr 'unsafe-inline'; font-src https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
 <title>카테고리 · AI 백체크</title>
 <meta name="description" content="AI 백체크 카테고리 상세: 브랜드별 신뢰도 배지와 근거 출처 도메인.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" integrity="sha384-SN6A48CJQjx946+DRb8wsoifC4a8ur9ZS6R+HCTgnBHOKCa6GLXAR3Qn8d1jztxg" crossorigin="anonymous">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="detail">
 
-<header>
-<div class="in">
+<header class="topbar">
+<div class="bar">
+<a class="logo" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>AI 백체크</a>
 <nav class="nav" aria-label="사이트"><a href="index.html">카테고리 목록</a><a href="about.html">판정 방법</a><a href="https://github.com/luckyminsu30/ai-backcheck">GitHub</a></nav>
-<div data-slot="category"><h1>불러오는 중…</h1></div>
-<p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
-<p class="meta" data-slot="meta"></p>
 </div>
 </header>
 
-<main data-slot="main">
+<main class="wrap page" data-slot="main">
 <section>
-<div class="in">
-<h2>브랜드별 신뢰도 배지</h2>
-<p class="note">점수 하나로 합치지 않고 항목마다 따로 보여 줍니다. 브랜드를 누르면 AI별 기록과 출처가 펼쳐집니다.</p>
-<div data-slot="brands"></div>
+<div class="page-head">
+<div data-slot="category"><h1>불러오는 중…</h1></div>
+<p class="when" data-slot="meta"></p>
 </div>
+<p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
+<div data-slot="tiles"></div>
 </section>
 
 <section>
-<div class="in">
-<h2>카테고리 전체 출처</h2>
-<h4>출처 유형</h4>
-<div class="bars" data-list="type_shares"></div>
-<h4>출처 도메인</h4>
-<div class="tbl">
+<h2 class="sec">브랜드별 신뢰도 배지</h2>
+<p class="note">점수 하나로 합치지 않고 항목마다 따로 보여 줍니다. 브랜드를 누르면 AI별 기록과 출처가 펼쳐집니다.</p>
+<div class="brands" data-slot="brands"></div>
+</section>
+
+<section>
+<h2 class="sec">카테고리 전체 출처</h2>
+<div class="card pad">
+<h3 class="sub-h">출처 유형</h3>
+<div class="stack" data-list="type_shares"></div>
+<div class="legend" data-list="type_legend"></div>
+<h3 class="sub-h">출처 도메인</h3>
+<div class="tbl tall">
 <table>
-<thead><tr><th>도메인</th><th>유형</th><th>답 수</th><th>공식 도메인과 비교</th></tr></thead>
+<thead><tr><th>도메인</th><th>유형</th><th class="num">답 수</th><th>판정</th></tr></thead>
 <tbody data-list="domains"></tbody>
 </table>
 </div>
@@ -47,41 +52,49 @@
 </section>
 </main>
 
-<footer>
-<div class="in">
+<footer class="foot">
+<div class="bar">
 <p>닮은꼴 출처는 출처 도메인이 브랜드의 공식 도메인과 다르면서 이름이 닮았다는 뜻입니다. 사칭이나 피싱이라는 판정이 아닙니다. 브랜드가 따로 쓰는 공식 도메인이 닮은꼴로 잡힐 수 있습니다.</p>
 <p>이 앱은 출처 사이트에 접속하지 않고 GenRank 데이터 안의 도메인 이름만 비교합니다. 도메인은 링크로 걸지 않습니다.</p>
 <p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a>. 순위는 GenRank.com 지수의 상위 10개입니다. 신뢰도 배지와 닮은꼴 판정은 AI 백체크가 그 데이터로 계산했습니다. GenRank.com의 평가가 아닙니다.</p>
 </div>
 </footer>
 
-<!-- ===== 템플릿: Variant 장면을 끼울 자리 ===== -->
+<!-- ===== 템플릿: 데이터가 들어갈 자리 (목록은 docs/ui-slots.md) ===== -->
 <template data-tpl="category-head">
-<div>
 <h1 data-field="category.name"></h1>
-<div class="figs">
-<div><b data-field="counts.brands"></b><span>브랜드</span></div>
-<div><b data-field="counts.surfaces"></b><span>AI</span></div>
-<div><b data-field="counts.domains"></b><span>출처 도메인</span></div>
-<div><b data-field="counts.official"></b><span>공식 도메인</span></div>
-<div class="hot"><b data-field="counts.lookalike"></b><span>닮은꼴 출처</span></div>
-<div><b data-field="counts.unknown"></b><span>판단 안 함</span></div>
-</div>
+</template>
+
+<template data-tpl="tiles">
+<div class="tiles">
+<div class="tile"><span>브랜드</span><b><span data-field="counts.brands"></span><small>개</small></b></div>
+<div class="tile"><span>AI</span><b><span data-field="counts.surfaces"></span><small>곳</small></b></div>
+<div class="tile"><span>출처 도메인</span><b><span data-field="counts.domains"></span><small>곳</small></b></div>
+<div class="tile"><span><i class="ok"></i>공식 도메인</span><b><span data-field="counts.official"></span><small>곳</small></b></div>
+<div class="tile"><span><i class="warn"></i>닮은꼴 출처</span><b><span data-field="counts.lookalike"></span><small>곳</small></b></div>
+<div class="tile dashed"><span>판단 안 함</span><b><span data-field="counts.unknown"></span><small>곳</small></b></div>
 </div>
 </template>
 
 <template data-tpl="brand">
-<details class="brand">
-<summary><span class="rank" data-field="rank"></span><b data-field="name"></b><span class="move" data-field="move" title="지난 판 대비 순위 변화"></span><span class="dom" data-field="official"></span><span data-list="chips"></span></summary>
+<details class="brand card">
+<summary>
+<div class="who">
+<div class="pos"><span class="rank" data-field="rank"></span><span class="move" data-field="move" data-status-of="move_dir" title="지난 판 대비 순위 변화"></span></div>
+<div><h3 data-field="name"></h3><p class="dom" data-field="official"></p></div>
+</div>
+<div class="chips" data-list="chips"></div>
+<span class="chev" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+</summary>
 <div class="body">
 <div class="checks" data-list="checks"></div>
 <h4>AI별 기록</h4>
-<div class="ai" data-list="models"></div>
-<h4>출처</h4>
+<div class="models" data-list="models"></div>
+<h4>인용된 출처</h4>
 <p class="note" data-field="scope_note"></p>
 <div class="tbl">
 <table>
-<thead><tr><th>도메인</th><th>유형</th><th>답 수</th><th>공식 도메인과 비교</th></tr></thead>
+<thead><tr><th>도메인</th><th>유형</th><th class="num">답 수</th><th>공식 도메인과 비교</th></tr></thead>
 <tbody data-list="sources"></tbody>
 </table>
 </div>
@@ -96,24 +109,26 @@
 </template>
 
 <template data-tpl="model">
-<span data-status-of="state"><span data-field="name"></span><i data-field="rate_text"></i></span>
+<div class="model" data-status-of="state"><span data-field="name"></span><b data-field="rate_text"></b></div>
 </template>
 
 <template data-tpl="source-row">
-<tr data-status-of="verdict"><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
-<td><span class="chip" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="reason_ko"></small></td></tr>
+<tr><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
+<td><span class="chip sm" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="reason_ko"></small></td></tr>
 </template>
 
-<template data-tpl="type-bar">
-<div><span data-field="label"></span><i data-width-of="share"></i><em data-field="pct"></em></div>
+<template data-tpl="type-bar"><i class="seg" data-status-of="type" data-width-of="share"></i></template>
+
+<template data-tpl="type-legend">
+<span class="lg"><i class="sw" data-status-of="type"></i><span data-field="label"></span><em data-field="pct"></em></span>
 </template>
 
 <template data-tpl="domain-row">
-<tr data-status-of="verdict"><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
-<td><span class="chip" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="who"></small></td></tr>
+<tr><td data-field="domain"></td><td data-field="type_label"></td><td class="num" data-field="count"></td>
+<td><span class="chip sm" data-field="verdict_ko" data-status-of="verdict"></span><small data-field="who"></small></td></tr>
 </template>
 
-<template data-tpl="error"><section><div class="in"><p class="empty" data-field="message"></p></div></section></template>
+<template data-tpl="error"><div class="wrap"><p class="empty" data-field="message"></p></div></template>
 
 <script src="app.js"></script>
 </body>

@@ -94,6 +94,14 @@ class MoveTest(unittest.TestCase):
         self.assertEqual(_move({"rank": 3, "previous_rank": None}), "")  # GenRank: 새로 들었거나 비교할 수 없음
         self.assertEqual(_move({"rank": 3}), "")
 
+    def test_rank_movement_direction(self):
+        from backcheck.build import _move_dir
+
+        self.assertEqual(_move_dir({"rank": 2, "previous_rank": 4}), "up")
+        self.assertEqual(_move_dir({"rank": 5, "previous_rank": 4}), "down")
+        self.assertEqual(_move_dir({"rank": 3, "previous_rank": 3}), "same")
+        self.assertEqual(_move_dir({"rank": 3, "previous_rank": None}), "")
+
 
 if __name__ == "__main__":
     unittest.main()

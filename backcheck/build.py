@@ -134,6 +134,7 @@ def build_category(st: RawStore, key: str, listed: dict | None, top_n: int = con
                 "rank": b.get("rank") or rank_pos,
                 "previous_rank": b.get("previous_rank"),
                 "move": _move(b),
+                "move_dir": _move_dir(b),
                 "website": b.get("website"),
                 "official_domains": sorted(p.official_domains),
                 "checks": run_checks(ctx),
@@ -190,6 +191,12 @@ def _move(b: dict) -> str:
     return f"▲{prev - rank}" if prev > rank else f"▼{rank - prev}" if prev < rank else "–"
 
 
+def _move_dir(b: dict) -> str:
+    """화면 색을 고르는 값: up · down · same · 빈칸."""
+    m = _move(b)
+    return {"▲": "up", "▼": "down", "–": "same"}.get(m[:1], "")
+
+
 def _summary(pid: str, d: dict) -> dict:
     def check(b, cid):
         return next((c for c in b["checks"] if c["id"] == cid), {})
@@ -202,6 +209,7 @@ def _summary(pid: str, d: dict) -> dict:
                 "name": b["name"],
                 "rank": b["rank"],
                 "move": b.get("move", ""),
+                "move_dir": b.get("move_dir", ""),
                 "consensus": {
                     "status": cons.get("status"),
                     "summary": cons.get("summary"),

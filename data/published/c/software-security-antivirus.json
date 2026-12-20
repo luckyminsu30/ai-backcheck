@@ -39,6 +39,7 @@
    "rank": 1,
    "previous_rank": 1,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -478,6 +479,7 @@
    "rank": 2,
    "previous_rank": 2,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -922,6 +924,7 @@
    "rank": 3,
    "previous_rank": 3,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -1366,6 +1369,7 @@
    "rank": 4,
    "previous_rank": 4,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -1805,6 +1809,7 @@
    "rank": 5,
    "previous_rank": 5,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2240,6 +2245,7 @@
    "rank": 6,
    "previous_rank": 6,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2675,6 +2681,7 @@
    "rank": 7,
    "previous_rank": 9,
    "move": "▲2",
+   "move_dir": "up",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3100,6 +3107,7 @@
    "rank": 8,
    "previous_rank": 8,
    "move": "–",
+   "move_dir": "same",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3534,6 +3542,7 @@
    "rank": 9,
    "previous_rank": 7,
    "move": "▼2",
+   "move_dir": "down",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3979,6 +3988,7 @@
    "rank": 10,
    "previous_rank": 11,
    "move": "▲1",
+   "move_dir": "up",
    "website": null,
    "official_domains": [],
    "checks": [

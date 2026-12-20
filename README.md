@@ -88,6 +88,7 @@ GenRank는 AI가 어떤 브랜드를 추천하는지, 그 답이 어떤 출처�
 - API 키는 환경 변수나 커밋되지 않는 `.env`에만 둡니다. 화면은 빌드 때 만든 JSON만 읽으므로 브라우저에 키가 가지 않습니다.
 - 출처 사이트에는 접속하지 않습니다. 출처 도메인을 링크로 걸지도 않습니다.
 - 데이터로 들어온 글자는 HTML로 해석하지 않습니다. 페이지마다 CSP를 둡니다.
+- 바깥에서 받는 것은 글꼴(Pretendard, jsDelivr) 하나입니다. 파일 해시(SRI)를 적어 두어 내용이 바뀌면 브라우저가 쓰지 않습니다.
 - push 전에 키 · 개인 키 · 메일 · 비공개 낱말을 검사합니다.
 
 ## 실행
@@ -159,7 +160,8 @@ docs/           설계 · 아이디어 도식 · 개발 계획 · 화면 자리 
 
 | 도구 | 쓴 곳 |
 |---|---|
-| Claude Code (Anthropic) | 아이디어 도식(`docs/idea.html`), 개발 계획(`docs/plan.html`), `backcheck/` · `scripts/` · `tests/` 전체, 기본 화면(`site/`), 가짜 데이터, 개발용 판정 사례, 설계 문서, 이 README |
+| Claude Code (Anthropic) | 아이디어 도식(`docs/idea.html`), 개발 계획(`docs/plan.html`), `backcheck/` · `scripts/` · `tests/` 전체, 화면 코드(`site/`), 가짜 데이터, 개발용 판정 사례, 설계 문서, 이 README |
+| Variant | 목록 · 상세 · 판정 방법 화면 장면 세 개. 색과 배치만 가져와 `site/style.css`로 다시 그렸다. 장면 안의 글과 숫자는 쓰지 않았다 |
 | Claude Code의 하위 에이전트 | 독립 판정 사례 두 모음(`eval/lookalike_cases_heldout1.json` · `eval/lookalike_cases_heldout2.json`). 판정 코드를 보지 않고 썼다 |
 
 ## 데이터 출처

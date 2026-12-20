@@ -3,61 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; style-src-attr 'unsafe-inline'; font-src https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
 <title>AI 백체크</title>
 <meta name="description" content="AI가 추천한 보안 제품의 근거 출처를 브랜드 공식 도메인과 비교해 보여 줍니다. GenRank 데이터를 씁니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" integrity="sha384-SN6A48CJQjx946+DRb8wsoifC4a8ur9ZS6R+HCTgnBHOKCa6GLXAR3Qn8d1jztxg" crossorigin="anonymous">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="index">
 
-<header>
-<div class="in">
+<header class="topbar">
+<div class="bar">
+<a class="logo" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>AI 백체크</a>
 <nav class="nav" aria-label="사이트"><a href="index.html" aria-current="page">카테고리 목록</a><a href="about.html">판정 방법</a><a href="https://github.com/luckyminsu30/ai-backcheck">GitHub</a></nav>
-<h1>AI 백체크</h1>
-<p class="lead">AI가 추천한 보안 제품마다 AI 몇 곳이 꼽았는지, 근거 출처가 어떤 유형인지, 공식 도메인과 이름만 닮은 출처가 섞였는지 보여 줍니다.</p>
-<p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
-<p class="meta" data-slot="meta"></p>
 </div>
 </header>
-
-<main data-slot="main">
-<section>
-<div class="in">
-<h2>카테고리</h2>
-<div class="cats" data-slot="categories"><p class="empty">불러오는 중…</p></div>
+<div class="sub">
+<div class="bar">
+<p class="lead">AI가 추천한 보안 제품마다 AI 몇 곳이 꼽았는지, 근거 출처가 어떤 유형인지, 공식 도메인과 이름만 닮은 출처가 섞였는지 보여 줍니다.</p>
+<p class="sample" data-slot="sample" hidden>가짜 데이터로 만든 화면입니다. 브랜드와 도메인은 모두 지어낸 것입니다.</p>
+<p class="pill" data-slot="meta"></p>
 </div>
-</section>
+</div>
+
+<main class="wrap layout" data-slot="main">
+<aside class="side" aria-label="카테고리 바로 가기">
+<h2>카테고리 목록</h2>
+<nav data-slot="side"></nav>
+</aside>
+<div class="cats" data-slot="categories"><p class="empty">불러오는 중…</p></div>
 </main>
 
-<footer>
-<div class="in">
+<footer class="foot">
+<div class="bar">
 <p>닮은꼴 출처는 출처 도메인이 브랜드의 공식 도메인과 다르면서 이름이 닮았다는 뜻입니다. 사칭이나 피싱이라는 판정이 아닙니다.</p>
 <p>이 앱은 출처 사이트에 접속하지 않고 GenRank 데이터 안의 도메인 이름만 비교합니다.</p>
 <p>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a>. 순위는 GenRank.com 지수의 상위 10개입니다. 신뢰도 배지와 닮은꼴 판정은 AI 백체크가 그 데이터로 계산했습니다. GenRank.com의 평가가 아닙니다.</p>
 </div>
 </footer>
 
-<!-- ===== 템플릿: Variant 장면을 끼울 자리 ===== -->
+<!-- ===== 템플릿: 데이터가 들어갈 자리 (목록은 docs/ui-slots.md) ===== -->
+<template data-tpl="side-link">
+<a class="side-link" data-href-of="anchor"><span data-field="name"></span><span class="count" data-field="counts.brands"></span></a>
+</template>
+
 <template data-tpl="category">
-<article class="cat">
+<article class="cat card" data-id-of="anchor_id">
+<div class="cat-head">
 <h2><a data-field="name" data-href-of="href"></a></h2>
-<p class="meta">브랜드 <span data-field="counts.brands"></span>개 · AI <span data-field="counts.surfaces"></span>곳 · 출처 <span data-field="counts.domains"></span>곳 · 닮은꼴 출처 <span data-field="counts.lookalike"></span>곳</p>
-<ol data-list="top"></ol>
-<a class="more" data-href-of="href">상세 보기</a>
+<p class="meta"><span class="tag">브랜드 <span data-field="counts.brands"></span>개</span><span class="dot">·</span><span>AI <span data-field="counts.surfaces"></span>곳</span><span class="dot">·</span><span>출처 <span data-field="counts.domains"></span>곳</span><span class="dot">·</span><span>닮은꼴 출처 <span data-field="counts.lookalike"></span>곳</span></p>
+</div>
+<ol class="tops" data-list="top"></ol>
+<a class="more" data-href-of="href">상세 보기 →</a>
 </article>
 </template>
 
 <template data-tpl="top-brand">
-<li><span class="rank" data-field="rank"></span><b data-field="name"></b><span class="move" data-field="move" title="지난 판 대비 순위 변화"></span>
-<span class="chip" data-field="consensus.summary" data-status-of="consensus.status"></span>
-<span class="chip" data-field="lookalike.summary" data-status-of="lookalike.status"></span></li>
+<li>
+<div class="row"><span class="rank" data-field="rank"></span><b class="name" data-field="name"></b><span class="move" data-field="move" data-status-of="move_dir" title="지난 판 대비 순위 변화"></span></div>
+<div class="chips"><span class="chip" data-field="consensus.summary" data-status-of="consensus.status"></span><span class="chip" data-field="lookalike.summary" data-status-of="lookalike.status"></span></div>
+</li>
 </template>
 
 <template data-tpl="empty"><p class="empty">아직 데이터가 없습니다.</p></template>
-<template data-tpl="error"><section><div class="in"><p class="empty" data-field="message"></p></div></section></template>
+<template data-tpl="error"><div class="wrap"><p class="empty" data-field="message"></p></div></template>
 
 <script src="app.js"></script>
 </body>

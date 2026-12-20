@@ -23,6 +23,7 @@
       if (d.statusOf) n.dataset.status = get(data, d.statusOf) ?? "none";
       if (d.widthOf) n.style.width = `${Math.round((get(data, d.widthOf) || 0) * 100)}%`;
       if (d.hrefOf) n.href = get(data, d.hrefOf) ?? "#";
+      if (d.idOf) n.id = get(data, d.idOf) ?? "";
     }
     return el;
   }
@@ -77,9 +78,14 @@
     const data = await load("data/index.json");
     showMeta(data.meta);
     const box = slot("categories");
-    const cards = data.categories.map((c) => {
-      // 미리 그린 배포본에는 카테고리마다 HTML 파일(c.page)이 있다
-      const el = fill("category", { ...c, href: c.page || `category.html#${c.id}` });
+    // 미리 그린 배포본에는 카테고리마다 HTML 파일(c.page)이 있다
+    const cats = data.categories.map((c) => ({
+      ...c, href: c.page || `category.html#${c.id}`, anchor_id: `c-${c.id}`, anchor: `#c-${c.id}`,
+    }));
+    const side = slot("side");
+    if (side) side.replaceChildren(...cats.map((c) => fill("side-link", c)));
+    const cards = cats.map((c) => {
+      const el = fill("category", c);
       list(el, "top", c.top, "top-brand");
       return el;
     });
@@ -107,6 +113,8 @@
 
     const head = slot("category");
     head.replaceChildren(fill("category-head", d));
+    const tiles = slot("tiles");
+    if (tiles) tiles.replaceChildren(fill("tiles", d));
 
     const brands = d.brands.map((b, i) => {
       const consensus = b.checks.find((c) => c.id === "consensus") || {};
@@ -129,6 +137,7 @@
 
     const shares = d.type_shares.map((t) => ({ ...t, pct: pct(t.share) }));
     list(document, "type_shares", shares, "type-bar");
+    list(document, "type_legend", shares, "type-legend");
     const rows = d.domains.map((x) => ({
       ...x,
       who: x.brands.map((h) => `${h.name}: ${h.reason_ko}`).join(" · "),

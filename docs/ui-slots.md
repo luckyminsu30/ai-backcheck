@@ -21,13 +21,13 @@
 
 | 값 | 뜻 | 기본 화면 색 |
 |---|---|---|
-| `good` | 기준을 넘음 | 하늘색 |
-| `mid` | 중간 | 흰색 |
-| `low` | 기준에 못 미침 | 흐린 흰색 |
-| `warn` | 살펴볼 것이 있음 (닮은꼴 출처) | 분홍 |
-| `info` | 판정 없이 보여만 줌 (출처 유형) | 흐린 흰색 |
+| `good` | 기준을 넘음 | 초록 |
+| `mid` | 중간 | 노랑 |
+| `low` | 기준에 못 미침 | 빨강 |
+| `warn` | 살펴볼 것이 있음 (닮은꼴 출처) | 노랑 |
+| `info` | 판정 없이 보여만 줌 (출처 유형) | 회색 |
 | `none` | 데이터가 없어 판단 안 함 | 점선 |
-| `official` · `lookalike` · `unknown` · `other` | 출처 도메인 판정 | 하늘색 · 분홍 · 점선 · 흐린 흰색 |
+| `official` · `lookalike` · `unknown` · `other` | 출처 도메인 판정 | 초록 · 노랑 · 점선 회색 · 흰 바탕 |
 
 ## 화면 1: `index.html`
 
@@ -60,7 +60,7 @@
 
 - 출처 도메인을 링크로 걸지 않는다. 닮은꼴 도메인을 누르게 만들면 안 된다.
 - '사칭' · '피싱' 같은 단정하는 낱말을 장면 글에 넣지 않는다. '공식 도메인과 다름 · 이름이 닮음'까지만 쓴다.
-- 바깥 스크립트를 들이지 않는다. 글꼴은 Google Fonts만 쓴다.
+- 바깥 스크립트를 들이지 않는다. 글꼴은 jsDelivr의 Pretendard 하나만 SRI 해시를 붙여 받는다. 바꾸면 세 HTML의 CSP도 같이 고친다.
 
 ## 미리 보기
 
@@ -76,3 +76,13 @@ python3 -m http.server -d site 8000
 | 자리 | 종류 | 들어가는 값 |
 |---|---|---|
 | `data-slot="findings"` + `data-tpl="findings"` | 템플릿 | `source_note` · `categories` · `brands` · `website_given` · `brands_with_official` · `domains` · `official` · `lookalike` · `unknown` |
+
+## 2026-12-21 Variant 장면을 끼운 뒤 더한 자리
+
+| 자리 | 종류 | 들어가는 값 |
+|---|---|---|
+| `data-id-of` | 속성 | 요소의 `id` 를 값으로 채운다 (목록 카드 `c-<id>`) |
+| `data-slot="side"` + `data-tpl="side-link"` | 목록 | 왼쪽 카테고리 바로 가기: `name` · `anchor` · `counts.brands` |
+| `data-slot="tiles"` + `data-tpl="tiles"` | 상세 | 숫자 타일 여섯: `counts.*` |
+| `data-list="type_legend"` + `data-tpl="type-legend"` | 상세 | 출처 유형 막대의 범례: `type`(색) · `label` · `pct` |
+| `move_dir` | 값 | `up` · `down` · `same` · 빈칸. `.move` 의 색 |
