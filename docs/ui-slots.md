@@ -37,7 +37,7 @@
 | `data-slot="meta"` | 한 곳 | `기준 주 … · 만든 시각 …` |
 | `data-slot="categories"` | 한 곳 | `category` 템플릿이 카테고리 수만큼 |
 | `data-tpl="category"` | 템플릿 | `name` · `href` · `counts.brands` · `counts.surfaces` · `counts.domains` · `counts.lookalike` · `counts.unknown` · `counts.official` · `week_start`, 그리고 `data-list="top"` |
-| `data-tpl="top-brand"` | 템플릿 | `rank` · `name` · `consensus.summary` · `consensus.status` · `consensus.k` · `consensus.n` · `lookalike.summary` · `lookalike.status` · `lookalike.count` |
+| `data-tpl="top-brand"` | 템플릿 | `rank` · `move`(지난 판 대비 ▲2 · ▼1 · –, 비교 못 하면 빈칸) · `name` · `consensus.summary` · `consensus.status` · `consensus.k` · `consensus.n` · `lookalike.summary` · `lookalike.status` · `lookalike.count` |
 | `data-tpl="empty"` · `data-tpl="error"` | 템플릿 | 데이터가 없을 때 · 못 읽었을 때 (`message`) |
 
 ## 화면 2: `category.html#<카테고리 id>`
@@ -47,7 +47,7 @@
 | `data-slot="category"` | 한 곳 | `category-head` 템플릿 하나 |
 | `data-tpl="category-head"` | 템플릿 | `category.name` · `category.week_start` · `counts.brands` · `counts.surfaces` · `counts.domains` · `counts.official` · `counts.lookalike` · `counts.unknown` · `counts.website_missing` |
 | `data-slot="brands"` | 한 곳 | `brand` 템플릿이 브랜드 수만큼. 첫 브랜드는 펼쳐 둠 (`<details>`일 때) |
-| `data-tpl="brand"` | 템플릿 | `rank` · `name` · `official`(공식 도메인 또는 '공식 사이트 정보 없음') · `scope_note`, 그리고 목록 `chips` · `checks` · `models` · `sources` |
+| `data-tpl="brand"` | 템플릿 | `rank` · `move` · `name` · `official`(공식 도메인 또는 '공식 사이트 정보 없음') · `scope_note`, 그리고 목록 `chips` · `checks` · `models` · `sources` |
 | `data-tpl="chip"` · `data-tpl="check"` | 템플릿 | 검사 항목 하나: `label` · `summary` · `status` |
 | `data-tpl="model"` | 템플릿 | AI 하나: `name` · `rate_text` · `state`(꼽았으면 good) |
 | `data-tpl="source-row"` | 템플릿 | 브랜드 출처 한 줄: `domain` · `type_label` · `count` · `verdict` · `verdict_ko` · `reason_ko` |
@@ -70,3 +70,9 @@ python3 -m http.server -d site 8000
 ```
 
 `http://localhost:8000`을 연다. 파일을 더블클릭해 열면 데이터를 읽지 못한다.
+
+## 판정 방법 (about.html)
+
+| 자리 | 종류 | 들어가는 값 |
+|---|---|---|
+| `data-slot="findings"` + `data-tpl="findings"` | 템플릿 | `source_note` · `categories` · `brands` · `website_given` · `brands_with_official` · `domains` · `official` · `lookalike` · `unknown` |

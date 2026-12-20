@@ -132,6 +132,8 @@ def build_category(st: RawStore, key: str, listed: dict | None, top_n: int = con
                 "slug": b.get("slug"),
                 "name": b.get("name") or bid,
                 "rank": b.get("rank") or rank_pos,
+                "previous_rank": b.get("previous_rank"),
+                "move": _move(b),
                 "website": b.get("website"),
                 "official_domains": sorted(p.official_domains),
                 "checks": run_checks(ctx),
@@ -175,8 +177,17 @@ def build_category(st: RawStore, key: str, listed: dict | None, top_n: int = con
             "lookalike": count(LOOKALIKE),
             "unknown": count(UNKNOWN),
             "website_missing": sum(1 for p in profiles if not p.official_domains),
+            "website_given": sum(1 for b in brands if b.get("website")),
         },
     }
+
+
+def _move(b: dict) -> str:
+    """지난 판 대비 순위 변화. GenRank 가 비교할 수 없다고 하면 (null) 비워 둔다."""
+    prev, rank = b.get("previous_rank"), b.get("rank")
+    if not isinstance(prev, int) or not isinstance(rank, int):
+        return ""
+    return f"▲{prev - rank}" if prev > rank else f"▼{rank - prev}" if prev < rank else "–"
 
 
 def _summary(pid: str, d: dict) -> dict:
@@ -190,6 +201,7 @@ def _summary(pid: str, d: dict) -> dict:
             {
                 "name": b["name"],
                 "rank": b["rank"],
+                "move": b.get("move", ""),
                 "consensus": {
                     "status": cons.get("status"),
                     "summary": cons.get("summary"),
@@ -204,6 +216,15 @@ def _summary(pid: str, d: dict) -> dict:
             }
         )
     return {"id": pid, **d["category"], "counts": d["counts"], "top": top}
+
+
+def _totals(items: list[dict]) -> dict:
+    """판정 방법 화면의 '실제 데이터에서 알게 된 것'. 카테고리별 값을 더한다 (겹치는 브랜드 · 도메인도 따로 센다)."""
+    keys = ("brands", "domains", "official", "lookalike", "unknown", "website_missing", "website_given")
+    t = {k: sum(c["counts"].get(k, 0) for c in items) for k in keys}
+    t["categories"] = len(items)
+    t["brands_with_official"] = t["brands"] - t["website_missing"]
+    return t
 
 
 def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, top_n: int = config.TOP_N) -> dict:
@@ -239,6 +260,7 @@ def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, 
             "is_sample": is_sample,
             "language": config.LANGUAGE,
             "week_start": max(weeks) if weeks else None,
+            "totals": _totals(items),
         },
         "categories": items,
     }

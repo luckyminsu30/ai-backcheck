@@ -37,6 +37,8 @@
    "slug": "네이버-앱",
    "name": "네이버 앱",
    "rank": 1,
+   "previous_rank": 1,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -470,6 +472,8 @@
    "slug": "대한민국-모바일-신분증",
    "name": "대한민국 모바일 신분증",
    "rank": 2,
+   "previous_rank": 2,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -908,6 +912,8 @@
    "slug": "토스",
    "name": "토스",
    "rank": 3,
+   "previous_rank": 4,
+   "move": "▲1",
    "website": null,
    "official_domains": [
     "toss.im"
@@ -1352,6 +1358,8 @@
    "slug": "카카오-인증서",
    "name": "카카오 인증서",
    "rank": 4,
+   "previous_rank": 3,
+   "move": "▼1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -1775,6 +1783,8 @@
    "slug": "구글-인증기",
    "name": "구글 인증기",
    "rank": 5,
+   "previous_rank": 6,
+   "move": "▲1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2208,6 +2218,8 @@
    "slug": "포트원",
    "name": "포트원",
    "rank": 6,
+   "previous_rank": 5,
+   "move": "▼1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2621,6 +2633,8 @@
    "slug": "다날",
    "name": "다날",
    "rank": 7,
+   "previous_rank": 9,
+   "move": "▲2",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3044,6 +3058,8 @@
    "slug": "삼성월렛",
    "name": "삼성월렛",
    "rank": 8,
+   "previous_rank": 8,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3477,6 +3493,8 @@
    "slug": "pass",
    "name": "PASS",
    "rank": 9,
+   "previous_rank": 7,
+   "move": "▼2",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3905,6 +3923,8 @@
    "slug": "microsoft-authenticator-2",
    "name": "Microsoft Authenticator",
    "rank": 10,
+   "previous_rank": 10,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -4830,7 +4850,8 @@
   "official": 0,
   "lookalike": 0,
   "unknown": 1,
-  "website_missing": 9
+  "website_missing": 9,
+  "website_given": 0
  },
  "meta": {
   "is_sample": false

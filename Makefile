@@ -34,7 +34,7 @@ serve:          ## 미리 보기 http://localhost:8000
 all: test lint cov eval check sample prerender
 
 fetch:          ## GenRank 데이터 받기 (키 필요). 안 열리는 경로는 두 번만 묻는다
-	$(PY) scripts/fetch.py --brand-sources --history --max-categories 3 --budget 110 $(ARGS)
+	$(PY) scripts/fetch.py --brand-sources --history --max-categories 6 --budget 210 $(ARGS)
 
 live:           ## 키 받은 날 한 번에: 확인 → 받기 → 빌드 → 미리 그림 → 검사. 문제가 나면 그 자리에서 멈춘다
 	$(PY) scripts/probe.py

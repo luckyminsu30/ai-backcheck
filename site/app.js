@@ -139,6 +139,17 @@
 
   // ---- 판정 방법: 정확도 측정 결과 ----
   async function renderAbout() {
+    try {
+      const { meta } = await load("data/index.json");
+      if (meta.totals) {
+        const source_note = meta.is_sample
+          ? "가짜 데이터 기준입니다. 실제 숫자는 GenRank 데이터로 빌드하면 나옵니다."
+          : `GenRank.com 기준 주 ${meta.week_start} 데이터입니다.`;
+        slot("findings").replaceChildren(fill("findings", { ...meta.totals, source_note }));
+      }
+    } catch (err) {
+      console.warn(err); // 목록 데이터가 없으면 안내 글을 그대로 둔다
+    }
     const box = slot("eval");
     try {
       const res = await load("data/eval.json");

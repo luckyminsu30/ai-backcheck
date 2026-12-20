@@ -37,6 +37,8 @@
    "slug": "nordvpn-2",
    "name": "NordVPN",
    "rank": 1,
+   "previous_rank": 1,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -471,6 +473,8 @@
    "slug": "surfshark-2",
    "name": "Surfshark",
    "rank": 2,
+   "previous_rank": 2,
+   "move": "–",
    "website": null,
    "official_domains": [
     "surfshark.com"
@@ -909,6 +913,8 @@
    "slug": "proton-vpn-2",
    "name": "Proton VPN",
    "rank": 3,
+   "previous_rank": 3,
+   "move": "–",
    "website": null,
    "official_domains": [
     "protonvpn.com"
@@ -1347,6 +1353,8 @@
    "slug": "expressvpn-2",
    "name": "ExpressVPN",
    "rank": 4,
+   "previous_rank": 4,
+   "move": "–",
    "website": null,
    "official_domains": [
     "expressvpn.com"
@@ -1785,6 +1793,8 @@
    "slug": "mullvad-2",
    "name": "Mullvad",
    "rank": 5,
+   "previous_rank": 5,
+   "move": "–",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2214,6 +2224,8 @@
    "slug": "surfshark-starter",
    "name": "Surfshark Starter",
    "rank": 6,
+   "previous_rank": 7,
+   "move": "▲1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2394,6 +2406,8 @@
    "slug": "proton-vpn-free",
    "name": "Proton VPN Free",
    "rank": 7,
+   "previous_rank": 8,
+   "move": "▲1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -2660,6 +2674,8 @@
    "slug": "private-internet-access",
    "name": "Private Internet Access",
    "rank": 8,
+   "previous_rank": 6,
+   "move": "▼2",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3094,6 +3110,8 @@
    "slug": "windscribe",
    "name": "Windscribe",
    "rank": 9,
+   "previous_rank": 10,
+   "move": "▲1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -3441,6 +3459,8 @@
    "slug": "proton-vpn-plus",
    "name": "Proton VPN Plus",
    "rank": 10,
+   "previous_rank": 11,
+   "move": "▲1",
    "website": null,
    "official_domains": [],
    "checks": [
@@ -4102,7 +4122,8 @@
   "official": 3,
   "lookalike": 0,
   "unknown": 2,
-  "website_missing": 7
+  "website_missing": 7,
+  "website_given": 0
  },
  "meta": {
   "is_sample": false

@@ -70,6 +70,16 @@ def visible_text(html: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s))
 
 
+def _totals_line(t: dict | None) -> list[str]:
+    if not t:
+        return []
+    return [
+        f"- 합계: 카테고리 {t['categories']} · 브랜드 {t['brands']} (공식 사이트가 적힌 브랜드 {t['website_given']},"
+        f" 공식 도메인을 아는 브랜드 {t['brands_with_official']}) · 출처 도메인 {t['domains']}"
+        f" (공식 {t['official']} · 닮은꼴 {t['lookalike']} · 판단 안 함 {t['unknown']})"
+    ]
+
+
 def llms_txt(index: dict, base: str) -> str:
     m = index["meta"]
     lines = [
@@ -82,6 +92,7 @@ def llms_txt(index: dict, base: str) -> str:
         f"- 기준 주: {m.get('week_start') or '없음'} · 만든 시각: {m.get('generated_at')}",
         "- 닮은꼴 출처는 '공식 도메인과 다르고 이름이 닮았다'는 뜻이다. 사칭이나 피싱이라는 판정이 아니다.",
         "- 출처 사이트에는 접속하지 않고 도메인 이름만 비교한다.",
+        *_totals_line(m.get("totals")),
         "",
         "## 페이지",
         "",

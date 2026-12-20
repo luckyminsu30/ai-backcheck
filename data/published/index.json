@@ -1,10 +1,21 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T02:55:37+09:00",
+  "generated_at": "2026-12-21T03:16:17+09:00",
   "source": "genrank",
   "is_sample": false,
   "language": "ko",
-  "week_start": "2026-12-20"
+  "week_start": "2026-12-20",
+  "totals": {
+   "brands": 60,
+   "domains": 294,
+   "official": 5,
+   "lookalike": 0,
+   "unknown": 10,
+   "website_missing": 54,
+   "website_given": 0,
+   "categories": 6,
+   "brands_with_official": 6
+  }
  },
  "categories": [
   {
@@ -20,12 +31,14 @@
     "official": 0,
     "lookalike": 0,
     "unknown": 1,
-    "website_missing": 9
+    "website_missing": 9,
+    "website_given": 0
    },
    "top": [
     {
      "name": "네이버 앱",
      "rank": 1,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -41,6 +54,7 @@
     {
      "name": "대한민국 모바일 신분증",
      "rank": 2,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -56,6 +70,7 @@
     {
      "name": "토스",
      "rank": 3,
+     "move": "▲1",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -71,6 +86,7 @@
     {
      "name": "카카오 인증서",
      "rank": 4,
+     "move": "▼1",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -86,6 +102,7 @@
     {
      "name": "구글 인증기",
      "rank": 5,
+     "move": "▲1",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -113,12 +130,14 @@
     "official": 2,
     "lookalike": 0,
     "unknown": 0,
-    "website_missing": 8
+    "website_missing": 8,
+    "website_given": 0
    },
    "top": [
     {
      "name": "Bitwarden",
      "rank": 1,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -134,6 +153,7 @@
     {
      "name": "1Password",
      "rank": 2,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 5곳이 꼽음",
@@ -149,6 +169,7 @@
     {
      "name": "프로톤 패스",
      "rank": 3,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -164,6 +185,7 @@
     {
      "name": "NordPass",
      "rank": 4,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 4곳이 꼽음",
@@ -179,6 +201,7 @@
     {
      "name": "Bitwarden Families",
      "rank": 5,
+     "move": "▲2",
      "consensus": {
       "status": "mid",
       "summary": "AI 6곳 중 2곳이 꼽음",
@@ -206,12 +229,14 @@
     "official": 3,
     "lookalike": 0,
     "unknown": 2,
-    "website_missing": 7
+    "website_missing": 7,
+    "website_given": 0
    },
    "top": [
     {
      "name": "NordVPN",
      "rank": 1,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -227,6 +252,7 @@
     {
      "name": "Surfshark",
      "rank": 2,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -242,6 +268,7 @@
     {
      "name": "Proton VPN",
      "rank": 3,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -257,6 +284,7 @@
     {
      "name": "ExpressVPN",
      "rank": 4,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 6곳이 꼽음",
@@ -272,6 +300,304 @@
     {
      "name": "Mullvad",
      "rank": 5,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 5곳이 꼽음",
+      "k": 5,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "software-security-antivirus",
+   "key": "software-security-antivirus",
+   "name": "백신 및 엔드포인트 보안",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 50,
+    "official": 0,
+    "lookalike": 0,
+    "unknown": 0,
+    "website_missing": 10,
+    "website_given": 0
+   },
+   "top": [
+    {
+     "name": "Microsoft Defender",
+     "rank": 1,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "V3 Lite",
+     "rank": 2,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "비트디펜더",
+     "rank": 3,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Bitdefender Antivirus Free",
+     "rank": 4,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Bitdefender Mobile Security",
+     "rank": 5,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "software-security-identity",
+   "key": "software-security-identity",
+   "name": "ID 및 접근 관리 도구",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 50,
+    "official": 0,
+    "lookalike": 0,
+    "unknown": 6,
+    "website_missing": 10,
+    "website_given": 0
+   },
+   "top": [
+    {
+     "name": "Microsoft Entra ID",
+     "rank": 1,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Okta",
+     "rank": 2,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "PingOne",
+     "rank": 3,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "CyberArk",
+     "rank": 4,
+     "move": "▲1",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "SailPoint",
+     "rank": 5,
+     "move": "▼1",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "software-security-spam",
+   "key": "software-security-spam",
+   "name": "스팸 및 피싱 차단",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 50,
+    "official": 0,
+    "lookalike": 0,
+    "unknown": 1,
+    "website_missing": 10,
+    "website_given": 0
+   },
+   "top": [
+    {
+     "name": "후후",
+     "rank": 1,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Whoscall",
+     "rank": 2,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "SKT '에이닷 전화'",
+     "rank": 3,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 5곳이 꼽음",
+      "k": 5,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "시티즌코난",
+     "rank": 4,
+     "move": "–",
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "T전화",
+     "rank": 5,
+     "move": "–",
      "consensus": {
       "status": "good",
       "summary": "AI 6곳 중 5곳이 꼽음",

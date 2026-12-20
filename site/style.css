@@ -77,3 +77,5 @@ footer p{font-size:14px}
 .evalset h3{font-weight:500;font-size:18px;margin:0 0 10px}
 .evalset .figs{margin-bottom:10px}
 main ul{max-width:76ch}
+.move{font-size:12px;color:var(--dim);margin:0 6px 0 4px;white-space:nowrap}
+.move:empty{display:none}

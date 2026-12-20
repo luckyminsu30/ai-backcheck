@@ -84,6 +84,17 @@ class BuildFromSamples(unittest.TestCase):
         self.assertEqual(page_id("보안", used), "category")
 
 
+class MoveTest(unittest.TestCase):
+    def test_rank_movement_labels(self):
+        from backcheck.build import _move
+
+        self.assertEqual(_move({"rank": 2, "previous_rank": 4}), "▲2")
+        self.assertEqual(_move({"rank": 5, "previous_rank": 4}), "▼1")
+        self.assertEqual(_move({"rank": 3, "previous_rank": 3}), "–")
+        self.assertEqual(_move({"rank": 3, "previous_rank": None}), "")  # GenRank: 새로 들었거나 비교할 수 없음
+        self.assertEqual(_move({"rank": 3}), "")
+
+
 if __name__ == "__main__":
     unittest.main()
 
