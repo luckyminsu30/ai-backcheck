@@ -76,7 +76,9 @@ def _totals_line(t: dict | None) -> list[str]:
     return [
         f"- 합계: 카테고리 {t['categories']} · 브랜드 {t['brands']} (공식 사이트가 적힌 브랜드 {t['website_given']},"
         f" 공식 도메인을 아는 브랜드 {t['brands_with_official']}) · 출처 도메인 {t['domains']}"
-        f" (공식 {t['official']} · 닮은꼴 {t['lookalike']} · 판단 보류 {t['unknown']})"
+        f" (공식 {t['official']} · 닮은꼴 {t['lookalike']} · 판단 보류 {t['unknown']})",
+        f"- 이번 주 결과: 닮은꼴 출처 {t['lookalike']}곳. 검사 범위는 카테고리마다 인용 상위 50곳,"
+        f" 브랜드마다 상위 30곳이고 닮은꼴 검사는 공식 도메인을 아는 브랜드 {t['brands_with_official']}곳에만 한다.",
     ]
 
 
@@ -85,7 +87,9 @@ def llms_txt(index: dict, base: str) -> str:
     lines = [
         "# AI 백체크",
         "",
-        "> AI가 추천한 보안 제품의 근거 출처를 브랜드 공식 도메인과 비교해 보여 주는 웹 앱. "
+        "> 보안 제품 브랜드 담당자가 매주 월요일 GenRank 새 주가 나오면 여는 점검표. "
+        "AI가 우리 제품을 추천하며 인용한 출처에 공식 도메인과 이름만 닮은 도메인이 섞였는지, "
+        "AI 서비스마다 언급률이 어떻게 다른지, 순위가 어떻게 움직였는지 본다. "
         "GenRank API v2 의 한국어 데이터(순위 · AI별 기록 · 인용 출처)를 쓴다.",
         "",
         f"- 데이터: {'가짜 데이터 (지어낸 브랜드와 .example 도메인)' if m.get('is_sample') else 'GenRank API v2'}",
@@ -106,6 +110,9 @@ def llms_txt(index: dict, base: str) -> str:
             f" · 출처 도메인 {n['domains']} (공식 {n['official']} · 닮은꼴 {n['lookalike']}"
             f" · 판단 보류 {n['unknown']})"
         )
+    if index.get("watch"):
+        lines += ["", "## 이번 주 눈여겨볼 것", ""]
+        lines += [f"- {w['label']} · {w['brand']} ({w['category']} {w['rank']}위): {w['text']}" for w in index["watch"]]
     lines += [
         "",
         "## 데이터 파일",
