@@ -83,6 +83,8 @@ python3 -m http.server -d site 8000
 |---|---|---|
 | `data-id-of` | 속성 | 요소의 `id` 를 값으로 채운다 (목록 카드 `c-<id>`) |
 | `data-slot="side"` + `data-tpl="side-link"` | 목록 | 왼쪽 카테고리 바로 가기: `name` · `anchor` · `counts.brands` |
+| `data-slot="finding"` + `data-tpl="finding"` | 목록 | 이번 주 발견: `meta.totals`의 `website_given` · `brands_with_official` · `lookalike` · `domains` · `brands` |
+| 카테고리 카드의 `known` | 목록 | 공식 도메인을 아는 브랜드 수 (`counts.brands - counts.website_missing`). 판단하지 않은 닮은꼴 칩은 목록에서 빼고 이 숫자로 한 번만 보인다 |
 | `data-slot="tiles"` + `data-tpl="tiles"` | 상세 | 숫자 타일 여섯: `counts.*` |
 | `data-list="type_legend"` + `data-tpl="type-legend"` | 상세 | 출처 유형 막대의 범례: `type`(색) · `label` · `pct` |
 | `move_dir` | 값 | `up` · `down` · `same` · 빈칸. `.move` 의 색 |

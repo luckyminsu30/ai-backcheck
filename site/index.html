@@ -26,6 +26,7 @@
 </div>
 </div>
 
+<div class="wrap" data-slot="finding"></div>
 <main class="wrap layout" data-slot="main">
 <aside class="side" aria-label="카테고리 바로 가기">
 <h2>카테고리 목록</h2>
@@ -51,13 +52,24 @@
 <article class="cat card" data-id-of="anchor_id">
 <div class="cat-head">
 <h2><a data-field="name" data-href-of="href"></a></h2>
-<p class="meta"><span class="tag">브랜드 <span data-field="counts.brands"></span>개</span><span class="dot">·</span><span>AI <span data-field="counts.surfaces"></span>곳</span><span class="dot">·</span><span>출처 <span data-field="counts.domains"></span>곳</span><span class="dot">·</span><span>닮은꼴 출처 <span data-field="counts.lookalike"></span>곳</span></p>
+<p class="meta"><span class="tag">브랜드 <span data-field="counts.brands"></span>개</span><span class="dot">·</span><span title="GenRank 데이터의 공식 사이트나 별칭 도메인으로 공식 도메인을 아는 브랜드. 닮은꼴 검사는 이 브랜드에만 합니다">공식 도메인 아는 브랜드 <span data-field="known"></span>/<span data-field="counts.brands"></span></span><span class="dot">·</span><span>닮은꼴 출처 <span data-field="counts.lookalike"></span>/<span data-field="counts.domains"></span>곳</span></p>
 </div>
 <ol class="tops" data-list="top"></ol>
 <a class="more" data-href-of="href">상세 보기 →</a>
 </article>
 </template>
 
+<template data-tpl="finding">
+<section class="finding card" aria-labelledby="finding-h">
+<h2 id="finding-h">이번 주 데이터에서 본 것</h2>
+<div class="facts">
+<p class="fact"><b><span data-field="website_given"></span><small>/<span data-field="brands"></span></small></b><span>GenRank 브랜드 정보에 공식 사이트(website)가 적힌 브랜드</span></p>
+<p class="fact"><b><span data-field="brands_with_official"></span><small>/<span data-field="brands"></span></small></b><span>별칭의 도메인까지 더해 공식 도메인을 아는 브랜드. 닮은꼴 검사는 이 브랜드에만 합니다</span></p>
+<p class="fact"><b><span data-field="lookalike"></span><small>/<span data-field="domains"></span></small></b><span>닮은꼴 출처 (출처 도메인, 카테고리별 합계)</span></p>
+</div>
+<p class="note">공식 사이트를 모르는 브랜드는 이름이 닮은 출처가 있어도 판단하지 않습니다. GenRank 데이터에 공식 사이트가 채워지면 같은 코드로 검사하는 브랜드가 늘어납니다. <a href="about.html#findings">자세히 보기</a></p>
+</section>
+</template>
 <template data-tpl="top-brand">
 <li>
 <div class="row"><span class="rank" data-field="rank"></span><b class="name" data-field="name"></b><span class="move" data-field="move" data-status-of="move_dir" title="지난 판 대비 순위 변화"></span></div>

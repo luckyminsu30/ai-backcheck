@@ -65,6 +65,17 @@ code {
 .move[data-status="up"] { color: var(--teal); background: var(--teal-bg); border-color: var(--teal-line); }
 .move[data-status="down"] { color: #e11d48; background: #fff1f2; border-color: #ffe4e6; }
 
+/* ---- 이번 주 발견 ---- */
+.finding { margin-top: 28px; padding: 20px 24px; border-color: var(--teal-line); }
+.finding h2 { margin: 0 0 14px; font-size: 15px; font-weight: 700; color: var(--teal); }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.fact { display: flex; align-items: baseline; gap: 12px; margin: 0; }
+.fact b { flex-shrink: 0; font-size: 28px; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.fact b small { margin-left: 2px; font-size: 15px; font-weight: 500; color: var(--dim2); }
+.fact > span { font-size: 13px; line-height: 1.5; color: var(--ink3); }
+.finding .note { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line2); font-size: 13px; }
+.finding .note a { font-weight: 700; white-space: nowrap; }
+
 /* ---- 목록 ---- */
 .layout { display: flex; align-items: flex-start; gap: 32px; padding-top: 32px; padding-bottom: 48px; }
 .side { position: sticky; top: 96px; width: 240px; flex-shrink: 0; }
@@ -202,7 +213,7 @@ td small:empty { display: none; }
   .checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .models { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 960px) { .cats { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .cats { grid-template-columns: 1fr; } .facts { grid-template-columns: 1fr; gap: 12px; } }
 @media (max-width: 820px) {
   .layout { flex-direction: column; }
   .side { position: static; width: 100%; }
@@ -220,5 +231,7 @@ td small:empty { display: none; }
   .tiles, .tiles.c4, .tiles.c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .checks, .models, .doc-sec .checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .page-head h1, .doc-head h1 { font-size: 24px; }
+  .meta { gap: 4px 12px; }
+  .meta .dot { display: none; }
   .when { text-align: left; }
 }

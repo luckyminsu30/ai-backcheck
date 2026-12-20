@@ -79,8 +79,13 @@
     showMeta(data.meta);
     const box = slot("categories");
     // 미리 그린 배포본에는 카테고리마다 HTML 파일(c.page)이 있다
+    const finding = slot("finding");
+    if (finding && data.meta.totals) finding.replaceChildren(fill("finding", data.meta.totals));
+    // 공식 사이트를 몰라 판단하지 않은 칸은 목록에서 빼고 카테고리 머리에 한 번만 센다
     const cats = data.categories.map((c) => ({
       ...c, href: c.page || `category.html#${c.id}`, anchor_id: `c-${c.id}`, anchor: `#c-${c.id}`,
+      known: c.counts.brands - (c.counts.website_missing ?? 0),
+      top: c.top.map((t) => (t.lookalike?.status === "none" ? { ...t, lookalike: {} } : t)),
     }));
     const side = slot("side");
     if (side) side.replaceChildren(...cats.map((c) => fill("side-link", c)));
