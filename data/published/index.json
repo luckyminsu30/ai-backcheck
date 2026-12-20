@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T04:32:22+09:00",
+  "generated_at": "2026-12-21T05:22:22+09:00",
   "source": "genrank",
   "is_sample": false,
   "language": "ko",
@@ -48,7 +48,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -65,7 +65,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -99,7 +99,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -116,7 +116,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -228,7 +228,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -245,7 +245,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -262,7 +262,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -340,7 +340,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -408,7 +408,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -486,7 +486,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -503,7 +503,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -520,7 +520,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -537,7 +537,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -554,7 +554,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -632,7 +632,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -649,7 +649,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -666,7 +666,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -683,7 +683,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -700,7 +700,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -778,7 +778,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -795,7 +795,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -812,7 +812,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -829,7 +829,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     },
@@ -846,7 +846,7 @@
      },
      "lookalike": {
       "status": "none",
-      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "summary": "공식 사이트 정보가 없어 판단 보류",
       "count": 0
      }
     }
@@ -893,6 +893,108 @@
      "name": "LG유플러스"
     }
    ]
+  }
+ ],
+ "watch": [
+  {
+   "category_id": "software-security-passwords",
+   "category": "비밀번호 관리자",
+   "brand": "Bitwarden",
+   "rank": 1,
+   "kind": "gap",
+   "tone": "mid",
+   "label": "AI마다 다름",
+   "text": "Google AI Overviews에서는 8%만 언급 (가장 많이 언급한 AI 100%)"
+  },
+  {
+   "category_id": "software-security-spam",
+   "category": "스팸 및 피싱 차단",
+   "brand": "T전화",
+   "rank": 5,
+   "kind": "gap",
+   "tone": "mid",
+   "label": "AI마다 다름",
+   "text": "GPT-6 Luna에서는 언급 없음 (가장 많이 언급한 AI 81%)"
+  },
+  {
+   "category_id": "software-security-spam",
+   "category": "스팸 및 피싱 차단",
+   "brand": "Whoscall",
+   "rank": 2,
+   "kind": "gap",
+   "tone": "mid",
+   "label": "AI마다 다름",
+   "text": "GPT-6 Luna에서는 25%만 언급 (가장 많이 언급한 AI 100%)"
+  },
+  {
+   "category_id": "software-security-passwords",
+   "category": "비밀번호 관리자",
+   "brand": "프로톤 패스",
+   "rank": 3,
+   "kind": "gap",
+   "tone": "mid",
+   "label": "AI마다 다름",
+   "text": "Naver AI Briefing에서는 8%만 언급 (가장 많이 언급한 AI 83%)"
+  },
+  {
+   "category_id": "software-security-passwords",
+   "category": "비밀번호 관리자",
+   "brand": "Bitwarden Families",
+   "rank": 5,
+   "kind": "move",
+   "tone": "up",
+   "label": "▲2",
+   "text": "순위 7위 → 5위"
+  },
+  {
+   "category_id": "digital-identities",
+   "category": "디지털 신원 및 접근 관리 도구",
+   "brand": "다날",
+   "rank": 7,
+   "kind": "move",
+   "tone": "up",
+   "label": "▲2",
+   "text": "순위 9위 → 7위"
+  },
+  {
+   "category_id": "software-security-antivirus",
+   "category": "백신 및 엔드포인트 보안",
+   "brand": "알약",
+   "rank": 7,
+   "kind": "move",
+   "tone": "up",
+   "label": "▲2",
+   "text": "순위 9위 → 7위"
+  },
+  {
+   "category_id": "software-security-vpn",
+   "category": "VPN 서비스",
+   "brand": "Private Internet Access",
+   "rank": 8,
+   "kind": "move",
+   "tone": "down",
+   "label": "▼2",
+   "text": "순위 6위 → 8위"
+  },
+  {
+   "category_id": "software-security-vpn",
+   "category": "VPN 서비스",
+   "brand": "Surfshark Starter",
+   "rank": 6,
+   "kind": "split",
+   "tone": "low",
+   "label": "꼽은 AI 적음",
+   "text": "AI 6곳 중 1곳만 꼽음"
+  },
+  {
+   "category_id": "software-security-vpn",
+   "category": "VPN 서비스",
+   "brand": "Proton VPN Free",
+   "rank": 7,
+   "kind": "split",
+   "tone": "low",
+   "label": "꼽은 AI 적음",
+   "text": "AI 6곳 중 1곳만 꼽음"
   }
  ]
 }

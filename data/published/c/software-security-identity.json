@@ -128,7 +128,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -548,7 +548,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "okta.com"
@@ -681,8 +681,8 @@
      "type_label": "기타",
      "count": 6,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "guptadeepak.com",
@@ -975,7 +975,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -1400,7 +1400,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "cyberark.com"
@@ -1587,8 +1587,8 @@
      "type_label": "기타",
      "count": 3,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "expertinsights.com",
@@ -1827,7 +1827,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "sailpoint.com",
@@ -2079,8 +2079,8 @@
      "type_label": "기타",
      "count": 3,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "auth0.com",
@@ -2106,8 +2106,8 @@
      "type_label": "기타",
      "count": 2,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "docs.pingidentity.com",
@@ -2124,8 +2124,8 @@
      "type_label": "기타",
      "count": 2,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "esecurityplanet.com",
@@ -2256,7 +2256,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "keycloak.org"
@@ -2407,8 +2407,8 @@
      "type_label": "기타",
      "count": 4,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "reddit.com",
@@ -2683,7 +2683,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -3104,7 +3104,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "jumpcloud.com"
@@ -3210,8 +3210,8 @@
      "type_label": "기타",
      "count": 4,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "keycloak.org",
@@ -3541,7 +3541,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [
        "auth0.com"
@@ -3755,8 +3755,8 @@
      "type_label": "기타",
      "count": 1,
      "verdict": "unknown",
-     "verdict_ko": "판단 안 함",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "verdict_ko": "판단 보류",
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     },
     {
      "domain": "back4app.com",
@@ -3963,7 +3963,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "summary": "공식 사이트 정보가 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -4341,11 +4341,11 @@
    "type_label": "기타",
    "count": 3,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "Okta",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
@@ -4418,11 +4418,11 @@
    "type_label": "기타",
    "count": 1,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "Auth0",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
@@ -4486,11 +4486,11 @@
    "type_label": "기타",
    "count": 1,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "CyberArk",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
@@ -4635,11 +4635,11 @@
    "type_label": "기타",
    "count": 1,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "JumpCloud",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
@@ -4649,11 +4649,11 @@
    "type_label": "기타",
    "count": 1,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "Keycloak",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
@@ -4753,11 +4753,11 @@
    "type_label": "기타",
    "count": 1,
    "verdict": "unknown",
-   "verdict_ko": "판단 안 함",
+   "verdict_ko": "판단 보류",
    "brands": [
     {
      "name": "SailPoint",
-     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
     }
    ]
   },
