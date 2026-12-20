@@ -196,7 +196,7 @@
       }));
       const el = fill("brand", {
         ...b,
-        official: b.official_domains.length ? b.official_domains.join(", ") : "공식 사이트 정보 없음",
+        official: b.official_domains.length ? b.official_domains.join(", ") : "GenRank 데이터에 공식 도메인이 없음",
         scope_note: SCOPE[b.source_scope] || "",
       });
       list(el, "chips", b.checks.filter((c) => c.status !== "info"), "chip");

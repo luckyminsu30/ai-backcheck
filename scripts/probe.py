@@ -159,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
             c = d["counts"]
             say(
                 f"\n== 닮은꼴 미리 보기 ==\n출처 {c['domains']}개 중 공식 {c['official']} · 닮은꼴 {c['lookalike']} · "
-                f"판단 보류 {c['unknown']} · 공식 사이트 없는 브랜드 {c['website_missing']}개"
+                f"판단 보류 {c['unknown']} · 공식 도메인 모르는 브랜드 {c['website_missing']}개"
             )
             for dom in [x for x in d["domains"] if x["verdict"] == "lookalike"][:10]:
                 why = ", ".join(f"{h['name']}: {h['reason_ko']}" for h in dom["brands"])

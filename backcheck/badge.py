@@ -108,7 +108,7 @@ def check_lookalike(ctx: BrandContext) -> dict:
         return {
             **base,
             "status": "none",
-            "summary": "공식 사이트 정보가 없어 판단 보류",
+            "summary": "GenRank에 공식 도메인이 없어 판단 보류",
             "detail": {"name_matches": found, "note": _scope_note(ctx)},
         }
     looks, official_count, total = [], 0, 0

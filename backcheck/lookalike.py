@@ -23,7 +23,7 @@ from .domains import (
 
 OFFICIAL = "official"  # 공식 도메인 (하위 도메인 포함)
 LOOKALIKE = "lookalike"  # 공식 도메인과 다르고 이름이 닮음
-UNKNOWN = "unknown"  # 브랜드 이름이 들어 있지만 공식 사이트 정보가 없어 판단 보류
+UNKNOWN = "unknown"  # 브랜드 이름이 들어 있지만 GenRank 데이터에 공식 도메인이 없어 판단 보류
 OTHER = "other"  # 브랜드와 닮지 않은 출처 (GenRank 유형대로 둔다)
 
 # 판정 이유
@@ -32,7 +32,7 @@ SAME_NAME_OTHER_TLD = "same_name_other_tld"  # 이름은 같고 끝자리가 다
 NAME_IN_DOMAIN = "name_in_domain"  # 브랜드 이름이 들어 있음
 SIMILAR_CHARS = "similar_chars"  # 비슷하게 보이는 글자로 바꾼 이름
 TYPO = "typo"  # 철자가 조금 다름
-NO_WEBSITE = "no_website"  # 공식 사이트 정보 없음
+NO_WEBSITE = "no_website"  # GenRank 데이터에 공식 도메인이 없음 (브랜드에 사이트가 없다는 뜻은 아님)
 
 REASON_KO = {
     SAME_DOMAIN: "공식 도메인",
@@ -40,7 +40,7 @@ REASON_KO = {
     NAME_IN_DOMAIN: "브랜드 이름이 들어 있음",
     SIMILAR_CHARS: "비슷하게 보이는 글자로 바꾼 이름",
     TYPO: "철자가 조금 다름",
-    NO_WEBSITE: "공식 사이트 정보가 없어 판단 보류",
+    NO_WEBSITE: "GenRank에 공식 도메인이 없어 판단 보류",
 }
 
 # 브랜드 이름에 들어 있어도 비교에 쓰지 않는 흔한 낱말

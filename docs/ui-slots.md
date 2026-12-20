@@ -47,7 +47,7 @@
 | `data-slot="category"` | 한 곳 | `category-head` 템플릿 하나 |
 | `data-tpl="category-head"` | 템플릿 | `category.name` · `category.week_start` · `counts.brands` · `counts.surfaces` · `counts.domains` · `counts.official` · `counts.lookalike` · `counts.unknown` · `counts.website_missing` |
 | `data-slot="brands"` | 한 곳 | `brand` 템플릿이 브랜드 수만큼. 첫 브랜드는 펼쳐 둠 (`<details>`일 때) |
-| `data-tpl="brand"` | 템플릿 | `rank` · `move` · `name` · `official`(공식 도메인 또는 '공식 사이트 정보 없음') · `scope_note`, 그리고 목록 `chips` · `checks` · `models` · `sources` |
+| `data-tpl="brand"` | 템플릿 | `rank` · `move` · `name` · `official`(공식 도메인 또는 'GenRank 데이터에 공식 도메인이 없음') · `scope_note`, 그리고 목록 `chips` · `checks` · `models` · `sources` |
 | `data-tpl="chip"` · `data-tpl="check"` | 템플릿 | 검사 항목 하나: `label` · `summary` · `status` |
 | `data-tpl="model"` | 템플릿 | AI 하나: `name` · `rate_text` · `state`(꼽았으면 good) |
 | `data-tpl="source-row"` | 템플릿 | 브랜드 출처 한 줄: `domain` · `type_label` · `count` · `verdict` · `verdict_ko` · `reason_ko` |
