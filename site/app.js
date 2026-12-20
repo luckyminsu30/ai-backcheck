@@ -101,27 +101,43 @@
     document.body.dataset.rendered = "1";
   }
 
-  // 브랜드 이름으로 찾아 그 카테고리 상세의 그 브랜드로 간다 (?b=순위)
+  // 브랜드 이름으로 찾아 그 카테고리 상세의 그 브랜드로 간다 (?b=순위).
+  // 후보는 datalist 에 둔다. 미리 그린 HTML 에도 들어 있어서 데이터를 받기 전에 찾아도 된다.
   function findBrands(cats) {
-    const opts = cats.flatMap((c) => (c.names || c.top).map((b) => {
-      const u = new URL(c.href, location.href);
-      u.searchParams.set("b", b.rank);
-      return { label: `${b.name} · ${c.name}`, name: b.name.toLowerCase(), href: u.href };
-    }));
     const dl = slot("brand-list");
-    if (dl) dl.replaceChildren(...opts.map((o) => Object.assign(document.createElement("option"), { value: o.label })));
-    const form = slot("find");
-    if (!form) return;
-    form.onsubmit = (ev) => {
-      ev.preventDefault();
-      const raw = form.q.value.trim();
-      const q = raw.toLowerCase();
-      if (!q) return;
-      const hit = opts.find((o) => o.label.toLowerCase() === q) || opts.find((o) => o.name === q)
-        || opts.find((o) => o.name.includes(q));
-      if (hit) location.href = hit.href;
-      else slot("find-msg").textContent = `"${raw}": 이번 주 카테고리별 상위 10개에 없습니다.`;
-    };
+    if (!dl) return;
+    dl.replaceChildren(...cats.flatMap((c) => (c.names || c.top).map((b) => {
+      const [path, hash] = c.href.split("#"); // 미리 그릴 때 주소가 박히지 않게 상대 주소로
+      const o = Object.assign(document.createElement("option"), { value: `${b.name} · ${c.name}` });
+      o.dataset.name = b.name.toLowerCase();
+      o.dataset.href = `${path}?b=${b.rank}${hash ? `#${hash}` : ""}`;
+      return o;
+    })));
+  }
+
+  function onFind(ev) {
+    ev.preventDefault();
+    const form = ev.currentTarget;
+    const raw = form.q.value.trim();
+    const q = raw.toLowerCase();
+    if (!q) return;
+    const opts = [...document.querySelectorAll("#brand-list option")];
+    const hit = opts.find((o) => o.value.toLowerCase() === q) || opts.find((o) => o.dataset.name === q)
+      || opts.find((o) => o.dataset.name.includes(q));
+    if (hit) location.href = hit.dataset.href;
+    else slot("find-msg").textContent = opts.length
+      ? `"${raw}": 이번 주 카테고리별 상위 10개에 없습니다.`
+      : "브랜드 목록을 불러오는 중입니다. 잠시 뒤 다시 눌러 주세요.";
+  }
+
+  // 찾은 브랜드를 펼치고 그 자리로 간다. 미리 그린 화면에서도 데이터를 받기 전에 한다.
+  function openWanted() {
+    const want = Number(new URLSearchParams(location.search).get("b")) || 0;
+    const el = want && document.getElementById(`b-${want}`);
+    if (!el) return;
+    for (const d of document.querySelectorAll("details.brand[open]")) d.open = false;
+    el.open = true;
+    el.scrollIntoView({ block: "start" });
   }
 
   // ---- 화면 2: 카테고리 상세 ----
@@ -147,7 +163,6 @@
     const tiles = slot("tiles");
     if (tiles) tiles.replaceChildren(fill("tiles", d));
 
-    const want = Number(new URLSearchParams(location.search).get("b")) || 0; // 목록에서 찾은 브랜드
     const brands = d.brands.map((b, i) => {
       const consensus = b.checks.find((c) => c.id === "consensus") || {};
       const models = (consensus.detail?.models || []).map((m) => ({
@@ -163,11 +178,11 @@
       list(el, "models", models, "model");
       list(el, "sources", b.sources, "source-row");
       el.id = `b-${b.rank}`;
-      if (want ? b.rank === want : i === 0) el.open = true; // 찾은 브랜드, 없으면 첫 브랜드를 펼쳐 둔다
+      if (i === 0) el.open = true; // 첫 브랜드는 펼쳐 둔다. 찾아온 브랜드가 있으면 openWanted 가 바꾼다
       return el;
     });
     slot("brands").replaceChildren(...brands);
-    if (want) document.getElementById(`b-${want}`)?.scrollIntoView({ block: "start" });
+    openWanted();
 
     const shares = d.type_shares.map((t) => ({ ...t, pct: pct(t.share) }));
     list(document, "type_shares", shares, "type-bar");
@@ -220,6 +235,8 @@
 
   const page = document.body.dataset.page;
   const run = page === "detail" ? renderDetail : page === "about" ? renderAbout : renderIndex;
+  slot("find")?.addEventListener("submit", onFind);
+  if (page === "detail") openWanted();
   run().catch(fail);
   if (page === "detail") addEventListener("hashchange", () => renderDetail().catch(fail));
 }

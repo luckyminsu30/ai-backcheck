@@ -32,7 +32,8 @@ from .shapes import (
 )
 from .store import RawStore, item_name
 
-VERDICT_KO = {OFFICIAL: "공식", LOOKALIKE: "닮은꼴", UNKNOWN: "판단 안 함", "other": "닮지 않음"}  # 유형 칸의 "기타"와 겹치지 않게
+# other 를 "기타"라 하면 출처 표의 유형 칸 "기타"와 헷갈린다
+VERDICT_KO = {OFFICIAL: "공식", LOOKALIKE: "닮은꼴", UNKNOWN: "판단 안 함", "other": "닮지 않음"}
 
 
 def page_id(key: str, used: set[str]) -> str:
