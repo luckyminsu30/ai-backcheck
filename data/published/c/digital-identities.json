@@ -138,7 +138,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -579,7 +579,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -1452,7 +1452,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -1888,7 +1888,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -2304,7 +2304,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -2730,7 +2730,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -3166,7 +3166,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -3597,7 +3597,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -4033,7 +4033,7 @@
      "id": "lookalike",
      "label": "닮은꼴 출처",
      "status": "none",
-     "summary": "공식 사이트 정보가 없어 판단 보류",
+     "summary": "GenRank에 공식 도메인이 없어 판단 보류",
      "detail": {
       "name_matches": [],
       "note": "이 브랜드가 나온 답의 출처 기준"
@@ -4807,7 +4807,7 @@
    "brands": [
     {
      "name": "PASS",
-     "reason_ko": "공식 사이트 정보가 없어 판단 보류"
+     "reason_ko": "GenRank에 공식 도메인이 없어 판단 보류"
     }
    ]
   },
