@@ -59,6 +59,12 @@ EXTRA_OFFICIAL_DOMAINS: dict[str, list[str]] = {}
 # ---- 신뢰도 배지 ----
 CONSENSUS_HIGH = 0.5  # AI의 절반 이상이 꼽으면 '많음'
 CONSENSUS_LOW = 0.25  # 4분의 1 미만이면 '적음'
+
+# ---- 이번 주 눈여겨볼 것 (목록 첫 화면) ----
+WATCH_MOVE_MIN = 2  # 지난주보다 순위가 이만큼 이상 움직이면
+WATCH_GAP_TOP = 0.8  # 가장 많이 언급한 AI의 언급률이 이 이상이고
+WATCH_GAP_MIN = 0.5  # 가장 적게 언급한 AI와 이만큼 이상 차이 나면 'AI마다 다름'
+WATCH_LIMITS = {"lookalike": 5, "gap": 4, "move": 4, "split": 2}  # 종류마다 몇 개까지 보일지
 STEADY_HIGH = 0.75  # 최근 기록한 주의 4분의 3 이상 순위에 있으면 '꾸준함'
 
 # 출처 유형(type) 값을 화면에 보일 한국어 이름. 값의 종류는 키를 받은 뒤 채운다.

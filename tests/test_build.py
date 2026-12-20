@@ -103,6 +103,56 @@ class MoveTest(unittest.TestCase):
         self.assertEqual(_move_dir({"rank": 3, "previous_rank": None}), "")
 
 
+class WatchTest(unittest.TestCase):
+    """목록 첫 화면의 '이번 주 눈여겨볼 것'."""
+
+    def brand(self, name, rank, prev=None, rates=(1.0, 1.0), looks=0):
+        models = [{"name": f"AI{i}", "rate": r, "mentioned": r > 0} for i, r in enumerate(rates)]
+        k = sum(r > 0 for r in rates)
+        return {
+            "name": name,
+            "rank": rank,
+            "previous_rank": prev,
+            "checks": [
+                {"id": "consensus", "detail": {"k": k, "n": len(rates), "models": models}},
+                {"id": "lookalike", "detail": {"items": [{"domain": "x.example"}] * looks}},
+            ],
+        }
+
+    def watch(self, *brands):
+        from backcheck.build import _pick_watch, _watch
+
+        return _pick_watch(_watch("cat", {"category": {"name": "카테고리"}, "brands": list(brands)}))
+
+    def test_each_kind(self):
+        got = self.watch(
+            self.brand("닮은", 1, looks=2),
+            self.brand("차이", 2, rates=(1.0, 0.08)),
+            self.brand("오름", 3, prev=6),
+            self.brand("내림", 5, prev=3),
+            self.brand("소수", 9, rates=(0.3, 0, 0, 0, 0, 0)),
+        )
+        self.assertEqual([w["kind"] for w in got], ["lookalike", "gap", "move", "move", "split"])
+        self.assertEqual(got[1]["text"], "AI1에서는 8%만 언급 (가장 많이 언급한 AI 100%)")
+        self.assertEqual((got[2]["label"], got[2]["tone"], got[2]["text"]), ("▲3", "up", "순위 6위 → 3위"))
+        self.assertEqual((got[3]["label"], got[3]["tone"]), ("▼2", "down"))
+        self.assertEqual(got[4]["text"], "AI 6곳 중 1곳만 꼽음")
+        self.assertNotIn("score", got[0])
+
+    def test_quiet_week_and_thresholds(self):
+        got = self.watch(
+            self.brand("한 칸", 2, prev=3),  # 한 칸 움직임은 넣지 않는다
+            self.brand("고른 편", 3, rates=(0.6, 0.2)),  # 가장 많이 언급한 AI 가 60%면 차이로 보지 않는다
+            self.brand("새로 듦", 4, prev=None),  # GenRank 가 비교할 수 없다고 한 경우
+        )
+        self.assertEqual(got, [])
+
+    def test_limits_keep_biggest(self):
+        brands = [self.brand(f"b{i}", i + 1, rates=(1.0, 0.5 - i * 0.05)) for i in range(7)]
+        got = self.watch(*brands)
+        self.assertEqual([w["brand"] for w in got], ["b6", "b5", "b4", "b3"])
+
+
 if __name__ == "__main__":
     unittest.main()
 

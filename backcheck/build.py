@@ -228,6 +228,50 @@ def _summary(pid: str, d: dict) -> dict:
     return {"id": pid, **d["category"], "counts": d["counts"], "top": top, "names": names}
 
 
+def _pct(x: float) -> str:
+    return f"{round(x * 100)}%"
+
+
+def _watch(pid: str, d: dict) -> list[dict]:
+    """한 카테고리에서 이번 주 눈여겨볼 브랜드. 브랜드 담당자가 월요일에 먼저 볼 것."""
+    out: list[dict] = []
+    for b in d["brands"]:
+        checks = {c["id"]: c for c in b["checks"]}
+        base = {"category_id": pid, "category": d["category"]["name"], "brand": b["name"], "rank": b["rank"]}
+
+        def add(kind: str, tone: str, label: str, text: str, score: float) -> None:
+            out.append({**base, "kind": kind, "tone": tone, "label": label, "text": text, "score": score})  # noqa: B023 같은 회차 안에서만 부른다
+
+        looks = checks.get("lookalike", {}).get("detail", {}).get("items") or []
+        if looks:
+            add("lookalike", "warn", "닮은 출처", f"공식 도메인과 다르고 이름이 닮은 출처 {len(looks)}곳", len(looks))
+        cons = checks.get("consensus", {}).get("detail", {})
+        rated = [m for m in cons.get("models") or [] if m.get("rate") is not None]
+        if rated:
+            top, low = max(m["rate"] for m in rated), min(rated, key=lambda m: m["rate"])
+            if top >= config.WATCH_GAP_TOP and top - low["rate"] >= config.WATCH_GAP_MIN:
+                said = f"{_pct(low['rate'])}만 언급" if low["rate"] > 0 else "언급 없음"
+                text = f"{low['name']}에서는 {said} (가장 많이 언급한 AI {_pct(top)})"
+                add("gap", "mid", "AI마다 다름", text, top - low["rate"])
+        if cons.get("n") and cons["k"] / cons["n"] < config.CONSENSUS_LOW:
+            add("split", "low", "꼽은 AI 적음", f"AI {cons['n']}곳 중 {cons['k']}곳만 꼽음", -cons["k"])
+        prev = b.get("previous_rank")
+        if isinstance(prev, int) and abs(prev - b["rank"]) >= config.WATCH_MOVE_MIN:
+            step = abs(prev - b["rank"])
+            up = prev > b["rank"]
+            add("move", "up" if up else "down", f"{'▲' if up else '▼'}{step}", f"순위 {prev}위 → {b['rank']}위", step)
+    return out
+
+
+def _pick_watch(items: list[dict]) -> list[dict]:
+    """종류마다 큰 것부터 몇 개씩. 닮은 출처 → AI마다 다름 → 순위 변화 → 꼽은 AI 적음 순서로 보인다."""
+    picked = []
+    for kind in ("lookalike", "gap", "move", "split"):
+        same = sorted((w for w in items if w["kind"] == kind), key=lambda w: (-w["score"], w["rank"]))
+        picked += [{k: v for k, v in w.items() if k != "score"} for w in same[: config.WATCH_LIMITS[kind]]]
+    return picked
+
+
 def _totals(items: list[dict]) -> dict:
     """판정 방법 화면의 '실제 데이터에서 알게 된 것'. 카테고리별 값을 더한다 (겹치는 브랜드 · 도메인도 따로 센다)."""
     keys = ("brands", "domains", "official", "lookalike", "unknown", "website_missing", "website_given")
@@ -252,6 +296,7 @@ def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, 
     used: set[str] = set()
     items = []
     weeks = []
+    watch: list[dict] = []
     for key in keys:
         d = build_category(st, key, listed.get(key), top_n)
         if d is None:
@@ -260,6 +305,7 @@ def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, 
         d["meta"] = {"is_sample": is_sample}
         (out / "c" / f"{pid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         items.append(_summary(pid, d))
+        watch += _watch(pid, d)
         if d["category"]["week_start"]:
             weeks.append(d["category"]["week_start"])
 
@@ -273,6 +319,7 @@ def build(raw_dir: str | Path, out_dir: str | Path, sample: bool | None = None, 
             "totals": _totals(items),
         },
         "categories": items,
+        "watch": _pick_watch(watch),
     }
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     return index
