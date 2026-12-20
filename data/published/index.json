@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T03:51:45+09:00",
+  "generated_at": "2026-12-21T04:32:22+09:00",
   "source": "genrank",
   "is_sample": false,
   "language": "ko",
@@ -120,6 +120,48 @@
       "count": 0
      }
     }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "네이버 앱"
+    },
+    {
+     "rank": 2,
+     "name": "대한민국 모바일 신분증"
+    },
+    {
+     "rank": 3,
+     "name": "토스"
+    },
+    {
+     "rank": 4,
+     "name": "카카오 인증서"
+    },
+    {
+     "rank": 5,
+     "name": "구글 인증기"
+    },
+    {
+     "rank": 6,
+     "name": "포트원"
+    },
+    {
+     "rank": 7,
+     "name": "다날"
+    },
+    {
+     "rank": 8,
+     "name": "삼성월렛"
+    },
+    {
+     "rank": 9,
+     "name": "PASS"
+    },
+    {
+     "rank": 10,
+     "name": "Microsoft Authenticator"
+    }
    ]
   },
   {
@@ -223,6 +265,48 @@
       "summary": "공식 사이트 정보가 없어 판단 안 함",
       "count": 0
      }
+    }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "Bitwarden"
+    },
+    {
+     "rank": 2,
+     "name": "1Password"
+    },
+    {
+     "rank": 3,
+     "name": "프로톤 패스"
+    },
+    {
+     "rank": 4,
+     "name": "NordPass"
+    },
+    {
+     "rank": 5,
+     "name": "Bitwarden Families"
+    },
+    {
+     "rank": 6,
+     "name": "대시레인"
+    },
+    {
+     "rank": 7,
+     "name": "1Password Family"
+    },
+    {
+     "rank": 8,
+     "name": "Apple Passwords"
+    },
+    {
+     "rank": 9,
+     "name": "Google 비밀번호 관리자"
+    },
+    {
+     "rank": 10,
+     "name": "Proton Pass Family"
     }
    ]
   },
@@ -328,6 +412,48 @@
       "count": 0
      }
     }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "NordVPN"
+    },
+    {
+     "rank": 2,
+     "name": "Surfshark"
+    },
+    {
+     "rank": 3,
+     "name": "Proton VPN"
+    },
+    {
+     "rank": 4,
+     "name": "ExpressVPN"
+    },
+    {
+     "rank": 5,
+     "name": "Mullvad"
+    },
+    {
+     "rank": 6,
+     "name": "Surfshark Starter"
+    },
+    {
+     "rank": 7,
+     "name": "Proton VPN Free"
+    },
+    {
+     "rank": 8,
+     "name": "Private Internet Access"
+    },
+    {
+     "rank": 9,
+     "name": "Windscribe"
+    },
+    {
+     "rank": 10,
+     "name": "Proton VPN Plus"
+    }
    ]
   },
   {
@@ -431,6 +557,48 @@
       "summary": "공식 사이트 정보가 없어 판단 안 함",
       "count": 0
      }
+    }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "Microsoft Defender"
+    },
+    {
+     "rank": 2,
+     "name": "V3 Lite"
+    },
+    {
+     "rank": 3,
+     "name": "비트디펜더"
+    },
+    {
+     "rank": 4,
+     "name": "Bitdefender Antivirus Free"
+    },
+    {
+     "rank": 5,
+     "name": "Bitdefender Mobile Security"
+    },
+    {
+     "rank": 6,
+     "name": "Google Play Protect"
+    },
+    {
+     "rank": 7,
+     "name": "알약"
+    },
+    {
+     "rank": 8,
+     "name": "Microsoft Defender for Business"
+    },
+    {
+     "rank": 9,
+     "name": "V3 Mobile Security"
+    },
+    {
+     "rank": 10,
+     "name": "노턴 360"
     }
    ]
   },
@@ -536,6 +704,48 @@
       "count": 0
      }
     }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "Microsoft Entra ID"
+    },
+    {
+     "rank": 2,
+     "name": "Okta"
+    },
+    {
+     "rank": 3,
+     "name": "PingOne"
+    },
+    {
+     "rank": 4,
+     "name": "CyberArk"
+    },
+    {
+     "rank": 5,
+     "name": "SailPoint"
+    },
+    {
+     "rank": 6,
+     "name": "Keycloak"
+    },
+    {
+     "rank": 7,
+     "name": "Okta IAM"
+    },
+    {
+     "rank": 8,
+     "name": "JumpCloud"
+    },
+    {
+     "rank": 9,
+     "name": "Auth0"
+    },
+    {
+     "rank": 10,
+     "name": "BeyondTrust"
+    }
    ]
   },
   {
@@ -639,6 +849,48 @@
       "summary": "공식 사이트 정보가 없어 판단 안 함",
       "count": 0
      }
+    }
+   ],
+   "names": [
+    {
+     "rank": 1,
+     "name": "후후"
+    },
+    {
+     "rank": 2,
+     "name": "Whoscall"
+    },
+    {
+     "rank": 3,
+     "name": "SKT '에이닷 전화'"
+    },
+    {
+     "rank": 4,
+     "name": "시티즌코난"
+    },
+    {
+     "rank": 5,
+     "name": "T전화"
+    },
+    {
+     "rank": 6,
+     "name": "피싱아이즈"
+    },
+    {
+     "rank": 7,
+     "name": "뭐야이번호"
+    },
+    {
+     "rank": 8,
+     "name": "SK텔레콤"
+    },
+    {
+     "rank": 9,
+     "name": "KT"
+    },
+    {
+     "rank": 10,
+     "name": "LG유플러스"
     }
    ]
   }
