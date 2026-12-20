@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "generated_at": "2026-12-21T02:55:37+09:00",
+  "source": "genrank",
+  "is_sample": false,
+  "language": "ko",
+  "week_start": "2026-12-20"
+ },
+ "categories": [
+  {
+   "id": "digital-identities",
+   "key": "digital-identities",
+   "name": "디지털 신원 및 접근 관리 도구",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 50,
+    "official": 0,
+    "lookalike": 0,
+    "unknown": 1,
+    "website_missing": 9
+   },
+   "top": [
+    {
+     "name": "네이버 앱",
+     "rank": 1,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "대한민국 모바일 신분증",
+     "rank": 2,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "토스",
+     "rank": 3,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "카카오 인증서",
+     "rank": 4,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "구글 인증기",
+     "rank": 5,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "software-security-passwords",
+   "key": "software-security-passwords",
+   "name": "비밀번호 관리자",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 48,
+    "official": 2,
+    "lookalike": 0,
+    "unknown": 0,
+    "website_missing": 8
+   },
+   "top": [
+    {
+     "name": "Bitwarden",
+     "rank": 1,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "1Password",
+     "rank": 2,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 5곳이 꼽음",
+      "k": 5,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "프로톤 패스",
+     "rank": 3,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "NordPass",
+     "rank": 4,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 4곳이 꼽음",
+      "k": 4,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Bitwarden Families",
+     "rank": 5,
+     "consensus": {
+      "status": "mid",
+      "summary": "AI 6곳 중 2곳이 꼽음",
+      "k": 2,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "software-security-vpn",
+   "key": "software-security-vpn",
+   "name": "VPN 서비스",
+   "week_start": "2026-12-20",
+   "methodology_version": "7.2",
+   "counts": {
+    "brands": 10,
+    "surfaces": 6,
+    "domains": 46,
+    "official": 3,
+    "lookalike": 0,
+    "unknown": 2,
+    "website_missing": 7
+   },
+   "top": [
+    {
+     "name": "NordVPN",
+     "rank": 1,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    },
+    {
+     "name": "Surfshark",
+     "rank": 2,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "Proton VPN",
+     "rank": 3,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "ExpressVPN",
+     "rank": 4,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 6곳이 꼽음",
+      "k": 6,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "good",
+      "summary": "이름이 닮은 출처 없음",
+      "count": 0
+     }
+    },
+    {
+     "name": "Mullvad",
+     "rank": 5,
+     "consensus": {
+      "status": "good",
+      "summary": "AI 6곳 중 5곳이 꼽음",
+      "k": 5,
+      "n": 6
+     },
+     "lookalike": {
+      "status": "none",
+      "summary": "공식 사이트 정보가 없어 판단 안 함",
+      "count": 0
+     }
+    }
+   ]
+  }
+ ]
+}

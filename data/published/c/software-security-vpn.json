@@ -1,0 +1,4110 @@
+{
+ "category": {
+  "key": "software-security-vpn",
+  "name": "VPN 서비스",
+  "week_start": "2026-12-20",
+  "methodology_version": "7.2"
+ },
+ "surfaces": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing"
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab"
+  }
+ ],
+ "brands": [
+  {
+   "id": "2651b929-a729-4208-868c-587c59c7e8c8",
+   "slug": "nordvpn-2",
+   "name": "NordVPN",
+   "rank": 1,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.417
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.917
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 71% · 포털 14% · 언론 7%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.706
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.145
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.071
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.039
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.039
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [
+       "nordvpn.com"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 1
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 39,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 25,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 16,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 15,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 13,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nordvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 13,
+     "verdict": "unknown",
+     "verdict_ko": "판단 안 함",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    },
+    {
+     "domain": "vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 13,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "ko.safetydetectives.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealcong.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnn.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guruvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "security.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnveteran.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cleanvpns.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coconuts.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "privacytools.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thebestvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "expressvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "ExpressVPN: 공식 도메인"
+    }
+   ]
+  },
+  {
+   "id": "f076c152-7891-4964-acfe-c3f774162b29",
+   "slug": "surfshark-2",
+   "name": "Surfshark",
+   "rank": 2,
+   "website": null,
+   "official_domains": [
+    "surfshark.com"
+   ],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.333
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.75
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.75
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.917
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.833
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 67% · 포털 15% · 언론 9%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.668
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.154
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.087
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.046
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.046
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "good",
+     "summary": "이름이 닮은 출처 없음",
+     "detail": {
+      "items": [],
+      "official_share": 0.037,
+      "official_domains": [
+       "surfshark.com"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 2
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 36,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 21,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 13,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "official",
+     "verdict_ko": "공식",
+     "reason_ko": "공식 도메인"
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nordvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealcong.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ko.safetydetectives.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "security.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coconuts.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guruvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thebestvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnn.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gizmodo.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "myvegantravels.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "notrack.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "passwordmanager.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "39a108f1-9495-482e-80ea-2bba0d6ad3c4",
+   "slug": "proton-vpn-2",
+   "name": "Proton VPN",
+   "rank": 3,
+   "website": null,
+   "official_domains": [
+    "protonvpn.com"
+   ],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.333
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.583
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.917
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.75
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.583
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 76% · 포털 9% · 언론 7%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.759
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.091
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.066
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.05
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.033
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "good",
+     "summary": "이름이 닮은 출처 없음",
+     "detail": {
+      "items": [],
+      "official_share": 0.054,
+      "official_domains": [
+       "protonvpn.com"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 3
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 29,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 13,
+     "verdict": "official",
+     "verdict_ko": "공식",
+     "reason_ko": "공식 도메인"
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nordvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ko.safetydetectives.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcmag.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnn.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealcong.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guruvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "privacytools.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "security.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "allthingssecured.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cleanvpns.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "myvegantravels.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "siliconvalleytime.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thebestvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coconuts.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "78e11acb-c4b3-4215-b6c3-2bb51166f44f",
+   "slug": "expressvpn-2",
+   "name": "ExpressVPN",
+   "rank": 4,
+   "website": null,
+   "official_domains": [
+    "expressvpn.com"
+   ],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.333
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 1.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.667
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.667
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.583
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.833
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 73% · 포털 14% · 언론 8%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.731
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.135
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.077
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.034
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.024
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "good",
+     "summary": "이름이 닮은 출처 없음",
+     "detail": {
+      "items": [],
+      "official_share": 0.014,
+      "official_domains": [
+       "expressvpn.com"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 4
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 30,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 21,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 13,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nordvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ko.safetydetectives.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "security.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnveteran.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cleanvpns.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealcong.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thebestvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnn.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "expressvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "official",
+     "verdict_ko": "공식",
+     "reason_ko": "공식 도메인"
+    },
+    {
+     "domain": "mhna98.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "myvegantravels.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "opentherank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "2fd1fdb3-91b1-4967-b862-6253588aebda",
+   "slug": "mullvad-2",
+   "name": "Mullvad",
+   "rank": 5,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 5곳이 꼽음",
+     "detail": {
+      "k": 5,
+      "n": 6,
+      "ratio": 0.833,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.583
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.083
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.583
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.083
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 84% · 포털 7% · 언론 6%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.844
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.067
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.056
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.033
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [
+       "mullvad.net"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 5
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "mullvad.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "unknown",
+     "verdict_ko": "판단 안 함",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    },
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcmag.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "privacytools.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cleanvpns.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "siliconvalleytime.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "allthingssecured.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auditedvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "medium.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "opentherank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ssojet.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thefutureofthings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "toolytica.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn-picker.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "aiviews.co",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "allaboutcookies.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "anubizhost.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "bestcheapvpn.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "12fc27b4-af14-4861-8353-3eaeda78e6a5",
+   "slug": "surfshark-starter",
+   "name": "Surfshark Starter",
+   "rank": 6,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "low",
+     "summary": "AI 6곳 중 1곳이 꼽음",
+     "detail": {
+      "k": 1,
+      "n": 6,
+      "ratio": 0.167,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.333
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": false,
+        "rate": 0.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 83% · 언론 17%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.833
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.167
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 7주 중 7주 순위에 있음",
+     "detail": {
+      "weeks": 7,
+      "ranked": 7,
+      "streak": 7,
+      "points": [
+       {
+        "week_start": "2026-11-08",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 13
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 6
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "mullvad.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "ac383a91-8a90-410a-b380-0ce3269da18e",
+   "slug": "proton-vpn-free",
+   "name": "Proton VPN Free",
+   "rank": 7,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "low",
+     "summary": "AI 6곳 중 1곳이 꼽음",
+     "detail": {
+      "k": 1,
+      "n": 6,
+      "ratio": 0.167,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.333
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": false,
+        "rate": 0.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 71% · 포털 14% · 언론 14%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.714
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.143
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.143
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 7주 중 7주 순위에 있음",
+     "detail": {
+      "weeks": 7,
+      "ranked": 7,
+      "streak": 7,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 19
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 16
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 7
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "mullvad.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "choicemon.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "close-to-me.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "news.jkn.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnveteran.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "a690ec14-8302-4a1b-97c7-0c94ee438ae9",
+   "slug": "private-internet-access",
+   "name": "Private Internet Access",
+   "rank": 8,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 4곳이 꼽음",
+     "detail": {
+      "k": 4,
+      "n": 6,
+      "ratio": 0.667,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.083
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.083
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.167
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": false,
+        "rate": 0.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 66% · 포털 15% · 언론 8%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.66
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.149
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.085
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.064
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.043
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [
+       "privateinternetaccess.com"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 10주 중 10주 순위에 있음",
+     "detail": {
+      "weeks": 10,
+      "ranked": 10,
+      "streak": 10,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-10-25",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 8
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coconuts.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gizmodo.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guruvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealcong.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "freetring.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ko.safetydetectives.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mhna98.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nosearch.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "passwordmanager.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcworld.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "privateinternetaccess.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "unknown",
+     "verdict_ko": "판단 안 함",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    },
+    {
+     "domain": "speedtesthq.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thehightechsociety.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tomsguide.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "8cf2a1d6-445c-4fa1-b4ad-548d00a87765",
+   "slug": "windscribe",
+   "name": "Windscribe",
+   "rank": 9,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "mid",
+     "summary": "AI 6곳 중 2곳이 꼽음",
+     "detail": {
+      "k": 2,
+      "n": 6,
+      "ratio": 0.333,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.167
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.083
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": false,
+        "rate": 0.0
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 75% · 언론 11% · 포털 7%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.75
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.107
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.071
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.036
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.036
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 14
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 9
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "top10vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberinsider.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "rtings.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "techradar.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "befreevpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coconuts.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gizmodo.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guruvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "passwordmanager.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcworld.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "privateinternetaccess.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "security.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "thebestvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpn.cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "32637cba-7bd5-4fcb-95f1-ce7c5d0d28de",
+   "slug": "proton-vpn-plus",
+   "name": "Proton VPN Plus",
+   "rank": 10,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "mid",
+     "summary": "AI 6곳 중 2곳이 꼽음",
+     "detail": {
+      "k": 2,
+      "n": 6,
+      "ratio": 0.333,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.083
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.083
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 100%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 1.0
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 5주 중 5주 순위에 있음",
+     "detail": {
+      "weeks": 5,
+      "ranked": 5,
+      "streak": 5,
+      "points": [
+       {
+        "week_start": "2026-10-18",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 13
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 10
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "cybernews.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mullvad.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nordvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "protonvpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Proton VPN: 공식 도메인"
+    },
+    {
+     "domain": "surfshark.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "Surfshark: 공식 도메인"
+    },
+    {
+     "domain": "vpn.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "vpnveteran.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "top10vpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 10,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "blog.naver.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 7,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cybernews.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 5,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "vpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 5,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ko.safetydetectives.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 4,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "techradar.com",
+   "type": "media",
+   "type_label": "언론",
+   "count": 4,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "netxhack.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "nordvpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "unknown",
+   "verdict_ko": "판단 안 함",
+   "brands": [
+    {
+     "name": "NordVPN",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    }
+   ]
+  },
+  {
+   "domain": "nosearch.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cyberinsider.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "dealcong.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mullvad.net",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "unknown",
+   "verdict_ko": "판단 안 함",
+   "brands": [
+    {
+     "name": "Mullvad",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    }
+   ]
+  },
+  {
+   "domain": "protonvpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "official",
+   "verdict_ko": "공식",
+   "brands": [
+    {
+     "name": "Proton VPN",
+     "reason_ko": "공식 도메인"
+    }
+   ]
+  },
+  {
+   "domain": "vpn.cybernews.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "youtube.com",
+   "type": "social",
+   "type_label": "소셜",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "surfshark.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "official",
+   "verdict_ko": "공식",
+   "brands": [
+    {
+     "name": "Surfshark",
+     "reason_ko": "공식 도메인"
+    }
+   ]
+  },
+  {
+   "domain": "0db.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "auditedvpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "bestcheapvpn.org",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cafe.naver.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cleanvpns.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cnet.com",
+   "type": "media",
+   "type_label": "언론",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "coldwind77.tistory.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "dcinside.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "dxtalk.net",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ftc.gov",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "gall.dcinside.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "genrank.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "gizmodo.com",
+   "type": "media",
+   "type_label": "언론",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "guruvpn.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "help.netflix.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "kin.naver.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ko.vpnmentor.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ko.wizcase.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "proton.me",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "quasarzone.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "reddit.com",
+   "type": "community",
+   "type_label": "커뮤니티",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "richmind.tistory.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "rtings.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "securerank.info",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "support.surfshark.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "official",
+   "verdict_ko": "공식",
+   "brands": [
+    {
+     "name": "Surfshark",
+     "reason_ko": "공식 도메인"
+    }
+   ]
+  },
+  {
+   "domain": "thisdev.tistory.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "vpnn.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "vpnveteran.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "xn--top10vpn-i607a81pipe.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "zdnet.com",
+   "type": "media",
+   "type_label": "언론",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  }
+ ],
+ "type_shares": [
+  {
+   "type": "other",
+   "label": "기타",
+   "share": 0.705
+  },
+  {
+   "type": "portal",
+   "label": "포털",
+   "share": 0.114
+  },
+  {
+   "type": "media",
+   "label": "언론",
+   "share": 0.08
+  },
+  {
+   "type": "community",
+   "label": "커뮤니티",
+   "share": 0.068
+  },
+  {
+   "type": "social",
+   "label": "소셜",
+   "share": 0.023
+  },
+  {
+   "type": "public",
+   "label": "공공",
+   "share": 0.011
+  }
+ ],
+ "counts": {
+  "brands": 10,
+  "surfaces": 6,
+  "domains": 46,
+  "official": 3,
+  "lookalike": 0,
+  "unknown": 2,
+  "website_missing": 7
+ },
+ "meta": {
+  "is_sample": false
+ }
+}

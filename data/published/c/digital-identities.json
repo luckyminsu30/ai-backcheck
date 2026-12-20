@@ -1,0 +1,4838 @@
+{
+ "category": {
+  "key": "digital-identities",
+  "name": "디지털 신원 및 접근 관리 도구",
+  "week_start": "2026-12-20",
+  "methodology_version": "7.2"
+ },
+ "surfaces": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna"
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing"
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5"
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite"
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews"
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab"
+  }
+ ],
+ "brands": [
+  {
+   "id": "96611edf-b7b7-48e3-8500-0cf704201686",
+   "slug": "네이버-앱",
+   "name": "네이버 앱",
+   "rank": 1,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.312
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.375
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.375
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.375
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 47% · 포털 25% · 공공 14%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.471
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.25
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.136
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.064
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.05
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.029
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 1
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 19,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "wiseapp.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mois.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "igaworks.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mobileid.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "forbeskorea.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "instagram.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mobileindex.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mhns.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "openads.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plex.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plus.gov.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "welfarehello.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dorudoru.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "economy-play.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "futurefreelance.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "i-boss.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "madclub.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "etoday.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "facebook.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "hometax.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "infomanager.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "issuebrief.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "make2t.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mayalibrarywiki.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mk.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "64580cbb-f06c-47de-ae65-17084bd1157b",
+   "slug": "대한민국-모바일-신분증",
+   "name": "대한민국 모바일 신분증",
+   "rank": 2,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.062
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 32% · 공공 26% · 포털 24%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.321
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.256
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.244
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.128
+       },
+       {
+        "type": "reference",
+        "label": "참고 자료",
+        "share": 0.026
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.013
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.013
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 2
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "mois.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mobileid.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plex.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "welfarehello.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "economy-play.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "futurefreelance.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "infomanager.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "issuebrief.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "make2t.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "namu.wiki",
+     "type": "reference",
+     "type_label": "참고 자료",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youngsam.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "yzja3.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "babymochi.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blanclucy.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.kbanknow.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "buk.daegu.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cafe.naver.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dailyalji.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dealbada.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "digi-royal.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "down.moamoang.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "econedu.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "etoday.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gyou-story.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "hana1qm.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "62e00628-9161-4799-8e8f-e80dee2d37f7",
+   "slug": "토스",
+   "name": "토스",
+   "rank": 3,
+   "website": null,
+   "official_domains": [
+    "toss.im"
+   ],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.312
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.312
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.375
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.312
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "포털 37% · 기타 32% · 앱 장터 · 목록 12%",
+     "detail": {
+      "shares": [
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.369
+       },
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.322
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.123
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.057
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.053
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.047
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.029
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "good",
+     "summary": "이름이 닮은 출처 없음",
+     "detail": {
+      "items": [],
+      "official_share": 0.023,
+      "official_domains": [
+       "toss.im"
+      ],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 1
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 3
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 88,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 42,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 30,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 30,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 28,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gongysd.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 21,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "banksalad.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 16,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "jeonju.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 15,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "loan.pay.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "news.jkn.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "smartlivelihood.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 14,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cafe.naver.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "intlivi.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "welfarehello.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 12,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "a-ha.io",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mois.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "toss.im",
+     "type": "other",
+     "type_label": "기타",
+     "count": 11,
+     "verdict": "official",
+     "verdict_ko": "공식",
+     "reason_ko": "공식 도메인"
+    },
+    {
+     "domain": "bank-mall.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 10,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "gflix.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "insight24.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ko.realbyteapps.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "weolbu.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "wiseapp.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "appbiabi.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "daylongs.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ideas57790.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ghhh12.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "kimi.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "767d3393-e07c-4811-a337-5eddb277964c",
+   "slug": "카카오-인증서",
+   "name": "카카오 인증서",
+   "rank": 4,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.062
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.188
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 56% · 포털 24% · 공공 14%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.556
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.238
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.143
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.063
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 4
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "kakaosign.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blogstock.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cb.or.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "hometax.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "onlymme.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plus.gov.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "bunny1302v.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "developers.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ekyc.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "epeople.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "impactflow.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.boannews.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mk.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "notasign.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pactery.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "southkorea.win",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tilnote.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2e.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "acoustic42.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "adobe.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "aidocx.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auth-guide.niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "barocert.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "bizon.seoulbar.or.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blanclucy.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "5e0d745b-b735-4d1a-a13b-7c214045b1ac",
+   "slug": "구글-인증기",
+   "name": "구글 인증기",
+   "rank": 5,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.062
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.188
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 59% · 포털 24% · 앱 장터 · 목록 8%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.588
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.235
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.082
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.047
+       },
+       {
+        "type": "reference",
+        "label": "참고 자료",
+        "share": 0.024
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.024
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 4
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 5
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2fa-tool.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "silentsecurity.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "it.dnrlifestory.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "itechguides.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pwdfortress.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "support.google.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cafe.naver.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberpresso.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "en.wikipedia.org",
+     "type": "reference",
+     "type_label": "참고 자료",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guide.roundhr.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guptadeepak.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mwm.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcmag.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "shattered.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tipntech.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2fas-auth.kr.uptodown.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2fas.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "adspower.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ai.ictleader.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "api2fa.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "authenticator.vidus6.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "authenticatortool.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "e2a19748-9b80-424c-8446-d41170e44bca",
+   "slug": "포트원",
+   "name": "포트원",
+   "rank": 6,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.125
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.188
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 90% · 포털 10%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.904
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.096
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 6
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 21,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "developers.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "help.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "sign-service.inicis.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "toktokhan.dev",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "jsworx.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tosspayments.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "토스: 이름이 닮음"
+    },
+    {
+     "domain": "barocert.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "chungoose.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "octomo.octoverse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "openads.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "sik.limited",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auth-guide.niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "codemshop.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coocon.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "danalpay.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dpectrum.app",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "godo.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtingrting.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "shopify.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tilnote.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ziieum.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "1000sang-dev.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2day-is-seonday.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "bizsiren.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "cf64a1d9-2fb8-45a8-b26c-df676241150e",
+   "slug": "다날",
+   "name": "다날",
+   "rank": 7,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.188
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.188
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.125
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 89% · 포털 9% · 커뮤니티 1%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.889
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.089
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.011
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.011
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 18
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 17
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 16
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 15
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 13
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 7
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "developers.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "help.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 6,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "genrank.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "sign-service.inicis.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "danalpay.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "jsworx.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "barocert.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coocon.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "sik.limited",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "toktokhan.dev",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auth-guide.niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "godo.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "octomo.octoverse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "openads.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "rtingrting.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ziieum.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "1000sang-dev.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2day-is-seonday.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auth-docs.toss.im",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": "토스: 공식 도메인"
+    },
+    {
+     "domain": "bizsiren.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cafe.naver.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "coding-11.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "developers.barocert.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "dreamsecurity.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "edaily.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "351a489f-25e9-4a18-a283-e06bd5f347a8",
+   "slug": "삼성월렛",
+   "name": "삼성월렛",
+   "rank": 8,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.125
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 34% · 포털 25% · 공공 20%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.344
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.25
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.198
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.104
+       },
+       {
+        "type": "social",
+        "label": "소셜",
+        "share": 0.073
+       },
+       {
+        "type": "reference",
+        "label": "참고 자료",
+        "share": 0.031
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 6
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 9
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 8
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 8
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "mois.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 11,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mobileid.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 7,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plex.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "welfarehello.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youtube.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "economy-play.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "futurefreelance.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "infomanager.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "instagram.com",
+     "type": "social",
+     "type_label": "소셜",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "namu.wiki",
+     "type": "reference",
+     "type_label": "참고 자료",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "samsung.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "wiseapp.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "help.pay.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "igaworks.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "issuebrief.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "kkuda.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "korea.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "make2t.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "youngsam.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "yzja3.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "app-q.3o3.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "app.3o3.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "babymochi.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blanclucy.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.kbanknow.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "96aaccb1-f9bb-490c-b01e-52aeb9021f84",
+   "slug": "pass",
+   "name": "PASS",
+   "rank": 9,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 6곳이 꼽음",
+     "detail": {
+      "k": 6,
+      "n": 6,
+      "ratio": 1.0,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": true,
+        "rate": 0.125
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.125
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.438
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.375
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.188
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 54% · 공공 22% · 포털 17%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.542
+       },
+       {
+        "type": "public",
+        "label": "공공",
+        "share": 0.22
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.169
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.034
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.034
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 5
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 3
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 2
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 7
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 9
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "mobileid.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mois.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "alchera.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "plus.gov.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "southkorea.win",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "auth-guide.niceid.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blogstock.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "developers.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "epeople.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "hometax.go.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "kbthink.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "make2t.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mk.co.kr",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "nongmin.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "notasign.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "onlymme.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "welfarehello.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "yzja3.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "acoustic42.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "adobe.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "bizon.seoulbar.or.kr",
+     "type": "public",
+     "type_label": "공공",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blanclucy.co.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.kbanknow.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.portone.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "blog.refundy.co",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "brunch.co.kr",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "buk.daegu.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  },
+  {
+   "id": "47d766bf-130e-4646-a68e-c14c15b6848b",
+   "slug": "microsoft-authenticator-2",
+   "name": "Microsoft Authenticator",
+   "rank": 10,
+   "website": null,
+   "official_domains": [],
+   "checks": [
+    {
+     "id": "consensus",
+     "label": "AI 합의",
+     "status": "good",
+     "summary": "AI 6곳 중 5곳이 꼽음",
+     "detail": {
+      "k": 5,
+      "n": 6,
+      "ratio": 0.833,
+      "models": [
+       {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "mentioned": false,
+        "rate": 0.0
+       },
+       {
+        "model_id": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "mentioned": true,
+        "rate": 0.25
+       },
+       {
+        "model_id": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "mentioned": true,
+        "rate": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "source_types",
+     "label": "출처 유형",
+     "status": "info",
+     "summary": "기타 61% · 포털 21% · 앱 장터 · 목록 8%",
+     "detail": {
+      "shares": [
+       {
+        "type": "other",
+        "label": "기타",
+        "share": 0.612
+       },
+       {
+        "type": "portal",
+        "label": "포털",
+        "share": 0.212
+       },
+       {
+        "type": "directory",
+        "label": "앱 장터 · 목록",
+        "share": 0.082
+       },
+       {
+        "type": "reference",
+        "label": "참고 자료",
+        "share": 0.035
+       },
+       {
+        "type": "community",
+        "label": "커뮤니티",
+        "share": 0.035
+       },
+       {
+        "type": "media",
+        "label": "언론",
+        "share": 0.024
+       }
+      ],
+      "scope": "brand",
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "lookalike",
+     "label": "닮은꼴 출처",
+     "status": "none",
+     "summary": "공식 사이트 정보가 없어 판단 안 함",
+     "detail": {
+      "name_matches": [],
+      "note": "이 브랜드가 나온 답의 출처 기준"
+     }
+    },
+    {
+     "id": "steadiness",
+     "label": "꾸준함",
+     "status": "good",
+     "summary": "최근 9주 중 9주 순위에 있음",
+     "detail": {
+      "weeks": 9,
+      "ranked": 9,
+      "streak": 9,
+      "points": [
+       {
+        "week_start": "2026-10-25",
+        "rank": 12
+       },
+       {
+        "week_start": "2026-11-01",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-08",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-11-15",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-11-22",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-11-29",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-12-06",
+        "rank": 11
+       },
+       {
+        "week_start": "2026-12-13",
+        "rank": 10
+       },
+       {
+        "week_start": "2026-12-20",
+        "rank": 10
+       }
+      ]
+     }
+    }
+   ],
+   "source_scope": "brand",
+   "sources": [
+    {
+     "domain": "blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "netxhack.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 9,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "picopulse.kr",
+     "type": "other",
+     "type_label": "기타",
+     "count": 8,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "play.google.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 5,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2fa-tool.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "silentsecurity.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 4,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "en.wikipedia.org",
+     "type": "reference",
+     "type_label": "참고 자료",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "it.dnrlifestory.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "itechguides.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pwdfortress.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "reddit.com",
+     "type": "community",
+     "type_label": "커뮤니티",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "support.google.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 3,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "apps.apple.com",
+     "type": "directory",
+     "type_label": "앱 장터 · 목록",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "cyberpresso.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guide.roundhr.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "guptadeepak.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "m.blog.naver.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "mwm.ai",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "note.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "pcmag.com",
+     "type": "media",
+     "type_label": "언론",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "shattered.io",
+     "type": "other",
+     "type_label": "기타",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "tipntech.tistory.com",
+     "type": "portal",
+     "type_label": "포털",
+     "count": 2,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "2fas-auth.kr.uptodown.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ai.ictleader.net",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "api2fa.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "authenticator.vidus6.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "authenticatortool.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "fone.tips",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "fukatsoft.com",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    },
+    {
+     "domain": "ghostlog.org",
+     "type": "other",
+     "type_label": "기타",
+     "count": 1,
+     "verdict": "other",
+     "verdict_ko": "기타",
+     "reason_ko": ""
+    }
+   ]
+  }
+ ],
+ "domains": [
+  {
+   "domain": "blog.naver.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 5,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "alchera.ai",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "jsworx.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "netxhack.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "picopulse.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 3,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "apps.apple.com",
+   "type": "directory",
+   "type_label": "앱 장터 · 목록",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "blog.portone.io",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "developers.portone.io",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mobileid.go.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "sign-service.inicis.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "support.google.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 2,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "2fas.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "auth-guide.niceid.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "bikorea.net",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "blog.kbanknow.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "cb.or.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "danalpay.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "dealbada.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "econedu.go.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "economy-play.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ekyc.naver.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "en.wikipedia.org",
+   "type": "reference",
+   "type_label": "참고 자료",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "etoday.co.kr",
+   "type": "media",
+   "type_label": "언론",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "fukatsoft.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "genrank.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "github.com",
+   "type": "reference",
+   "type_label": "참고 자료",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "guide.roundhr.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "guptadeepak.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "hometax.go.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "identity.kisa.or.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "issuebrief.net",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "it.dnrlifestory.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "itechguides.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "kakaosign.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "layple.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "lily-discoverkorea.tistory.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "make2t.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mamasajang.tistory.com",
+   "type": "portal",
+   "type_label": "포털",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mediahub.seoul.go.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mk.co.kr",
+   "type": "media",
+   "type_label": "언론",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mois.go.kr",
+   "type": "public",
+   "type_label": "공공",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "mwm.ai",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "namu.wiki",
+   "type": "reference",
+   "type_label": "참고 자료",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "niceid.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "nongmin.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "obiz.kbstar.com",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "ok-name.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "openads.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  },
+  {
+   "domain": "passid.co.kr",
+   "type": "other",
+   "type_label": "기타",
+   "count": 1,
+   "verdict": "unknown",
+   "verdict_ko": "판단 안 함",
+   "brands": [
+    {
+     "name": "PASS",
+     "reason_ko": "공식 사이트 정보가 없어 판단 안 함"
+    }
+   ]
+  },
+  {
+   "domain": "play.google.com",
+   "type": "directory",
+   "type_label": "앱 장터 · 목록",
+   "count": 1,
+   "verdict": "other",
+   "verdict_ko": "기타",
+   "brands": []
+  }
+ ],
+ "type_shares": [
+  {
+   "type": "other",
+   "label": "기타",
+   "share": 0.618
+  },
+  {
+   "type": "portal",
+   "label": "포털",
+   "share": 0.147
+  },
+  {
+   "type": "public",
+   "label": "공공",
+   "share": 0.118
+  },
+  {
+   "type": "directory",
+   "label": "앱 장터 · 목록",
+   "share": 0.044
+  },
+  {
+   "type": "reference",
+   "label": "참고 자료",
+   "share": 0.044
+  },
+  {
+   "type": "media",
+   "label": "언론",
+   "share": 0.029
+  }
+ ],
+ "counts": {
+  "brands": 10,
+  "surfaces": 6,
+  "domains": 50,
+  "official": 0,
+  "lookalike": 0,
+  "unknown": 1,
+  "website_missing": 9
+ },
+ "meta": {
+  "is_sample": false
+ }
+}

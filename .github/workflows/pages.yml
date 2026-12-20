@@ -1,6 +1,7 @@
 # GitHub Pages 배포. 저장소 Settings → Pages → Source 를 "GitHub Actions" 로 둔다.
-# 키를 Settings → Secrets → Actions 에 GENRANK_API_KEY 로 넣으면 배포할 때 새로 받고,
-# 없으면 가짜 데이터로 화면을 만든다. 키는 로그와 결과물에 남지 않는다.
+# 화면 데이터는 data/published/ (키를 가진 컴퓨터에서 make publish 로 만들어 커밋한 결과) 를 쓴다.
+# 키는 GitHub 에 두지 않는다. Secrets 에 GENRANK_API_KEY 를 넣으면 그때는 배포할 때 새로 받는다.
+# 둘 다 없으면 가짜 데이터로 화면을 만든다.
 name: pages
 
 on:
@@ -39,6 +40,9 @@ jobs:
           if [ -n "$GENRANK_API_KEY" ]; then
             make fetch ARGS="--out data/raw/ci" || echo "받기가 중간에 멈춤. 받은 것까지로 빌드한다"
             python scripts/build.py --raw data/raw/ci
+          elif [ -f data/published/index.json ]; then
+            echo "커밋된 data/published 로 만든다"
+            mkdir -p site/data && cp -r data/published/. site/data/
           else
             echo "키가 없어 가짜 데이터로 만든다"
             python scripts/build.py --sample

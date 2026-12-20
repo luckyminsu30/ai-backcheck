@@ -159,3 +159,5 @@ docs/           설계 · 아이디어 도식 · 개발 계획 · 화면 자리 
 Source: [GenRank.com](https://www.genrank.com/ko-kr) API v2. 화면에 나오는 순위 · AI별 기록 · 인용 출처는 GenRank.com의 측정값입니다. 신뢰도 배지와 닮은꼴 판정은 이 앱이 그 값으로 계산했습니다. GenRank.com의 평가가 아닙니다.
 
 GenRank.com 이용 규칙(이용약관 3조)을 따릅니다. 화면마다 출처를 밝히고 GenRank.com으로 링크합니다. 카테고리마다 상위 10개만 보여 줍니다. 받은 원자료(`data/raw/`)는 저장소에 올리지 않습니다. 지수를 통째로 다시 내놓는 일은 따로 허락이 필요하기 때문입니다.
+
+배포 화면은 `data/published/`로 만듭니다. 키를 가진 컴퓨터에서 `make live`와 `make publish`로 만든 화면용 결과(카테고리마다 상위 10개와 판정)입니다. 키는 GitHub에 두지 않습니다.

@@ -2,7 +2,7 @@
 PY ?= python3
 VENV := .venv/bin
 
-.PHONY: dev test lint cov eval check sample serve prerender all fetch live clean
+.PHONY: dev test lint cov eval check sample serve prerender all fetch live publish clean
 
 dev:            ## 검사 도구 설치 (.venv)
 	$(PY) -m venv .venv && $(VENV)/pip install -q "ruff==0.17.8" "mypy==2.5.0" "coverage==7.18.0"
@@ -42,6 +42,10 @@ live:           ## 키 받은 날 한 번에: 확인 → 받기 → 빌드 → �
 	$(PY) scripts/build.py
 	$(PY) scripts/prerender.py
 	$(MAKE) test eval check
+
+publish:        ## 배포용 화면 데이터 (data/published/, 커밋한다). 가장 최근에 받은 원자료로 만든다
+	$(PY) scripts/build.py --out data/published
+	$(PY) scripts/check_public.py
 
 clean:
 	rm -rf dist site/data .coverage
